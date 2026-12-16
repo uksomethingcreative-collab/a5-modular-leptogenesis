@@ -1,0 +1,4 @@
+1. whole frozen: |U_total Psi - Psi| = 2.9e-16
+2. inside, read against the clock: <sz> goes 1.00, 0.50, -0.50, -1.00, -0.50, 0.50
+3. spin alone (clock ignored): <sz> = -0.000, <sx> = -0.000, purity Tr rho^2 = 0.500 (mixed, static)
+4. clock-spin entanglement = 1.000 bits;  control (unentangled, also frozen 4.2e-18): entanglement -0.000 bits, <sz> inside = -0.00, -0.00, -0.00, -0.00

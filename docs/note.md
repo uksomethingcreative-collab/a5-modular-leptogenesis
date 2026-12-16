@@ -147,6 +147,68 @@ No case has an x < 1 window for I or IV below 3×10¹² GeV. All four have m₁ 
 
 An independent check of these four cases is in docs/independent_check_extra.md.
 
+## 4d. Renormalisation-group running of the predictions (draft, v1.3)
+
+The paper compares its predictions directly with low-energy data. If the modular structure is imposed at a high scale Λ, the effective neutrino mass operator runs down to the electroweak scale. At one loop, in the charged-lepton-diagonal basis, only y_τ matters: κ_ij(low) = κ_ij(Λ) · exp[−C(y_i² + y_j²)Δt/16π²], with C = −3/2 in the SM and +1 in the MSSM (Antusch et al., hep-ph/0108005, hep-ph/0305273). We apply this to each case's mass matrix in the same basis used for the leptogenesis runs (`running/rg_running.py`, `running/tanb_limits.py`; outputs stored alongside).
+
+**Setup.**
+- MSSM y_τ = 0.0100 √(1+tan²β), held constant, with M_SUSY = 1 TeV.
+- Λ = 10¹¹ GeV (the seesaw scale), or 2×10¹⁶ GeV (an upper bound for structure imposed at the GUT scale).
+
+**Results.**
+- **SM, and MSSM with tan β ≲ 10:** shifts in sin²θ₁₂ are below 0.0006, well under JUNO's 0.0064, so negligible.
+- **MSSM at large tan β:** sin²θ₁₂ increases towards low energy. The shift ranges from +0.001 to +0.003 at tan β = 30 (Λ = 10¹¹), up to +0.008 to +0.016 at tan β = 50 (Λ = GUT). sin²θ₂₃ rises by up to 0.03; δ moves by less than 2°. Because each case's sin²θ₁₂ is fixed by its alignment (its first PMNS column), refitting η, r and m_a cannot undo the shift.
+
+**Table 5. tan β range keeping low-scale sin²θ₁₂ within JUNO's 1σ / 2σ** (0.3036 ± 0.0064).
+
+| Case | sin²θ₁₂ (no running) | Λ = 10¹¹ GeV | Λ = 2×10¹⁶ GeV |
+|---|---|---|---|
+| I | 0.2950 | ≥ 29 / any | 22–56 / any |
+| II | 0.3047 | ≤ 38 / ≤ 56 | ≤ 29 / ≤ 43 |
+| III | 0.3044 | ≤ 38 / ≤ 56 | ≤ 30 / ≤ 43 |
+| IV | 0.3032 | ≤ 52 / any | ≤ 40 / ≤ 56 |
+| V | 0.2947 | ≥ 36 / any | ≥ 28 / any |
+| VI | 0.3032 | ≤ 52 / any | ≤ 40 / ≤ 56 |
+| VII | 0.3044 | any / any | ≤ 53 / any |
+| VIII | 0.3055 | ≤ 34 / ≤ 53 | ≤ 26 / ≤ 41 |
+| IX | 0.3045 | any / any | ≤ 50 / any |
+
+("any" means over 2 ≤ tan β ≤ 60.)
+
+**Interpretation.**
+- In the supersymmetric versions, JUNO's sin²θ₁₂ already correlates with tan β case by case. The 0.305 group (II, III, VIII) prefers tan β ≲ 30 if the structure is set at the GUT scale. Cases I and V sit below JUNO's central value and are pulled towards it by large tan β.
+- JUNO's final precision on sin²θ₁₂ is expected to be well under 1%. At that point this becomes a sharp, case-by-case constraint on tan β, which collider searches probe independently.
+
+**Limitations.**
+- One loop, with y_τ held constant: we estimate ±20% on the shifts at large tan β. tan β-enhanced threshold corrections to y_τ at M_SUSY can add to this.
+- Neutrino-Yukawa effects between the heavy-neutrino thresholds and Λ are not included. For the couplings of the viable points (|Y_ν| ≲ 0.1), they contribute ≲ 10⁻³ to the exponent, below the τ effect for tan β ≳ 15.
+- The GUT-scale numbers assume no other new physics between the seesaw and GUT scales.
+
+## 4e. Which experiment tests which case (draft, v1.3)
+
+The predictions are the paper's best fits (Table 5 of the source), shown with our leptogenesis status. Supersymmetric running at large tan β shifts sin²θ₂₃ by up to +0.03 and δ by less than 2° (Section 4d).
+
+| Case | δ (°) | sin²θ₂₃ (octant) | m_ββ (meV) | Leptogenesis (this work) |
+|---|---|---|---|---|
+| II | 183 | 0.485 (lower) | 3.2 | robust, M_sol < M_atm, ~10¹¹ GeV |
+| VIII | 216 | 0.575 (upper) | 3.6 | robust, M_sol < M_atm, few ×10¹⁰ |
+| III | 208 | 0.512 (≈ maximal) | 3.5 | M_sol > M_atm, ~4–8×10¹¹ |
+| I | 249 | 0.485 (lower) | 3.6 | M_sol > M_atm, ≳ 10¹² (marginal) |
+| IV | 259 | 0.456 (lower) | 3.6 | M_sol > M_atm, ≳ 10¹² (marginal) |
+| VI | 281 | 0.544 (upper) | 3.6 | robust, M_sol < M_atm, ~6×10¹⁰ |
+| V | 291 | 0.513 (≈ maximal) | 3.6 | robust, M_sol < M_atm, ~6×10¹⁰ |
+| VII | 332 | 0.487 (lower) | 3.5 | robust, M_sol < M_atm, few ×10¹⁰ |
+| IX | 357 | 0.514 (≈ maximal) | 3.2 | thermal initial abundance only |
+
+**Tests.**
+- **δ (DUNE, Hyper-Kamiokande; data from the late 2020s).** The projected precision is about 6° near CP conservation and about 20° near maximal CP violation (Hyper-K, arXiv:2505.15019), and 5–15° for DUNE.
+  - Separated at that level: II (183°), the III/VIII pair (208–216°), the I/IV pair (249–259°), the V/VI pair (281–291°), VII (332°) and IX (357°).
+  - Within each pair, sin²θ₂₃ separates the members: VIII is upper octant and III maximal; IV is 0.456 and I is 0.485; VI is 0.544 and V is 0.513.
+  - In principle, DUNE and Hyper-K together could single out one case.
+- **sin²θ₁₂ (JUNO).** It already disfavours the S4′ cases and A5 X–XIV. JUNO's final precision, combined with Section 4d, constrains tan β case by case in supersymmetric versions.
+- **Σmν (cosmology).** All cases have m₁ = 0 and Σmν ≈ 58.9 meV, the minimum allowed for normal ordering. DESI DR2 + CMB already gives < 59.2 meV (95%, ΛCDM). Forecasts reach σ(Σmν) ≈ 15 meV (Planck+DESI) down to about 7 meV (Stage-4 CMB with future galaxy surveys; arXiv:2412.04959). A cosmological detection near 59 meV would support these models. A robust bound below about 58 meV would exclude them, together with all normal-ordering spectra, and would point to a problem in the cosmological model instead.
+- **Neutrinoless double-beta decay.** m_ββ ≈ 2–4 meV is far below next-generation reach (LEGEND-1000, nEXO: ~10–20 meV), so these experiments do not test the models. A positive signal in the next generation would rule them all out.
+
 ## 5. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 4b), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.
@@ -154,7 +216,7 @@ An independent check of these four cases is in docs/independent_check_extra.md.
 - Conventions were checked independently. The Yukawa must be complex-conjugated for ULYSSES, and η_B > 0 means baryons (checked against the Littlest Seesaw benchmark, which shares authors with ULYSSES). An implicit A5 singlet contraction, L₁Y₁ + L₂Y₃ + L₃Y₂, swaps entries 2 and 3 of the columns. It is numerically harmless here.
 - The leptogenesis scans count η_B ≥ 6.1×10⁻¹⁰ as viable, assuming M₁ can be lowered to avoid overproduction.
 - ULYSSES's non-resonant equations are unreliable where the two heavy neutrinos are nearly degenerate (|x − 1| ≲ 0.1).
-- No spectator or thermal corrections beyond ULYSSES's defaults are included, and no renormalisation-group running of the light-neutrino parameters.
+- No spectator or thermal corrections beyond ULYSSES's defaults are included. Renormalisation-group running of the light-neutrino parameters is estimated in Section 4d (one loop, τ-Yukawa only).
 - We did not run leptogenesis for the S4′ cases. JUNO already disfavours them: cases A and B predict sin²θ₁₂ = 0.318 (2.2σ), and C and D predict 0.333 (4.6σ). The A5 cases X–XIV are excluded or strongly disfavoured by JUNO (Section 4c) and were not run.
 
 ## 6. Correction: ULYSSES 3.0.2 two-flavour bug (v1.1)
