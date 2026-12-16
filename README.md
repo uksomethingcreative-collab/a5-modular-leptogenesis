@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25308878.svg)](https://doi.org/10.5281/zenodo.25308878)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309130.svg)](https://doi.org/10.5281/zenodo.25309130)
 
 **Version 1.3.** Adds renormalisation-group running of the predictions (note Section 4d), with an independent check (docs/independent_check_running.md): negligible in the SM and for tan β ≲ 10, but at large tan β JUNO's sin²θ₁₂ constrains tan β case by case. Also adds a map of which experiment tests which case (Section 4e), and a small Page–Wootters demonstration in `demos/` (unrelated to the leptogenesis results).
 
@@ -46,6 +46,6 @@ cd ../susy && python validate.py && python a5_susy.py   # supersymmetric re-run
 
 ## Author and licence
 
-Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.2 (2026), Zenodo, doi:[10.5281/zenodo.25308878](https://doi.org/10.5281/zenodo.25308878) (v1.1: doi:[10.5281/zenodo.25301489](https://doi.org/10.5281/zenodo.25301489); v1.0: doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339)). See also `CITATION.cff`.
+Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.3 (2026), Zenodo, doi:[10.5281/zenodo.25309130](https://doi.org/10.5281/zenodo.25309130) (v1.2: doi:[10.5281/zenodo.25308878](https://doi.org/10.5281/zenodo.25308878); v1.1: doi:[10.5281/zenodo.25301489](https://doi.org/10.5281/zenodo.25301489); v1.0: doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339)). See also `CITATION.cff`.
 
 The code is released under the MIT licence (`LICENSE`), and the text under CC BY 4.0.
