@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309130.svg)](https://doi.org/10.5281/zenodo.25309130)
 
+**Version 1.4.** Adds resonant (near-degenerate) leptogenesis down to ~TeV, which avoids the gravitino problem of the supersymmetric versions (note Section 4f), with an independent check (docs/independent_check_resonant.md). For I and III–VIII, the ordering that makes matter is the same as in the hierarchical regime. II and IX are flavour-driven and fragile. This needs a mass degeneracy of about 10⁻⁹ at 1 TeV, which the models do not explain.
+
 **Version 1.3.** Adds renormalisation-group running of the predictions (note Section 4d), with an independent check (docs/independent_check_running.md): negligible in the SM and for tan β ≲ 10, but at large tan β JUNO's sin²θ₁₂ constrains tan β case by case. Also adds a map of which experiment tests which case (Section 4e), and a small Page–Wootters demonstration in `demos/` (unrelated to the leptogenesis results).
 
 **Version 1.2.** Adds four more A5 cases (I, IV, V, VI), with an independent check (docs/independent_check_extra.md). Eight of the nine JUNO-compatible A5 cases make matter from a zero initial abundance, each with a required heavy-neutrino ordering; the two best-fitting cases (I, IV) need the highest scale (≳10¹² GeV). See note Section 4c.

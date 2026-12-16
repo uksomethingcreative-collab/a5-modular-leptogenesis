@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.3, 16 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.4, 16 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
@@ -212,40 +212,41 @@ The predictions are the paper's best fits (Table 5 of the source), shown with ou
 - **Σmν (cosmology).** All cases have m₁ = 0 and Σmν ≈ 58.9 meV, the minimum allowed for normal ordering. DESI DR2 + CMB already gives < 59.2 meV (95%, ΛCDM). Forecasts reach σ(Σmν) ≈ 15 meV (Planck+DESI) down to about 7 meV (Stage-4 CMB with future galaxy surveys; arXiv:2412.04959). A cosmological detection near 59 meV would support these models. A robust bound below about 58 meV would exclude them, together with all normal-ordering spectra, and would point to a problem in the cosmological model instead.
 - **Neutrinoless double-beta decay.** m_ββ ≈ 2–4 meV is far below next-generation reach (LEGEND-1000, nEXO: ~10–20 meV), so these experiments do not test the models. A positive signal in the next generation would rule them all out.
 
-## 4f. Resonant leptogenesis at low scale (draft, v1.4)
+## 4f. Resonant leptogenesis at low scale (v1.4)
 
 The hierarchical results need M₁ ≳ 10¹⁰–10¹² GeV, which in the supersymmetric versions conflicts with the gravitino bound on reheating. The standard way out is to make the two heavy neutrinos nearly degenerate, so the CP asymmetry is resonantly enhanced.
 
 **Setup.**
 - Scan: lighter mass M ∈ {10³, 10⁴, 10⁶, 10⁸} GeV, splitting d = (M_heavy − M_light)/M_light from 10⁻¹² to 10⁻⁴, both orderings (`code/a5_resonant.py`, `code/a5_resonant_window.py`, `data/a5_resonant.json`).
-- Solvers: ULYSSES 2RESsp (with low-temperature spectator effects) and 2RESmix. ULYSSES's own `__init__` flags the plain 2RES solver as buggy, so it is not used.
+- Solvers: ULYSSES 2RESmix (Pilaftsis–Underwood ε_mix, no spectators) and 2RESsp. 2RESsp uses ε_mix + ε_osc (the CP asymmetry of the 2RES solver, which ULYSSES's `__init__` flags as buggy without giving a reason) plus low-temperature spectator factors. It is therefore not independent of 2RES, and we treat it as an upper variant. 2RESmix is our reference. An independent referee solver (decays and inverse decays, three flavours, PU ε) reproduces 2RESmix to within 8%, and 2RESsp to within 5% once ε_osc and spectators are added (docs/independent_check_resonant.md).
 - Same Yukawa construction and sign convention as Sections 2–4.
 
-**Results.** Each ordering gives a single sign at every one of its 20 scan points, and the two solvers agree on the sign at every point (their magnitudes differ by up to about 1.7×). This gives a clean rule for each case:
+**Results.** Each ordering gives a single sign at every one of its 20 scan points, and the two solvers agree on the sign at every point. This is expected by construction: with the regulated ε, every flavoured asymmetry is proportional to sign(ΔM) times a coupling combination that depends on neither M nor d, and the washout parameters do not depend on M. Swapping the ordering simply reverses the sign of η_B. The two solvers differ in magnitude by up to 1.7×, almost entirely from the ε_osc term in 2RESsp (×2 for d ≫ Γ/M), partly offset by its spectator factors (×≈0.8). This gives a clean rule for each case:
 
 | Ordering that makes matter | Cases | Agrees with the hierarchical result? |
 |---|---|---|
-| M_sol < M_atm | II, V, VI, VII, VIII | yes, all five |
+| M_sol < M_atm | II, V, VI, VII, VIII | yes, all five (for II only partly; see below) |
 | M_atm < M_sol | I, III, IV | yes |
 | M_atm < M_sol | IX | no: its fragile hierarchical window (x ≈ 0.7–0.8, thermal start only) has the opposite ordering |
 
-So for eight of the nine cases, the required ordering is the same in the hierarchical regime (M₁ ~ 10¹⁰–10¹² GeV) and the resonant regime (M down to ~TeV). The ordering is a property of each model, not of the scale.
+So for eight of the nine cases, the required ordering is the same in the hierarchical regime (M₁ ~ 10¹⁰–10¹² GeV) and the resonant regime (M down to ~TeV). For I and III–VIII, the same coupling combination sets the sign in both regimes, so the ordering is a property of the model. For II the agreement is partly coincidental: its resonant sign is set by the electron flavour, which is resolved only below ~10⁹ GeV. In a two-flavour or one-flavour treatment, the resonant sign of II and IX reverses.
 
 **How the sign is set.** Summed over flavours, the resonant asymmetry is proportional to Im[(h†h)₁₂²] multiplied by the sign of the mass splitting.
 - For I and III–VIII, this total sets the sign of η_B directly.
-- For II and IX, the total has the opposite sign. The result is driven by the electron flavour, which carries a smaller asymmetry but is much more weakly washed out (|h_e|² is about 7× smaller than |h_μ|², |h_τ|²). These two cases are therefore flavour-driven, and more sensitive to the washout treatment.
+- For II and IX, the total has the opposite sign. The result is driven by the electron flavour. Its CP asymmetry is only about 20% of the total, and of opposite sign, but it is about 8× less washed out (K_e ≈ 3 vs K_μ, K_τ ≈ 25). The electron then wins by a factor of about 2.2 at the end. This survives spectators, ε_osc, thermal initial abundance and a factor of 2 either way in all washout rates. It fails if the washout is 4× weaker, in any two-flavour or one-flavour treatment, and in about 10% of small (1–2%) perturbations of the model inputs, where ε_e changes sign. The II and IX results are therefore the least robust in this section.
 
 **How degenerate the masses must be.** All nine cases reach η_B ≥ 6.1×10⁻¹⁰ in both solvers down to M ≈ 10³ GeV, for:
 - d ≲ 10⁻⁹ (III, VII: ≲ 3×10⁻¹⁰) at M = 10³ GeV;
 - d ≲ 10⁻⁸ at 10⁴ GeV;
 - d ≲ 10⁻⁶ at 10⁶ GeV.
 
-The upper limit on d grows roughly in proportion to M. The decay widths are Γ/M ≈ 10⁻¹⁴–10⁻¹¹ over this range. Such a degeneracy needs a reason: in these modular models the two heavy-neutrino masses come from separate singlet mass terms, so a degenerate pair would need an extra symmetry or a coincidence. We do not provide one.
+The upper limit on d grows in proportion to M. In this treatment ε ∝ (Γ/M)/d and the washout does not depend on M, so the results depend only on d/(Γ/M). The decay widths are Γ/M ≈ 2×10⁻¹⁴–7×10⁻¹¹ for M = 10³–10⁶ GeV (≈ 2–7×10⁻⁹ at 10⁸ GeV). The quoted upper limits lie at d/(Γ/M) ~ 10⁴–10⁵, where the regulated asymmetry is reliable. We did not find a lower edge of the window. η_B peaks at d ≈ 0.25 Γ/M and falls only linearly below it, so the lower edge lies at d ≪ Γ/M, where the classical treatment does not apply (different regulators differ there by about 2×). Such a degeneracy needs a reason: in these modular models the two heavy-neutrino masses come from separate singlet mass terms, so a degenerate pair would need an extra symmetry or a coincidence. We do not provide one.
 
 **Limitations.**
 - Classical Boltzmann equations with a regulated resonant CP asymmetry. Flavour coherence and N₁–N₂ oscillation effects at d ≲ Γ/M are not captured; a density-matrix treatment would be needed there.
+- The scan points with d < Γ/M (d = 10⁻¹² at 10⁶ GeV; d = 10⁻¹² and 10⁻¹⁰ at 10⁸ GeV) lie outside the regime where the classical treatment is valid. They are kept only to show that the sign does not change.
 - Non-supersymmetric. In the MSSM the sneutrinos would roughly double both source and washout, as in Section 4b.
-- At M ~ TeV, sphaleron decoupling near 130 GeV matters. 2RESsp includes low-temperature spectator factors but not a full electroweak-crossover treatment.
+- At M ~ TeV, sphaleron decoupling near 130 GeV matters. ULYSSES integrates to z = 1000 and converts with a fixed factor of 28/79, ignoring sphaleron freeze-out. Stopping at z = M/131.7 GeV changes η_B at M = 10³ GeV by ×0.93 (II, IX) to ×1.28 (III, VII), without changing any sign. Effects that are also not included at TeV: the broken-phase conversion factor (12/37), ΔL = 1 scatterings, and thermal masses. The 10³ GeV limits on d should be read as accurate to a factor of about 2. The 2RESsp spectator factors assume all SM Yukawa interactions are in equilibrium, which is not true at the upper end of the scanned masses.
 
 ## 5. Caveats
 
