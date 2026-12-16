@@ -1,5 +1,7 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25297339.svg)](https://doi.org/10.5281/zenodo.25297339)
+
 **Version 1.0.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md).
 
 This repository checks whether the five A5 modular fixed-point models of Shang, Lu, Ding & King (2026), [arXiv:2601.09598](https://arxiv.org/abs/2601.09598) (cases II, III, VII, VIII and IX), can produce the observed baryon asymmetry of the Universe through thermal leptogenesis. These models predict sin²θ₁₂ ≈ 0.305, so they remain viable after JUNO's 2026 measurements. The paper fits the neutrino data but does not compute leptogenesis. We do, using the published ULYSSES code.
@@ -37,6 +39,6 @@ python a5_balanced.py   # optional "balanced hill" add-on, which reads the store
 
 ## Author and licence
 
-Josh Butler, independent researcher, Stafford, UK. See `CITATION.cff`.
+Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.0 (2026), Zenodo, doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339). See also `CITATION.cff`.
 
 The code is released under the MIT licence (`LICENSE`), and the text under CC BY 4.0.
