@@ -8,6 +8,8 @@ Two-right-handed-neutrino (2RHN) "Littlest Seesaw" models predict the whole lept
 
 Shang, Lu, Ding and King [[arXiv:2601.09598; JHEP 06 (2026) 036]](https://arxiv.org/abs/2601.09598) scanned minimal modular fixed-point 2RHN models and found viable cases based on S4′ and A5. The A5 cases II, III, VII, VIII and IX predict sin²θ₁₂ ≈ 0.305, in good agreement with the new JUNO value. Cases I, IV, V and VI (0.295–0.303) are added in v1.2 (Section 4c). That paper fits the oscillation data. It does not discuss leptogenesis (we checked the full text through the conclusions), and leaves only the GUT embedding as future work. We test leptogenesis here.
 
+**Related work.** Leptogenesis in Littlest Seesaw models has been studied by King and collaborators. Björkeroth, de Anda, de Medeiros Varzielas and King estimated it for minimal predictive seesaw models with CSD(n) Yukawa structures, where a relative phase links leptogenesis to the PMNS matrix [[arXiv:1505.05504]](https://arxiv.org/abs/1505.05504). King, Molina Sedgwick and Rowley fitted the high-energy Littlest Seesaw parameters to low-energy data plus leptogenesis, including renormalisation-group running [[arXiv:1808.01005, JHEP 10 (2018) 184]](https://arxiv.org/abs/1808.01005). This note applies the same kind of analysis to the new A5 modular fixed-point cases, using flavoured density-matrix and Boltzmann equations from ULYSSES [[Granelli et al., arXiv:2007.09150]](https://arxiv.org/abs/2007.09150), [[arXiv:2301.05722]](https://arxiv.org/abs/2301.05722). What is new is the application to these cases and the results in Sections 4–4e, not the method.
+
 ## 2. Method
 
 **Reconstruction.** For each case we take, from the paper:
