@@ -2,18 +2,18 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25297339.svg)](https://doi.org/10.5281/zenodo.25297339)
 
-**Version 1.1.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which confirms the same ordering pattern.
+**Version 1.1.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which keeps the same ordering pattern for II, III, VII and VIII, with its own referee report (docs/independent_check_susy.md). v1.1 also fixes a bug in ULYSSES 3.0.2's two-flavour solver (note Section 6). As a result, **case IX is downgraded**: it now works only if the heavy neutrinos start in thermal equilibrium.
 
 This repository checks whether the five A5 modular fixed-point models of Shang, Lu, Ding & King (2026), [arXiv:2601.09598](https://arxiv.org/abs/2601.09598) (cases II, III, VII, VIII and IX), can produce the observed baryon asymmetry of the Universe through thermal leptogenesis. These models predict sin²θ₁₂ ≈ 0.305, so they remain viable after JUNO's 2026 measurements. The paper fits the neutrino data but does not compute leptogenesis. We do, using the published ULYSSES code.
 
 ## Headline results
 
 - All five models have non-orthogonal Dirac columns (|cos| = 0.63–0.74), so leptogenesis is not forbidden.
-- With the two heavy-neutrino masses free, all five can produce η_B ≈ 6.1×10⁻¹⁰ with the correct sign in ULYSSES (density-matrix and Boltzmann treatments), but each case requires a particular heavy-neutrino ordering:
+- With the two heavy-neutrino masses free, all five can produce η_B ≈ 6.1×10⁻¹⁰ with the correct sign in ULYSSES (case IX only from a thermal initial abundance), but each case requires a particular heavy-neutrino ordering:
   - **II:** robust for M_sol < M_atm, from M₁ ≈ 10¹¹ GeV.
   - **III:** needs M_sol > M_atm.
   - **VII and VIII:** need M_sol < M_atm, from a few ×10¹⁰ GeV.
-  - **IX:** only in a narrow window.
+  - **IX:** only near x ≈ 0.7–0.8, and only if the heavy neutrinos start in thermal equilibrium (downgraded in v1.1).
 - All five give Σmν = 58.9 meV (m₁ = 0), inside DESI DR2's ΛCDM bound, and δ values allowed by T2K+NOvA.
 
 The full write-up is in [`docs/note.md`](docs/note.md).

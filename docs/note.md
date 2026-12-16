@@ -39,7 +39,7 @@ The two heavy masses M_atm and M_sol are free. We scan M_atm = 10^9.5–10^13.75
 
 None of the cases has orthogonal Dirac columns, so the CP asymmetries do not vanish identically. Orthogonal columns, as in tri-bimaximal 2RHN models, give zero.
 
-**Table 2. Leptogenesis.** Requirement: η_B ≈ 6.1×10⁻¹⁰ with the correct sign. x = M_sol/M_atm. M₁ is the lighter heavy neutrino. "Robust" means the result holds in all three ULYSSES variants: 2DME with zero initial N abundance, 2DME with thermal initial abundance, and 2BE2F. Values are cross-checked by an independent reproduction (docs/independent_check.md).
+**Table 2. Leptogenesis.** Requirement: η_B ≈ 6.1×10⁻¹⁰ with the correct sign. x = M_sol/M_atm. M₁ is the lighter heavy neutrino. "Robust" means the result holds in all three ULYSSES variants: 2DME with zero initial N abundance, 2DME with thermal initial abundance, and 2BE2F. Values are cross-checked by an independent reproduction (docs/independent_check.md). From v1.1 all 2BE2F numbers use a fix for a bug in ULYSSES 3.0.2 (Section 6); only the case IX row changed.
 
 | Case | Required ordering | Smallest M₁ that works | Notes |
 |---|---|---|---|
@@ -47,7 +47,7 @@ None of the cases has orthogonal Dirac columns, so the CP asymmetries do not van
 | III | x > 1 is required | ≈ 4–8×10¹¹ (from x ≈ 1.5; 2DME-zero needs x ≳ 5–10) | x < 1 gives the wrong sign in every variant. |
 | VII | x < 1 | 2.2–3.6×10¹⁰ GeV | Wrong sign for x > 1 below 10¹² GeV. |
 | VIII | x < 1 | ≈ 4–5×10¹⁰ GeV (2×10¹⁰ only at x = 0.1) | Wrong sign for x > 1 below 10¹² GeV. |
-| IX | only near x ≈ 0.7 | ≳ 1.8–3×10¹¹ GeV | Wrong sign almost everywhere else, so fragile. Its δ ≈ 357° is close to CP-conserving. |
+| IX | x ≈ 0.7–0.8, **only with thermal initial abundance** | ≈ 1–2×10¹¹ GeV (2DME, thermal start) | With zero initial abundance it never reaches 6.1×10⁻¹⁰ (peak ≈ 3×10⁻¹⁰, wrong sign above ≈ 3×10¹¹). Corrected 2BE2F gives no window at x = 0.7 below 10¹² GeV. Wrong sign almost everywhere else. Its δ ≈ 357° is close to CP-conserving. (Corrected in v1.1.) |
 
 Windows that appear only for M₁ ≳ 3×10¹² GeV are not counted here. The two-flavour treatments are not valid that high.
 
@@ -62,56 +62,69 @@ The A5 modular fixed-point models that fit JUNO's 2026 data can also explain the
 - **Case II** has the lowest χ² in the original fit. It works robustly when the "solar" right-handed neutrino is the lighter one (x < 1), with M₁ ≈ 10¹¹ GeV.
 - **Cases VII and VIII** also need x < 1, down to M₁ of a few ×10¹⁰ GeV.
 - **Case III** needs the opposite ordering (x > 1).
-- **Case IX** works only in a narrow window near x ≈ 0.7.
+- **Case IX** is the weakest. It works only near x ≈ 0.7–0.8 and only if the heavy neutrinos start in thermal equilibrium; from a zero initial abundance it falls short. (v1.0 described it as viable in a narrow window. That relied partly on the ULYSSES bug described in Section 6.)
 
 These ordering requirements are a new constraint on model building. They also show that leptogenesis in these models can be sensitive to the initial abundance of the heavy neutrinos when x is between about 1.5 and 5.
 
 ## 4b. Supersymmetric re-run (v1.1)
 
-The source models are supersymmetric, so we repeated the Boltzmann analysis with the main MSSM modifications. The patch is in `susy/susy_uls.py`, implemented on top of ULYSSES 2BE2F/2BE3F:
+The source models are supersymmetric, so we repeated the Boltzmann analysis with the main MSSM modifications. The patch is in `susy/susy_uls.py`, on top of ULYSSES 2BE2F/2BE3F (the only solvers it covers; `run()` refuses others in SUSY mode). An independent referee check is in docs/independent_check_susy.md.
 
 - **CP asymmetry.** The MSSM loop function f(y) = √y[2/(1−y) − ln((1+y)/y)] replaces the SM one, and the lepton-number-conserving self-energy term doubles.
-- **Couplings and masses.** h = m_D/v_u, m*_MSSM = sin²β × 1.58×10⁻³ eV, and g* = 228.75.
-- **Sneutrinos.** Their decays and inverse decays double both the source and the washout. That treatment is valid in strong washout; here K ≈ 50.
+- **Couplings and masses.** h = m_D/v_u with v_u = 174 sin β GeV, and g* = 228.75. The equilibrium neutrino mass is m*_MSSM = 1.46×10⁻³ sin²β eV: ULYSSES's SM default (1.0×10⁻³ eV) scaled by √(228.75/106.75).
+- **Sneutrinos.** Their decays and inverse decays double both the source and the washout (m* halved). This needs the total washout K₁ ≫ 1. Here K₁ ≈ 16–25 for the x < 1 cases and 44–62 for case III. Some individual flavours are only weakly washed out (K₁α ≈ 0.3–1.1), and these often dominate the final asymmetry, which the Boltzmann equations handle.
 - **Conversion.** a_sph = 8/23, with g* dilution.
-- **Flavour regime.** Two-flavour for (1+tan²β)10⁹ < M₁ < (1+tan²β)10¹² GeV, three-flavour below.
+- **Flavour regime.** Two-flavour for (1+tan²β)10⁹ < M₁ < (1+tan²β)10¹² GeV, three-flavour below, applied as a sharp switch.
 
 **Validation.**
-- With SM settings, the patched CP asymmetries reproduce ULYSSES exactly.
+- With SM settings the patched CP asymmetries reproduce ULYSSES exactly, and an independent Covi-form implementation agrees to all digits.
 - The MSSM/SM loop ratio tends to 2 in the hierarchical limit.
-- On the hierarchical CSD(3) benchmark, η_MSSM/η_SM = 1.26, close to the literature estimate of about √2 in strong washout.
+- On the hierarchical CSD(3) benchmark, η_MSSM/η_SM = 1.26. An analytic estimate gives 1.21–1.29.
 
-**Table 3. Smallest lighter-N mass (GeV) giving η_B ≥ 6.1×10⁻¹⁰ with the correct sign.** Grid: M₁ ∈ {1, 3, 10, 30, 100}×10¹⁰. A dash means none up to 10¹² GeV.
+**Table 3. Smallest lighter-N mass (GeV) giving η_B ≥ 6.1×10⁻¹⁰ with the correct sign** (zero initial abundance; 2BE2F/2BE3F with the Section 6 fix). Because η_B ∝ M₁ at fixed x within one flavour regime, minima are solved from the grid M₁ ∈ {1, 3, 10, 30, 100}×10¹⁰ GeV rather than read off it. "3F" marks a value that exists only because the three-flavour equations apply there. A dash means none up to 10¹² GeV.
 
 | Case, x = M_sol/M_atm | SM (2BE2F) | MSSM, tan β = 5 | MSSM, tan β = 30 |
 |---|---|---|---|
-| II, x = 0.1–0.3 | 3×10¹¹ | 1×10¹¹ | 1×10¹¹ |
-| II, x = 0.5 | 10¹² | 3×10¹¹ | 1×10¹¹ |
-| II, x = 0.7 | – | – | 1×10¹¹ |
-| II, x = 1.5–10 | 10¹² | 10¹² | 10¹² |
+| II, x = 0.1–0.3 | 1.1×10¹¹ | 6–7×10¹⁰ | 3×10¹⁰ (3F) |
+| II, x = 0.5 | 2.6×10¹¹ | 1.4×10¹¹ | 5×10¹⁰ (3F) |
+| II, x = 0.7 | – | – | 7×10¹⁰ (3F only; SM 3F also works) |
+| II, x = 2–5 | 5.5–6.5×10¹¹ | 4.4–5.3×10¹¹ | ≈ 10¹² (at the 2F/3F switch) |
 | III, x < 1 | – | – | – |
-| III, x = 1.5–10 | 10¹² | 10¹² | 10¹² |
-| VII, x = 0.1–0.3 | 3×10¹⁰ | 3×10¹⁰ | 3×10¹⁰ |
-| VII, x = 0.5–0.7 | 10¹¹ | 3×10¹⁰–10¹¹ | 3×10¹⁰–10¹¹ |
+| III, x = 1.5–10 | 4.3–5.9×10¹¹ | 3.5–4.7×10¹¹ | 5.6–7.4×10¹¹ (3F), else ≈ 10¹² |
+| VII, x = 0.1–0.3 | 3×10¹⁰ | 1.1–1.4×10¹⁰ (3F) | 1.1–1.5×10¹⁰ (3F) |
+| VII, x = 0.5–0.7 | 4–6×10¹⁰ | 3–4.4×10¹⁰ | 2.6–4.8×10¹⁰ |
 | VII, x > 1 | – | – | – |
-| VIII, x = 0.1 | 10¹¹ | 10¹⁰ | 10¹⁰ |
-| VIII, x = 0.3–0.7 | 10¹¹ | 10¹¹ | 3×10¹⁰ |
+| VIII, x = 0.1 | 3.4×10¹⁰ | 7×10⁹ (3F) | 8×10⁹ (3F) |
+| VIII, x = 0.3–0.7 | 3.4–4.2×10¹⁰ | 1.1–2.3×10¹⁰ (3F) | 1.2–2.3×10¹⁰ (3F) |
 | VIII, x > 1 | – | – | – |
-| IX, x = 0.7 only | 10¹² | 3×10¹¹ | 10¹² |
+| IX, any x | – | – | – |
 
 **Result.** Supersymmetry leaves the qualitative picture unchanged.
-- **Orderings.** The required heavy-neutrino orderings are the same: II, VII and VIII want M_sol < M_atm; III needs M_sol > M_atm; IX works only near x ≈ 0.7.
-- **Mass bounds.** The bounds shift down by up to a factor of about 3, in line with the expected SUSY enhancement. The results are similar for tan β = 5 (two-flavour regime) and tan β = 30 (mostly three-flavour).
-- **Gravitino tension.** Reheating temperatures T_RH ≳ M₁ ~ 10¹⁰–10¹¹ GeV remain in tension with the gravitino bound unless the gravitino is heavy.
+- **Orderings.** II, VII and VIII still want M_sol < M_atm, and III still needs M_sol > M_atm. In Boltzmann equations from a zero initial abundance, IX has no window in either SM or MSSM (see Table 2 for its thermal-start window).
+- **Size of the SUSY effect.** Compared like for like (same flavour regime), supersymmetry lowers the minimum M₁ by only about 1.1–2. The larger drops in Table 3 (up to about 5×, e.g. VIII 3.4×10¹⁰ → 7×10⁹) come from moving into the three-flavour regime, not from supersymmetry itself. For III, tan β = 30 is slightly worse than the SM.
+- **Gravitino tension.** The MSSM minima (≈ 7×10⁹ to 5×10¹¹ GeV) remain above the usual reheating bound T_RH ≲ 10⁹–10¹⁰ GeV for a 0.1–1 TeV gravitino. The lowest values exist only through the three-flavour switch.
 
-**Limitations.** This is an approximate MSSM treatment, not a full one: decays and inverse decays only, no scatterings, no MSSM spectator A-matrix, and N/Ñ dynamics exact only in strong washout.
+**Limitations.**
+- This is an approximate MSSM treatment: decays and inverse decays only, no scatterings, no MSSM spectator A-matrix.
+- The largest systematic is the size of the sneutrino washout enhancement. Plausible alternatives to the factor 2 used here (from 4/3 to 4) move η_B by ×0.45 to ×1.6, comparable to the whole SUSY effect.
+- The sharp 2F/3F switch makes entries near (1+tan²β)10⁹ GeV unreliable; the real transition is spread over about an order of magnitude in temperature.
 
 ## 5. Caveats
 
-- **Supersymmetry.** It is treated approximately (Section 4b). A full MSSM Boltzmann treatment with scatterings and spectator effects has not been done, and the gravitino constraint on reheating is not addressed.
+- **Supersymmetry.** It is treated approximately (Section 4b), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.
 - Inputs are the paper's three-digit values.
 - Conventions were checked independently. The Yukawa must be complex-conjugated for ULYSSES, and η_B > 0 means baryons (checked against the Littlest Seesaw benchmark, which shares authors with ULYSSES). An implicit A5 singlet contraction, L₁Y₁ + L₂Y₃ + L₃Y₂, swaps entries 2 and 3 of the columns. It is numerically harmless here.
 - The leptogenesis scans count η_B ≥ 6.1×10⁻¹⁰ as viable, assuming M₁ can be lowered to avoid overproduction.
 - ULYSSES's non-resonant equations are unreliable where the two heavy neutrinos are nearly degenerate (|x − 1| ≲ 0.1).
 - No spectator or thermal corrections beyond ULYSSES's defaults are included, and no renormalisation-group running of the light-neutrino parameters.
 - We did not examine the S4′ cases or other A5 cases.
+
+## 6. Correction: ULYSSES 3.0.2 two-flavour bug (v1.1)
+
+The v1.1 referee found that ULYSSES 3.0.2's `EtaB_2BE2F` (`fast_RHS` in `etab2BE2F.py`) leaves ε_ee out of the source term of the τ⊥ (e+μ) equation, while its washout correctly includes the e flavour. ULYSSES's own one-heavy-neutrino version (`etab1BE2F.py`) sums them (`epsbb = epsee+epsmm`). The 2DME and 2BE3F solvers are not affected. We confirmed the bug by reading the source.
+
+`code/uls_fix.py` restores ε_ee + ε_μμ and is applied to every 2BE2F run from v1.1 on. Effects:
+- **Case IX** loses its 2BE2F window, and a 2DME re-check shows it works only from a thermal initial abundance (Table 2 corrected).
+- **Cases II, III, VII and VIII:** the v1.0 conclusions stand. The fix moves individual values by up to about 30% and strengthens II at x < 1 and VIII.
+
+The v1.0 independent check used the same ULYSSES version, so it could not catch this. We plan to report the bug to the ULYSSES authors.
