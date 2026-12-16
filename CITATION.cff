@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Leptogenesis in the A5 modular fixed-point Littlest Seesaw models"
+version: "1.0"
+date-released: 2026-12-16
+authors:
+  - family-names: Butler
+    given-names: Josh
+    affiliation: "Independent researcher, Stafford, UK"
+license: MIT
+abstract: "We test whether the A5 modular fixed-point two-right-handed-neutrino models of Shang, Lu, Ding and King (arXiv:2601.09598), which predict sin^2 theta_12 = 0.305 and survive JUNO's 2026 data, can generate the observed baryon asymmetry through thermal leptogenesis. Using ULYSSES (density-matrix and Boltzmann treatments), all five viable cases can produce the observed asymmetry with the correct sign, each requiring a specific heavy-neutrino mass ordering. Case II is the most robust, for M_sol < M_atm with M1 of about 1e11 GeV."
+keywords:
+  - neutrino physics
+  - leptogenesis
+  - modular symmetry
+  - A5
+  - Littlest Seesaw
+references:
+  - type: article
+    title: "New modular fixed point models and their phenomenological implications for JUNO, T2HK and DUNE"
+    authors:
+      - family-names: Shang
+        given-names: Er-Hao
+      - family-names: Lu
+        given-names: Jun-Nan
+      - family-names: Ding
+        given-names: Gui-Jun
+      - family-names: King
+        given-names: Stephen F.
+    identifiers:
+      - type: other
+        value: "arXiv:2601.09598"
+    journal: "JHEP"
+    volume: "06"
+    year: 2026
+    start: "036"
