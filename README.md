@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25301489.svg)](https://doi.org/10.5281/zenodo.25301489)
 
+**Version 1.2.** Adds four more A5 cases (I, IV, V, VI), with an independent check (docs/independent_check_extra.md). Eight of the nine JUNO-compatible A5 cases make matter from a zero initial abundance, each with a required heavy-neutrino ordering; the two best-fitting cases (I, IV) need the highest scale (≳10¹² GeV). See note Section 4c.
+
 **Version 1.1.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which keeps the same ordering pattern for II, III, VII and VIII, with its own referee report (docs/independent_check_susy.md). v1.1 also fixes a bug in ULYSSES 3.0.2's two-flavour solver (note Section 6). As a result, **case IX is downgraded**: it now works only if the heavy neutrinos start in thermal equilibrium.
 
 This repository checks whether the five A5 modular fixed-point models of Shang, Lu, Ding & King (2026), [arXiv:2601.09598](https://arxiv.org/abs/2601.09598) (cases II, III, VII, VIII and IX), can produce the observed baryon asymmetry of the Universe through thermal leptogenesis. These models predict sin²θ₁₂ ≈ 0.305, so they remain viable after JUNO's 2026 measurements. The paper fits the neutrino data but does not compute leptogenesis. We do, using the published ULYSSES code.
@@ -14,7 +16,8 @@ This repository checks whether the five A5 modular fixed-point models of Shang, 
   - **III:** needs M_sol > M_atm.
   - **VII and VIII:** need M_sol < M_atm, from a few ×10¹⁰ GeV.
   - **IX:** only near x ≈ 0.7–0.8, and only if the heavy neutrinos start in thermal equilibrium (downgraded in v1.1).
-- All five give Σmν = 58.9 meV (m₁ = 0), inside DESI DR2's ΛCDM bound, and δ values allowed by T2K+NOvA.
+- **v1.2, four more cases:** V and VI are robust for M_sol < M_atm from ≈ 6×10¹⁰ GeV. I and IV need M_sol > M_atm and ≳ 10¹² GeV (marginal; IV is not viable below 3×10¹² GeV in a consistent one-flavour treatment). IV/VI are exact CP mirror images, and I/V approximate ones.
+- All nine give Σmν = 58.9 meV (m₁ = 0), inside DESI DR2's ΛCDM bound, and δ values allowed by T2K+NOvA.
 
 The full write-up is in [`docs/note.md`](docs/note.md).
 

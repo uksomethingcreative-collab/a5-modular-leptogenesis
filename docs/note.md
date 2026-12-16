@@ -1,12 +1,12 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.1, 16 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.2, 16 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
 Two-right-handed-neutrino (2RHN) "Littlest Seesaw" models predict the whole lepton mixing matrix from three real parameters. The best-known class, CSD(n) with n ≈ 3 (TM1 mixing), predicts sin²θ₁₂ ≈ 0.318. JUNO's 207-day result gives sin²θ₁₂ = 0.3036 ± 0.0064 [[JUNO, July 2026]](https://indico.ihep.ac.cn/event/28557/contributions/223670/attachments/104658/141298/JUNO_reactor_oscillation_chenzhiyuan.pdf), which puts TM1 about 2.3σ away.
 
-Shang, Lu, Ding and King [[arXiv:2601.09598; JHEP 06 (2026) 036]](https://arxiv.org/abs/2601.09598) scanned minimal modular fixed-point 2RHN models and found viable cases based on S4′ and A5. The A5 cases II, III, VII, VIII and IX predict sin²θ₁₂ ≈ 0.305, in good agreement with the new JUNO value. That paper fits the oscillation data. It does not discuss leptogenesis (we checked the full text through the conclusions), and leaves only the GUT embedding as future work. We test leptogenesis here.
+Shang, Lu, Ding and King [[arXiv:2601.09598; JHEP 06 (2026) 036]](https://arxiv.org/abs/2601.09598) scanned minimal modular fixed-point 2RHN models and found viable cases based on S4′ and A5. The A5 cases II, III, VII, VIII and IX predict sin²θ₁₂ ≈ 0.305, in good agreement with the new JUNO value. Cases I, IV, V and VI (0.295–0.303) are added in v1.2 (Section 4c). That paper fits the oscillation data. It does not discuss leptogenesis (we checked the full text through the conclusions), and leaves only the GUT embedding as future work. We test leptogenesis here.
 
 ## 2. Method
 
@@ -109,6 +109,44 @@ The source models are supersymmetric, so we repeated the Boltzmann analysis with
 - The largest systematic is the size of the sneutrino washout enhancement. Plausible alternatives to the factor 2 used here (from 4/3 to 4) move η_B by ×0.45 to ×1.6, comparable to the whole SUSY effect.
 - The sharp 2F/3F switch makes entries near (1+tan²β)10⁹ GeV unreliable; the real transition is spread over about an order of magnitude in temperature.
 
+## 4c. Further A5 cases I, IV, V and VI (v1.2)
+
+The paper's scan found fourteen viable A5 cases (I–XIV). Versions 1.0–1.1 covered the five with sin²θ₁₂ ≈ 0.305. Four more are compatible with JUNO's 0.3036 ± 0.0064:
+- I and V: 0.295;
+- IV and VI: 0.303.
+
+Case I has the lowest χ² of all fourteen, 1.889. Of the rest, X and XIII (0.269) are excluded by JUNO, and XI, XII and XIV (≈ 0.33) are strongly disfavoured.
+
+**Reconstruction** (`code/a5_cases_extra.py`, checked by `code/a5_extra_check.py`). The alignments and best fits are taken from the paper (Sec. 5.1.1, Tables 5–6). All four reproduce the paper's masses, angles and δ, with a fit score ≈ 0.1, using the same basis, conjugation and δ-sign convention as v1.0.
+
+Case I's Y_atm was partly illegible in our copy. The referee evaluated the A5 weight-2 modular forms directly. At τ = 7/10 + i/10, the stabiliser γ = [[1,2],[1,3]] forces components 2 and 3 to be equal. The forms give exactly (1, y, y) with y = (−3+11i)/(13√2), which is the reading we used, and every alternative fails the fit badly. The direct evaluation also reproduces the case IV and V alignments at τ = i.
+
+**Scan** (`code/a5_scan_extra.py`, data in `data/a5_extra_scan_*.json`):
+- grid and solvers as in v1.0: 2DME from zero initial abundance, 2DME from thermal abundance, and 2BE2F with the Section 6 fix;
+- a one-flavour check (2BE1F, `code/a5_extra_1f.py`) for the high-mass windows.
+
+**Table 4. Leptogenesis in cases I, IV, V, VI.** x = M_sol/M_atm; M₁ is the lighter heavy neutrino.
+
+| Case (χ²) | Required ordering | Smallest M₁ that works | Notes |
+|---|---|---|---|
+| V (9.3) | x < 1, robust in all three treatments | ≈ 6×10¹⁰ GeV for x ≤ 1/5, rising to ≈ 2×10¹¹ at x = 1/2 | Its x > 1 window (1.5–5) appears only with thermal initial abundance, so it is not robust. |
+| VI (13.8) | x < 1, robust in all three | ≈ 6×10¹⁰ GeV for x ≤ 1/5, rising to ≈ 1.1×10¹¹ at x = 2/3 | Its x > 1 window (1.5–3) appears only in 2DME from zero, so it is not robust. |
+| I (1.9) | x > 1 only | Between ≈ 2×10¹¹ (2DME, thermal start) and ≈ 1.9×10¹² GeV (one-flavour, x ≳ 10) | High scale. The treatments disagree in size, and at x = 1.5 also in sign, so it is not robust there. |
+| IV (3.6) | x > 1 only | Between ≈ 5×10¹¹ (2DME) and 3.2×10¹² GeV (one-flavour, x ≥ 10) | In a consistent one-flavour treatment it is not viable below our 3×10¹² GeV cut-off. Marginal. |
+
+No case has an x < 1 window for I or IV below 3×10¹² GeV. All four have m₁ = 0 and Σmν ≈ 58.9 meV, inside the DESI bound.
+
+**Structure.** IV and VI are exact CP-and-μ↔τ mirror images of each other: their flavour invariants are [a, b, c] and [−a, −c, −b]. I and V are approximate mirrors. This explains why each pair prefers opposite orderings, and it is a useful consistency check.
+
+**Interpretation.** The two cases that fit the oscillation data best, I and IV, are the ones that make matter only at the highest scale (≳ 10¹² GeV), where the different treatments disagree most. In the supersymmetric versions they would also be under the strongest gravitino pressure. Cases V and VI behave like II, VII and VIII: robust for M_sol < M_atm from about 10¹¹ GeV.
+
+**Overall, across the nine JUNO-compatible A5 cases (I–IX).**
+- **Robust from a zero initial abundance at M₁ ≲ 10¹¹ GeV:** II, V, VI, VII and VIII. All need M_sol < M_atm.
+- **Needing M_sol > M_atm:** III (≈ 4–8×10¹¹ GeV), and I and IV (≳ 10¹² GeV, marginal).
+- **Thermal initial abundance only:** IX.
+
+An independent check of these four cases is in docs/independent_check_extra.md.
+
 ## 5. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 4b), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.
@@ -117,7 +155,7 @@ The source models are supersymmetric, so we repeated the Boltzmann analysis with
 - The leptogenesis scans count η_B ≥ 6.1×10⁻¹⁰ as viable, assuming M₁ can be lowered to avoid overproduction.
 - ULYSSES's non-resonant equations are unreliable where the two heavy neutrinos are nearly degenerate (|x − 1| ≲ 0.1).
 - No spectator or thermal corrections beyond ULYSSES's defaults are included, and no renormalisation-group running of the light-neutrino parameters.
-- We did not examine the S4′ cases or other A5 cases.
+- We did not run leptogenesis for the S4′ cases. JUNO already disfavours them: cases A and B predict sin²θ₁₂ = 0.318 (2.2σ), and C and D predict 0.333 (4.6σ). The A5 cases X–XIV are excluded or strongly disfavoured by JUNO (Section 4c) and were not run.
 
 ## 6. Correction: ULYSSES 3.0.2 two-flavour bug (v1.1)
 
