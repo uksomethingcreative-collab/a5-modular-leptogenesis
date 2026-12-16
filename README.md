@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25297339.svg)](https://doi.org/10.5281/zenodo.25297339)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25301489.svg)](https://doi.org/10.5281/zenodo.25301489)
 
 **Version 1.1.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which keeps the same ordering pattern for II, III, VII and VIII, with its own referee report (docs/independent_check_susy.md). v1.1 also fixes a bug in ULYSSES 3.0.2's two-flavour solver (note Section 6). As a result, **case IX is downgraded**: it now works only if the heavy neutrinos start in thermal equilibrium.
 
@@ -41,6 +41,6 @@ cd ../susy && python validate.py && python a5_susy.py   # supersymmetric re-run
 
 ## Author and licence
 
-Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.0 (2026), Zenodo, doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339). See also `CITATION.cff`.
+Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.1 (2026), Zenodo, doi:[10.5281/zenodo.25301489](https://doi.org/10.5281/zenodo.25301489) (v1.0: doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339)). See also `CITATION.cff`.
 
 The code is released under the MIT licence (`LICENSE`), and the text under CC BY 4.0.
