@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.0, 16 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.1, 16 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
@@ -66,9 +66,49 @@ The A5 modular fixed-point models that fit JUNO's 2026 data can also explain the
 
 These ordering requirements are a new constraint on model building. They also show that leptogenesis in these models can be sensitive to the initial abundance of the heavy neutrinos when x is between about 1.5 and 5.
 
+## 4b. Supersymmetric re-run (v1.1)
+
+The source models are supersymmetric, so we repeated the Boltzmann analysis with the main MSSM modifications. The patch is in `susy/susy_uls.py`, implemented on top of ULYSSES 2BE2F/2BE3F:
+
+- **CP asymmetry.** The MSSM loop function f(y) = √y[2/(1−y) − ln((1+y)/y)] replaces the SM one, and the lepton-number-conserving self-energy term doubles.
+- **Couplings and masses.** h = m_D/v_u, m*_MSSM = sin²β × 1.58×10⁻³ eV, and g* = 228.75.
+- **Sneutrinos.** Their decays and inverse decays double both the source and the washout. That treatment is valid in strong washout; here K ≈ 50.
+- **Conversion.** a_sph = 8/23, with g* dilution.
+- **Flavour regime.** Two-flavour for (1+tan²β)10⁹ < M₁ < (1+tan²β)10¹² GeV, three-flavour below.
+
+**Validation.**
+- With SM settings, the patched CP asymmetries reproduce ULYSSES exactly.
+- The MSSM/SM loop ratio tends to 2 in the hierarchical limit.
+- On the hierarchical CSD(3) benchmark, η_MSSM/η_SM = 1.26, close to the literature estimate of about √2 in strong washout.
+
+**Table 3. Smallest lighter-N mass (GeV) giving η_B ≥ 6.1×10⁻¹⁰ with the correct sign.** Grid: M₁ ∈ {1, 3, 10, 30, 100}×10¹⁰. A dash means none up to 10¹² GeV.
+
+| Case, x = M_sol/M_atm | SM (2BE2F) | MSSM, tan β = 5 | MSSM, tan β = 30 |
+|---|---|---|---|
+| II, x = 0.1–0.3 | 3×10¹¹ | 1×10¹¹ | 1×10¹¹ |
+| II, x = 0.5 | 10¹² | 3×10¹¹ | 1×10¹¹ |
+| II, x = 0.7 | – | – | 1×10¹¹ |
+| II, x = 1.5–10 | 10¹² | 10¹² | 10¹² |
+| III, x < 1 | – | – | – |
+| III, x = 1.5–10 | 10¹² | 10¹² | 10¹² |
+| VII, x = 0.1–0.3 | 3×10¹⁰ | 3×10¹⁰ | 3×10¹⁰ |
+| VII, x = 0.5–0.7 | 10¹¹ | 3×10¹⁰–10¹¹ | 3×10¹⁰–10¹¹ |
+| VII, x > 1 | – | – | – |
+| VIII, x = 0.1 | 10¹¹ | 10¹⁰ | 10¹⁰ |
+| VIII, x = 0.3–0.7 | 10¹¹ | 10¹¹ | 3×10¹⁰ |
+| VIII, x > 1 | – | – | – |
+| IX, x = 0.7 only | 10¹² | 3×10¹¹ | 10¹² |
+
+**Result.** Supersymmetry leaves the qualitative picture unchanged.
+- **Orderings.** The required heavy-neutrino orderings are the same: II, VII and VIII want M_sol < M_atm; III needs M_sol > M_atm; IX works only near x ≈ 0.7.
+- **Mass bounds.** The bounds shift down by up to a factor of about 3, in line with the expected SUSY enhancement. The results are similar for tan β = 5 (two-flavour regime) and tan β = 30 (mostly three-flavour).
+- **Gravitino tension.** Reheating temperatures T_RH ≳ M₁ ~ 10¹⁰–10¹¹ GeV remain in tension with the gravitino bound unless the gravitino is heavy.
+
+**Limitations.** This is an approximate MSSM treatment, not a full one: decays and inverse decays only, no scatterings, no MSSM spectator A-matrix, and N/Ñ dynamics exact only in strong washout.
+
 ## 5. Caveats
 
-- **Supersymmetry.** The original models are formulated in N = 1 global supersymmetry. Our calculation uses ULYSSES's Standard-Model leptogenesis equations. In the supersymmetric version, sneutrinos and superpartners change the CP asymmetries and washouts by factors of order one, and tan β shifts the flavour regimes. Thermal leptogenesis at M₁ ≳ 10¹⁰–10¹¹ GeV also sits in tension with the gravitino bound on the reheating temperature unless the gravitino is heavy. The CP-asymmetry loop function also differs (the self-energy part doubles), so results at mild mass ratios (x ≈ 1–5) are the most likely to change. A supersymmetric re-run is the main open check.
+- **Supersymmetry.** It is treated approximately (Section 4b). A full MSSM Boltzmann treatment with scatterings and spectator effects has not been done, and the gravitino constraint on reheating is not addressed.
 - Inputs are the paper's three-digit values.
 - Conventions were checked independently. The Yukawa must be complex-conjugated for ULYSSES, and η_B > 0 means baryons (checked against the Littlest Seesaw benchmark, which shares authors with ULYSSES). An implicit A5 singlet contraction, L₁Y₁ + L₂Y₃ + L₃Y₂, swaps entries 2 and 3 of the columns. It is numerically harmless here.
 - The leptogenesis scans count η_B ≥ 6.1×10⁻¹⁰ as viable, assuming M₁ can be lowered to avoid overproduction.
