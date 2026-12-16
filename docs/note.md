@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.2, 16 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.3, 16 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
@@ -147,44 +147,45 @@ No case has an x < 1 window for I or IV below 3×10¹² GeV. All four have m₁ 
 
 An independent check of these four cases is in docs/independent_check_extra.md.
 
-## 4d. Renormalisation-group running of the predictions (draft, v1.3)
+## 4d. Renormalisation-group running of the predictions (v1.3)
 
 The paper compares its predictions directly with low-energy data. If the modular structure is imposed at a high scale Λ, the effective neutrino mass operator runs down to the electroweak scale. At one loop, in the charged-lepton-diagonal basis, only y_τ matters: κ_ij(low) = κ_ij(Λ) · exp[−C(y_i² + y_j²)Δt/16π²], with C = −3/2 in the SM and +1 in the MSSM (Antusch et al., hep-ph/0108005, hep-ph/0305273). We apply this to each case's mass matrix in the same basis used for the leptogenesis runs (`running/rg_running.py`, `running/tanb_limits.py`; outputs stored alongside).
 
 **Setup.**
-- MSSM y_τ = 0.0100 √(1+tan²β), held constant, with M_SUSY = 1 TeV.
+- MSSM y_τ = 0.0100 √(1+tan²β), held constant, with M_SUSY = 1 TeV. Table 5 below uses the referee's coupled one-loop running of y_τ (with y_τ(1 TeV) = 0.0102 √(1+tan²β)) instead. The constant-y_τ version is in `running/tanb_limits_output.txt`; its edges differ by up to about 6 units of tan β.
 - Λ = 10¹¹ GeV (the seesaw scale), or 2×10¹⁶ GeV (an upper bound for structure imposed at the GUT scale).
 
 **Results.**
-- **SM, and MSSM with tan β ≲ 10:** shifts in sin²θ₁₂ are below 0.0006, well under JUNO's 0.0064, so negligible.
-- **MSSM at large tan β:** sin²θ₁₂ increases towards low energy. The shift ranges from +0.001 to +0.003 at tan β = 30 (Λ = 10¹¹), up to +0.008 to +0.016 at tan β = 50 (Λ = GUT). sin²θ₂₃ rises by up to 0.03; δ moves by less than 2°. Because each case's sin²θ₁₂ is fixed by its alignment (its first PMNS column), refitting η, r and m_a cannot undo the shift.
+- **SM, and MSSM with tan β ≲ 10:** shifts in sin²θ₁₂ are at most 0.0006 (SM: below 10⁻⁵), well under JUNO's 0.0064, so negligible.
+- **MSSM at large tan β:** sin²θ₁₂ increases towards low energy. The shift ranges from +0.001 to +0.003 at tan β = 30 (Λ = 10¹¹), up to +0.005 to +0.016 at tan β = 50 (Λ = GUT). The spread between cases follows cos δ through the O(θ₁₃) term: it is smallest for VII and IX and largest for II, III and VIII. sin²θ₂₃ rises by up to 0.03; δ moves by less than 2°. Because each case's sin²θ₁₂ is fixed by its alignment (its first PMNS column), refitting η, r and m_a cannot undo the shift (η and r can still move sin²θ₁₂ by about ±0.001 through sin²θ₁₃ within its 3σ range).
 
 **Table 5. tan β range keeping low-scale sin²θ₁₂ within JUNO's 1σ / 2σ** (0.3036 ± 0.0064).
 
 | Case | sin²θ₁₂ (no running) | Λ = 10¹¹ GeV | Λ = 2×10¹⁶ GeV |
 |---|---|---|---|
-| I | 0.2950 | ≥ 29 / any | 22–56 / any |
-| II | 0.3047 | ≤ 38 / ≤ 56 | ≤ 29 / ≤ 43 |
-| III | 0.3044 | ≤ 38 / ≤ 56 | ≤ 30 / ≤ 43 |
-| IV | 0.3032 | ≤ 52 / any | ≤ 40 / ≤ 56 |
-| V | 0.2947 | ≥ 36 / any | ≥ 28 / any |
-| VI | 0.3032 | ≤ 52 / any | ≤ 40 / ≤ 56 |
-| VII | 0.3044 | any / any | ≤ 53 / any |
-| VIII | 0.3055 | ≤ 34 / ≤ 53 | ≤ 26 / ≤ 41 |
-| IX | 0.3045 | any / any | ≤ 50 / any |
+| I | 0.2950 | ≥ 30 / any | 25–51 / ≤ 56 |
+| II | 0.3047 | ≤ 38 / ≤ 52 | ≤ 32 / ≤ 43 |
+| III | 0.3044 | ≤ 39 / ≤ 52 | ≤ 32 / ≤ 44 |
+| IV | 0.3032 | ≤ 50 / any | ≤ 41 / ≤ 52 |
+| V | 0.2947 | ≥ 37 / any | 31–56 / any |
+| VI | 0.3032 | ≤ 49 / any | ≤ 41 / ≤ 51 |
+| VII | 0.3044 | ≤ 59 / any | ≤ 50 / any |
+| VIII | 0.3055 | ≤ 35 / ≤ 50 | ≤ 29 / ≤ 41 |
+| IX | 0.3045 | ≤ 57 / any | ≤ 48 / ≤ 59 |
 
-("any" means over 2 ≤ tan β ≤ 60.)
+("any" means over 2 ≤ tan β ≤ 60. Coupled one-loop running of y_τ, no SUSY threshold corrections, independently reproduced in docs/independent_check_running.md.)
 
 **Interpretation.**
-- In the supersymmetric versions, JUNO's sin²θ₁₂ already correlates with tan β case by case. The 0.305 group (II, III, VIII) prefers tan β ≲ 30 if the structure is set at the GUT scale. Cases I and V sit below JUNO's central value and are pulled towards it by large tan β.
-- JUNO's final precision on sin²θ₁₂ is expected to be well under 1%. At that point this becomes a sharp, case-by-case constraint on tan β, which collider searches probe independently.
+- In the supersymmetric versions, JUNO's sin²θ₁₂ already correlates with tan β case by case. The 0.305 group (II, III, VIII) prefers tan β ≲ 30 at 1σ if the structure is set at the GUT scale. Cases I and V sit below JUNO's central value and are pulled towards it by large tan β.
+- JUNO's final precision on sin²θ₁₂ is expected to be about ±0.0016 (0.5%) after 6 years and ±0.0010 after 20 (arXiv:2204.13249). At that point this becomes a sharp, case-by-case constraint on tan β, which collider searches probe independently.
 
 **Limitations.**
-- One loop, with y_τ held constant: we estimate ±20% on the shifts at large tan β. tan β-enhanced threshold corrections to y_τ at M_SUSY can add to this.
-- Neutrino-Yukawa effects between the heavy-neutrino thresholds and Λ are not included. For the couplings of the viable points (|Y_ν| ≲ 0.1), they contribute ≲ 10⁻³ to the exponent, below the τ effect for tan β ≳ 15.
+- One loop. Coupled one-loop running of y_τ changes ε_τ, relative to holding y_τ constant, by −25% to −7% for tan β ≤ 30, by +12% at tan β = 50, and by +60% at tan β = 60 (Λ = GUT). tan β-enhanced thresholds (Δ_b, Δ_τ) add a further −10% to +40% at tan β = 50. Entries near tan β ≳ 50 are therefore indicative only.
+- Neutrino-Yukawa effects between the heavy-neutrino thresholds and Λ: at the viable points |Y_ν| ≲ 0.03 (M ≤ 10¹² GeV), giving ≲ 10⁻⁴ in the exponent. These terms have the form Xᵀm + mX with X = Y_ν†Y_ν, which annihilates the massless eigenvector, so they cannot move the first PMNS column. Their effect on sin²θ₁₂ is about 10⁻⁶.
+- The analytic cross-check (Antusch et al.) needs the O(θ₁₃) terms; the leading θ₁₂ formula alone is off by a factor 0.5–1.5 for these m₁ = 0 cases. Exact first-order perturbation theory matches our numerical shifts to 0.1%.
 - The GUT-scale numbers assume no other new physics between the seesaw and GUT scales.
 
-## 4e. Which experiment tests which case (draft, v1.3)
+## 4e. Which experiment tests which case (v1.3)
 
 The predictions are the paper's best fits (Table 5 of the source), shown with our leptogenesis status. Supersymmetric running at large tan β shifts sin²θ₂₃ by up to +0.03 and δ by less than 2° (Section 4d).
 
