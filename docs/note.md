@@ -212,6 +212,41 @@ The predictions are the paper's best fits (Table 5 of the source), shown with ou
 - **Σmν (cosmology).** All cases have m₁ = 0 and Σmν ≈ 58.9 meV, the minimum allowed for normal ordering. DESI DR2 + CMB already gives < 59.2 meV (95%, ΛCDM). Forecasts reach σ(Σmν) ≈ 15 meV (Planck+DESI) down to about 7 meV (Stage-4 CMB with future galaxy surveys; arXiv:2412.04959). A cosmological detection near 59 meV would support these models. A robust bound below about 58 meV would exclude them, together with all normal-ordering spectra, and would point to a problem in the cosmological model instead.
 - **Neutrinoless double-beta decay.** m_ββ ≈ 2–4 meV is far below next-generation reach (LEGEND-1000, nEXO: ~10–20 meV), so these experiments do not test the models. A positive signal in the next generation would rule them all out.
 
+## 4f. Resonant leptogenesis at low scale (draft, v1.4)
+
+The hierarchical results need M₁ ≳ 10¹⁰–10¹² GeV, which in the supersymmetric versions conflicts with the gravitino bound on reheating. The standard way out is to make the two heavy neutrinos nearly degenerate, so the CP asymmetry is resonantly enhanced.
+
+**Setup.**
+- Scan: lighter mass M ∈ {10³, 10⁴, 10⁶, 10⁸} GeV, splitting d = (M_heavy − M_light)/M_light from 10⁻¹² to 10⁻⁴, both orderings (`code/a5_resonant.py`, `code/a5_resonant_window.py`, `data/a5_resonant.json`).
+- Solvers: ULYSSES 2RESsp (with low-temperature spectator effects) and 2RESmix. ULYSSES's own `__init__` flags the plain 2RES solver as buggy, so it is not used.
+- Same Yukawa construction and sign convention as Sections 2–4.
+
+**Results.** Each ordering gives a single sign at every one of its 20 scan points, and the two solvers agree on the sign at every point (their magnitudes differ by up to about 1.7×). This gives a clean rule for each case:
+
+| Ordering that makes matter | Cases | Agrees with the hierarchical result? |
+|---|---|---|
+| M_sol < M_atm | II, V, VI, VII, VIII | yes, all five |
+| M_atm < M_sol | I, III, IV | yes |
+| M_atm < M_sol | IX | no: its fragile hierarchical window (x ≈ 0.7–0.8, thermal start only) has the opposite ordering |
+
+So for eight of the nine cases, the required ordering is the same in the hierarchical regime (M₁ ~ 10¹⁰–10¹² GeV) and the resonant regime (M down to ~TeV). The ordering is a property of each model, not of the scale.
+
+**How the sign is set.** Summed over flavours, the resonant asymmetry is proportional to Im[(h†h)₁₂²] multiplied by the sign of the mass splitting.
+- For I and III–VIII, this total sets the sign of η_B directly.
+- For II and IX, the total has the opposite sign. The result is driven by the electron flavour, which carries a smaller asymmetry but is much more weakly washed out (|h_e|² is about 7× smaller than |h_μ|², |h_τ|²). These two cases are therefore flavour-driven, and more sensitive to the washout treatment.
+
+**How degenerate the masses must be.** All nine cases reach η_B ≥ 6.1×10⁻¹⁰ in both solvers down to M ≈ 10³ GeV, for:
+- d ≲ 10⁻⁹ (III, VII: ≲ 3×10⁻¹⁰) at M = 10³ GeV;
+- d ≲ 10⁻⁸ at 10⁴ GeV;
+- d ≲ 10⁻⁶ at 10⁶ GeV.
+
+The upper limit on d grows roughly in proportion to M. The decay widths are Γ/M ≈ 10⁻¹⁴–10⁻¹¹ over this range. Such a degeneracy needs a reason: in these modular models the two heavy-neutrino masses come from separate singlet mass terms, so a degenerate pair would need an extra symmetry or a coincidence. We do not provide one.
+
+**Limitations.**
+- Classical Boltzmann equations with a regulated resonant CP asymmetry. Flavour coherence and N₁–N₂ oscillation effects at d ≲ Γ/M are not captured; a density-matrix treatment would be needed there.
+- Non-supersymmetric. In the MSSM the sneutrinos would roughly double both source and washout, as in Section 4b.
+- At M ~ TeV, sphaleron decoupling near 130 GeV matters. 2RESsp includes low-temperature spectator factors but not a full electroweak-crossover treatment.
+
 ## 5. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 4b), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.
