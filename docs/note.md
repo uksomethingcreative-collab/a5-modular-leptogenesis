@@ -483,6 +483,15 @@ Today's data mildly prefer the hot fork. The size of that preference depends on 
     
     Studies of these proposed missions find that T_RH can be measured when it is about 10^6.5–10^7.5 GeV (arXiv:1406.1666), and that a detection of the flat spectrum gives a lower bound on T_RH (arXiv:1010.5246). A future space interferometer would therefore separate the forks cleanly. It would see a knee in the cool fork and a flat spectrum in the hot fork, which the CMB tilt cannot do.
 
+**Can the wide hill reheat hot enough?** (`inflaton/inflation/coupling_window_output.txt`). The hot fork needs T_RH ≥ 1.4×10¹⁰ GeV, which means an inflaton decay width Γ ≥ 275 GeV for m_φ ≈ 2.2–2.4×10¹³ GeV. The coupling must also not spoil the hill: the one-loop correction during inflation, with the field at φ ≈ μ_hill, must stay below about 1% of V₀.
+
+| Channel | Moderate hill (p = 6, μ = 30 M_Pl) | Steepest hill (p = 64, μ = 364 M_Pl) |
+|---|---|---|
+| φ → HH, coupling μ_H φ\|H\|² | 3.9×10⁸ to 2.1×10¹² GeV: open | 4.1×10⁸ to 2.1×10¹¹ GeV: open |
+| φ → NN, Yukawa y | 1.8×10⁻⁵ to 1.7×10⁻⁴: open | needs y ≥ 1.7×10⁻⁵ but flatness allows y ≤ 1.5×10⁻⁵: closed |
+
+So the main line is self-consistent. A trilinear Higgs coupling, with the sign that keeps the Higgs stable during inflation, reheats the universe hot enough for thermal leptogenesis in case VIII. For the steepest hills the inflaton cannot instead feed the heavy neutrinos directly, because the field excursion is too large. The same flatness limit caps T_RH at roughly 10¹³–10¹⁴ GeV, so the hot fork's practical n_s ceiling is about 0.967, not the instant-reheating value of 0.968. These estimates use a crude one-loop criterion (logarithm ≈ 10, 1% of V₀) and should be read as orders of magnitude.
+
 Caveats: instantaneous inflaton decay; production during reheating at temperatures above T_RH is not included; and BR(φ → N₁N₁) ≈ 1 is assumed, which needs an inflaton coupled mainly to the right-handed neutrinos.
 
 ### 8.3 Feasibility: the flavour modulus as the inflaton (exploratory)
