@@ -13,7 +13,13 @@ Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), 
   - IX works only from a thermal initial abundance.
 - The two best-fitting cases (I and IV) are among the hardest to make work.
 
-**Supersymmetry.** The source models are supersymmetric, so these scales are in tension with gravitino bounds. The note estimates supersymmetric effects, renormalisation-group running and low-scale resonant options. It also shows that the source paper's modular assignments cannot themselves make the two heavy neutrinos degenerate.
+**Supersymmetry.** The source models are supersymmetric. A full MSSM density-matrix treatment keeps every ordering conclusion and lowers the required scale by about 2–3× for II, VI, VII and VIII (lowest: VIII, 7.7×10⁹ GeV). The gravitino is then the binding constraint. With a gravitino of 0.1–1 PeV, only VIII and V survive, and they need a higgsino LSP of about 100–125 GeV. With a gravitino above about 1–40 PeV, all the M_sol < M_atm cases survive. The source paper's modular assignments cannot themselves make the two heavy neutrinos degenerate.
+
+**Also in the note:**
+- a joint GUT-scale fit with the baryon asymmetry included, which leaves every low-energy prediction unchanged to ≤ 0.5°;
+- flavour-decoherence and scattering checks, which show exactly where I, III and IV are treatment-dependent;
+- a detailed workup of case VIII: δ = 215–217°, sin²θ₂₃ = 0.569–0.585, testable at DUNE and Hyper-K;
+- an SU(5) feasibility study, which finds a no-go for the direct embedding and a way around it.
 
 | Case | sin²θ₁₂ | δ | Ordering needed | M₁ (GeV) | Status |
 |---|---|---|---|---|---|
@@ -30,8 +36,10 @@ Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), 
 Each ordering is tied to the sign of sin δ that the case predicts: CP conjugation flips both δ and the asymmetry.
 
 The full write-up is in [`docs/note.md`](docs/note.md). Its sections cover:
-- the supersymmetric version;
-- renormalisation-group running;
+- the supersymmetric version and the gravitino;
+- renormalisation-group running and the joint high-scale fit;
+- case VIII in detail;
+- SU(5) feasibility;
 - which experiment tests which case;
 - low-scale outlook;
 - validation, including a benchmark against King, Molina Sedgwick and Rowley (2018) and a bug found in ULYSSES 3.0.2, which has been reported upstream.

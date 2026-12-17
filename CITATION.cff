@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below."
 title: "Leptogenesis in the A5 modular fixed-point Littlest Seesaw models"
-version: "1.7"
+version: "1.8"
 date-released: 2026-12-17
 doi: 10.5281/zenodo.25330852
 authors:
@@ -9,7 +9,7 @@ authors:
     given-names: Josh
     affiliation: "Independent researcher, Stafford, UK"
 license: MIT
-abstract: "Thermal leptogenesis for the nine A5 modular fixed-point two-right-handed-neutrino models of Shang, Lu, Ding and King (arXiv:2601.09598) that are compatible with JUNO 2026. In a non-supersymmetric treatment (ULYSSES density-matrix and Boltzmann solvers), eight of the nine can produce the observed baryon asymmetry from zero initial abundance, each requiring a specific heavy-neutrino ordering; V, VI, VII and VIII are robust from about 3-6e10 GeV, I, III and IV need about 1e12 GeV. Supersymmetric effects, RG running, low-scale resonant options and a bug in ULYSSES 3.0.2 are also discussed."
+abstract: "Thermal leptogenesis for the nine A5 modular fixed-point two-right-handed-neutrino models of Shang, Lu, Ding and King (arXiv:2601.09598) that are compatible with JUNO 2026. In a non-supersymmetric treatment (ULYSSES density-matrix and Boltzmann solvers), eight of the nine can produce the observed baryon asymmetry from zero initial abundance, each requiring a specific heavy-neutrino ordering. V, VI, VII and VIII are robust from about 2-6e10 GeV; I, III and IV need 2e11-1e12 GeV and depend on high-temperature scattering physics. Also included: a joint GUT-scale fit including the baryon asymmetry; flavour and scattering checks; a full MSSM density-matrix treatment with gravitino and LHC constraints (only VIII and V survive for a 0.1-1 PeV gravitino); a detailed study of case VIII (delta = 216 deg, upper-octant theta23); an SU(5) feasibility no-go; and a bug in ULYSSES 3.0.2."
 keywords:
   - neutrino physics
   - leptogenesis

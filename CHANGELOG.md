@@ -2,7 +2,9 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
-## Unreleased
+## 1.8 (2026-12-17)
+
+DOI: pending (added after the Zenodo release).
 
 Joint high-scale fit (note Section 9.8, code in `refit/`): parameters set at the GUT scale, SM running to M_Z, η_B from ULYSSES 2DME included in the fit. δ moves by at most 0.5°, sin²θ₂₃ by at most 0.002, χ²_min unchanged; the orderings are unchanged; the fit fixes M₁ (2×10¹⁰–1.6×10¹¹ GeV for II and V–VIII, 2×10¹¹–10¹² GeV for I, III, IV in 2DME from zero, still treatment-dependent). Flavour and scattering checks at the refit points (note Section 9.9): ULYSSES 2DME is already the full three-flavour density matrix. Decoherence-rate uncertainty changes η_B by under 30% (I: factor 1.6; IV at x = 3 fragile). ΔL = 1 scatterings at T ≤ M₁ change η_B by 3–16%. For I, III and IV, the full BDP scattering prescription changes it by factors of 0.2 to −0.3, entirely from T > M₁, where that prescription is least reliable. This pins down what "treatment-dependent" means for those cases.
 
