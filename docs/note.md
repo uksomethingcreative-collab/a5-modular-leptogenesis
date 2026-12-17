@@ -687,6 +687,21 @@ The reason is structural. In mapping A the top-family column is Y_atm, which has
 
 So the "sizes from the up quarks" idea holds up as an effective relation for the neutrino sector. As a full quark–lepton unified model it is not yet viable, and quark mixing is the obstacle to solve.
 
+### 8.9 One round on quark mixing: can the down quarks have their own fixed point?
+
+Section 8.8 found that the minimal Pati–Salam embedding of mapping A predicts |V_cb| ≈ 0.6. The reason is that the quark doublets inherit the large mixing of the Dirac columns while the down quarks follow the charged leptons. This round tests whether giving the down quarks their own modular structure fixes this. The hope was that it would turn the problem into a prediction. Code is in `quarks/`.
+
+**Step 1: the down quarks must be split from the charged leptons, and minimal Pati–Salam can't do that.** Small CKM needs V_dL ≈ V_uL. Large PMNS needs V_eL = U_ℓ ≠ V_uL. So d and e must differ in their left rotations by large angles. With the renormalisable Pati–Salam operators, each operator gives e/d = 1 ((1,2,2)) or −3 ((15,2,2)). Write Y_e = −3X + Z and Y_d = X + Z, with X carrying the charged-lepton structure and Z the down structure. The leak of Z into e is ρ/3 and the leak of X into d is 1/ρ, where ρ = |Z|/|X|. The best achievable is ρ = √3, which leaves both leaks at 1/√3 ≈ 0.58. That is far from the clean split needed. The split needs either a higher-dimensional operator with a zero Clebsch, or a tuned mixture of the two bidoublets' down-type vevs. Either way that is one extra, adjusted parameter.
+
+**Step 2, strict test: down modulus exactly at its own fixed point.** If b and s both come from one modulus τ_d at a fixed point, residual symmetry makes V_dL the eigenbasis of the stabiliser. This mirrors U_ℓ being the ST eigenbasis at ω. We enumerated all A5 elements of order 3 and 5 in the doublets' representation. There are 16 distinct eigenbases, and each has 6 assignments to (d, s, b), giving 96 options with no free parameters. **All 96 fail** for VIII, V, VI and VII: |V_cb| ≥ 0.2 in every option (best |V_cb| = 0.68 for VIII, 0.27 for V).
+
+**Step 3, loose test: b and s columns independently at any non-degenerate fixed-point direction (63 directions), or along the Dirac directions.** That gives 4,160 pairs, and none passes.
+- *b aligned with the top column (same modulus and form):* |V_cb| ≈ 2×10⁻⁴ and |V_ub| ≈ 0. This is the right *pattern* (small mixing) but 200× too small.
+- *Cabibbo angle:* with b along the top, 2–3 of the 63 fixed-point directions for s give |V_us| within 10% of 0.225 (VIII 3, V 2, VI 3, VII 0). Random directions would give about 1.2 (p ≈ 0.02 each). So this is consistent with chance and is not evidence.
+- *V_cb and V_ub:* these need the bottom column tilted by about 2.4° (0.042 rad) from the top column toward the charm vector, plus about 0.2° toward the up vector. At an exact fixed point the column is either exactly aligned or an eigenvector of another element, which the strict test showed is far too misaligned. So V_cb needs a **small deviation from a fixed point** (a separate down modulus with |u| ~ 0.04). It is not a residual-symmetry prediction.
+
+**Verdict.** The fixed-point idea does not predict quark mixing. Down quarks exactly at a fixed point are ruled out (all 96 options). The working version needs three extra ingredients: a tuned bidoublet mixture to split d from e, a bottom column held aligned with the top but tilted by about 2.4°, and a strange-column direction chosen from 63. That *accommodates* the CKM matrix, much as King's Pati–Salam models do with extra down-sector operators, but predicts nothing. Quark mixing is the "small departures from alignment" story, not the "symmetry fixes the shapes" story. This fits the "shapes, not sizes" picture of Section 8.6: residual symmetries fix the lepton shapes, while the small quark angles look like sizes (deviations), and the symmetry does not set them. We stop here and record the quark sector as an open problem for any unified version of these models.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

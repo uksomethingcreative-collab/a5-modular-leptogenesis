@@ -1,0 +1,40 @@
+
+=== VIII (L ~ 3'): STRICT down fixed point: 16 distinct stabiliser eigenbases x 6 orderings = 96 options; 0 pass (chi2<3)
+   order-3 point: |V_us| 0.199 |V_cb| 0.6769 |V_ub| 0.0001  chi2 23086.8
+   order-3 point: |V_us| 0.980 |V_cb| 0.6769 |V_ub| 0.0001  chi2 24211.5
+   order-5 point: |V_us| 0.644 |V_cb| 0.5138 |V_ub| 0.1657  chi2 61296.6
+   LOOSE: 63 fixed-point directions (+Y_atm, Y_sol) -> 4160 (b,s) pairs; 0 pass (chi2<3)
+   b=Y_atm s=fp#46: |V_us| 0.225 |V_cb| 0.0001 |V_ub| 0.0000  chi2 123.8
+   b=Y_atm s=fp#34: |V_us| 0.225 |V_cb| 0.0001 |V_ub| 0.0000  chi2 123.8
+   b=Y_atm s=fp#0: |V_us| 0.218 |V_cb| 0.0000 |V_ub| 0.0000  chi2 125.1
+   b,s from the SAME directions as t,c: |V_us| 0.0000 |V_cb| 0.00022 |V_ub| 0.00000
+
+=== V (L ~ 3): STRICT down fixed point: 16 distinct stabiliser eigenbases x 6 orderings = 96 options; 0 pass (chi2<3)
+   order-3 point: |V_us| 0.691 |V_cb| 0.2671 |V_ub| 0.0665  chi2 10566.3
+   order-3 point: |V_us| 0.720 |V_cb| 0.2671 |V_ub| 0.0665  chi2 10622.6
+   order-3 point: |V_us| 0.661 |V_cb| 0.8341 |V_ub| 0.0001  chi2 36288.2
+   LOOSE: 63 fixed-point directions (+Y_atm, Y_sol) -> 4160 (b,s) pairs; 0 pass (chi2<3)
+   b=Y_atm s=fp#35: |V_us| 0.237 |V_cb| 0.0002 |V_ub| 0.0001  chi2 123.6
+   b=Y_atm s=fp#29: |V_us| 0.241 |V_cb| 0.0001 |V_ub| 0.0000  chi2 124.6
+   b=Y_atm s=fp#32: |V_us| 0.308 |V_cb| 0.0001 |V_ub| 0.0000  chi2 137.7
+   b,s from the SAME directions as t,c: |V_us| 0.0000 |V_cb| 0.00020 |V_ub| 0.00000
+
+=== VI (L ~ 3'): STRICT down fixed point: 16 distinct stabiliser eigenbases x 6 orderings = 96 options; 0 pass (chi2<3)
+   order-3 point: |V_us| 0.655 |V_cb| 0.7644 |V_ub| 0.0001  chi2 30246.6
+   order-3 point: |V_us| 0.755 |V_cb| 0.7644 |V_ub| 0.0001  chi2 30435.9
+   order-3 point: |V_us| 0.685 |V_cb| 0.8563 |V_ub| 0.1255  chi2 65597.8
+   LOOSE: 63 fixed-point directions (+Y_atm, Y_sol) -> 4160 (b,s) pairs; 0 pass (chi2<3)
+   b=Y_atm s=fp#17: |V_us| 0.241 |V_cb| 0.0002 |V_ub| 0.0001  chi2 123.8
+   b=Y_atm s=fp#14: |V_us| 0.242 |V_cb| 0.0002 |V_ub| 0.0000  chi2 124.1
+   b=Y_atm s=fp#43: |V_us| 0.246 |V_cb| 0.0001 |V_ub| 0.0000  chi2 125.0
+   b,s from the SAME directions as t,c: |V_us| 0.0000 |V_cb| 0.00022 |V_ub| 0.00000
+
+=== VII (L ~ 3): STRICT down fixed point: 16 distinct stabiliser eigenbases x 6 orderings = 96 options; 0 pass (chi2<3)
+   order-3 point: |V_us| 0.193 |V_cb| 0.1965 |V_ub| 0.1931  chi2 67208.0
+   order-3 point: |V_us| 0.962 |V_cb| 0.1965 |V_ub| 0.1931  chi2 68278.9
+   order-3 point: |V_us| 0.193 |V_cb| 0.9654 |V_ub| 0.1931  chi2 114622.7
+   LOOSE: 63 fixed-point directions (+Y_atm, Y_sol) -> 4160 (b,s) pairs; 0 pass (chi2<3)
+   b=Y_atm s=fp#49: |V_us| 0.196 |V_cb| 0.0001 |V_ub| 0.0000  chi2 126.1
+   b=Y_atm s=fp#41: |V_us| 0.280 |V_cb| 0.0001 |V_ub| 0.0000  chi2 130.0
+   b=Y_atm s=fp#44: |V_us| 0.304 |V_cb| 0.0002 |V_ub| 0.0001  chi2 135.3
+   b,s from the SAME directions as t,c: |V_us| 0.0000 |V_cb| 0.00022 |V_ub| 0.00000

@@ -27,6 +27,13 @@ Embedding test (note Section 8.8, code in `sizes/`).
 - **Georgi–Jarlskog disfavoured:** it is now disfavoured in y_μ/y_s and the double ratio (2510.01312).
 - **Breaking scales:** non-SUSY Pati–Salam chains cannot reach M_atm ≈ 10¹⁴ GeV (without D-parity, v_R too low) or are excluded by proton decay (with D-parity). Supersymmetric Pati–Salam is required.
 
+Quark-mixing round (note Section 8.9, code in `quarks/`):
+- **Renormalisable Pati–Salam Clebsches cannot split down quarks from charged leptons:** the best achievable leakage is 1/√3.
+- **Down quarks exactly at their own fixed point are excluded:** all 96 stabiliser eigenbases give |V_cb| ≥ 0.2.
+- **Aligning b with the top gives the right small-mixing pattern,** but |V_cb| comes out about 200× too small. V_cb needs a ~2.4° tilt, i.e. a deviation from a fixed point.
+- **Cabibbo-angle hits from fixed-point s directions are at chance level** (2–3 of 63 against about 1.2 expected).
+- **Conclusion:** quark mixing can be accommodated but not predicted; it is recorded as an open problem.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)
