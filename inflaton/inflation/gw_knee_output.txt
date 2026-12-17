@@ -1,0 +1,6 @@
+cool fork, MSSM edge               T_RH 3e+06 GeV -> knee at 0.09 Hz
+cool fork                          T_RH 1e+07 GeV -> knee at 0.3 Hz
+cool fork, upper                   T_RH 1e+08 GeV -> knee at 3 Hz
+hot fork, lowest (SM, case VIII)   T_RH 1e+10 GeV -> knee at 3.7e+02 Hz
+hot fork                           T_RH 1e+13 GeV -> knee at 2.7e+05 Hz
+plateau Omega_GW h^2 for r = 0.03 at 1 Hz: 3.7e-17 ; for r = 0.01: 1.3e-17

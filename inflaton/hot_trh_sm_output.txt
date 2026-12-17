@@ -1,0 +1,11 @@
+VIII M1 3.0e+10  z_RH 1.02  T_RH 2.93e+10
+VIII M1 5.0e+10  z_RH 3.53  T_RH 1.41e+10
+VIII M1 8.0e+10  z_RH 4.86  T_RH 1.64e+10
+VIII M1 1.2e+11  z_RH 5.52  T_RH 2.17e+10
+VIII M1 2.0e+11  z_RH 6.14  T_RH 3.26e+10
+VIII SM lowest T_RH 1.41e+10 GeV at M1 5.0e+10
+V M1 5.0e+10  z_RH 1.06  T_RH 4.73e+10
+V M1 8.0e+10  z_RH 3.87  T_RH 2.07e+10
+V M1 1.2e+11  z_RH 4.61  T_RH 2.60e+10
+V M1 2.0e+11  z_RH 5.32  T_RH 3.76e+10
+V SM lowest T_RH 2.07e+10 GeV at M1 8.0e+10

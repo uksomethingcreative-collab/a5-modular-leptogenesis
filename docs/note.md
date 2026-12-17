@@ -473,6 +473,16 @@ The required T_RH falls as 1/M₁, the analytic non-thermal scaling, down to the
 
 Today's data mildly prefer the hot fork. The size of that preference depends on whether DESI BAO is included, and DESI BAO is itself in about 2–3σ tension with the CMB under ΛCDM. In both forks the highest-n_s members sit at r ≈ 0.033–0.034, so r does not separate them. The forks' best n_s differ by 0.0037, which is only about 1.9σ at a future σ(n_s) = 0.002. The fork is therefore a lean, not a decisive test. It is also sensitive to the equation of state during reheating, here assumed matter-like. What does separate the forks is supersymmetry: the cool fork is what supersymmetric versions need at about 10⁷ GeV, while the hot fork needs either no supersymmetry or a gravitino heavier than about a PeV. A measurement of r well below 0.03 would put the whole hilltop family, and both forks, under pressure.
 
+**Narrowing the hot fork.**
+
+- *Its lower edge.* In the SM the lowest reheating temperature for thermal leptogenesis is 1.4×10¹⁰ GeV for case VIII (at M₁ ≈ 5×10¹⁰ GeV) and about 2×10¹⁰ GeV for V (`inflaton/hot_trh_sm_output.txt`). These are close to the MSSM values of Section 5.2.
+- *n_s and r cannot pin T_RH on their own.* At a measured r = 0.03, n_s moves by about 0.0027 between T_RH = 10¹⁰ GeV and instant reheating. It moves by about 0.0045 between hill shapes p = 4 and p → ∞ (`inflaton/inflation/hot_band_output.txt`). The two effects are degenerate, so the CMB constrains a combination of the hill's shape and the reheating temperature. The hot fork predicts n_s = 0.961–0.968 at r = 0.03, and 0.959–0.968 at r = 0.02. A robust n_s ≥ 0.970 would exclude the whole family, in both forks.
+- *The decisive test is the inflationary gravitational-wave background at 0.1–10 Hz.* Modes that re-entered the horizon during reheating are suppressed, and the knee sits at f ≈ 1.4 Hz × (T_RH/10⁷ GeV) in the convention of Nakayama et al. (arXiv:0802.2452). Our own horizon-entry estimate is about 5 times lower (`inflaton/inflation/gw_knee_output.txt`).
+    - For the cool fork, with T_RH = 3×10⁶–10⁸ GeV, the knee falls inside the DECIGO/BBO band.
+    - For the hot fork, with T_RH ≥ 1.4×10¹⁰ GeV, the knee is at kHz or above, and the band sees a flat plateau of Ω_GW h² ≈ 4×10⁻¹⁷ for r = 0.03.
+    
+    Studies of these proposed missions find that T_RH can be measured when it is about 10^6.5–10^7.5 GeV (arXiv:1406.1666), and that a detection of the flat spectrum gives a lower bound on T_RH (arXiv:1010.5246). A future space interferometer would therefore separate the forks cleanly. It would see a knee in the cool fork and a flat spectrum in the hot fork, which the CMB tilt cannot do.
+
 Caveats: instantaneous inflaton decay; production during reheating at temperatures above T_RH is not included; and BR(φ → N₁N₁) ≈ 1 is assumed, which needs an inflaton coupled mainly to the right-handed neutrinos.
 
 ## 9. Validation
