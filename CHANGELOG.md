@@ -14,6 +14,10 @@ Protected modulus as dark matter (note Section 8.5): no testable version. It wou
 
 Shapes, not sizes (note Section 8.6): case VIII's ±1° δ needs all three moduli within |u| ≲ 10⁻³ of their fixed points; the landscape-typical 10⁻⁵ moves δ by 0.01°. A charged-lepton hierarchy from near-fixed-point deviations (|u| ~ 0.06) is incompatible with VIII.
 
+Where the sizes come from (note Section 8.7, code in `sizes/`). We imposed an SO(10)-like relation (Dirac singular values = f·(y_c, y_t), f = 1 for the 10, f = 3 for the 126) with each case's fitted m_a and r, so the seesaw predicts both Majorana masses. For case VIII the natural branch (top-like coupling on N_atm) gives N_sol lightest, M₁ ≈ 2.6–3.9×10¹⁰ GeV, M₂ ≈ 4–6×10¹⁴ GeV, and the observed η_B at f* = 1.6–2.3. The other branch has the wrong sign. Across all nine cases only V, VI, VII and VIII pass for 1 ≤ f ≤ 3 (the rest have the wrong sign or are too small); VIII and V also pass the gravitino bound. This is a consistency check, not a parameter-free prediction (f* lies between the 10 and 126 values).
+
+Solver fix: the loop functions ξ, f_C and f_S now use large-x series. The direct forms lost precision once the heavy-neutrino mass ratio exceeded about 10³. Our solver now agrees with ULYSSES 2DME to 0.2% down to x = 10⁻⁵. No earlier result is affected (all had M₂/M₁ < 10³).
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

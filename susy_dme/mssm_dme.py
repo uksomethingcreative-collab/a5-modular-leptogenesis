@@ -21,8 +21,15 @@ from mydme import K1, K2, xi, MPL, MTAU, MMU
 from scipy.integrate import solve_ivp
 from scipy.special import kve
 V=174.0
-def fC(y): return np.sqrt(y)*(1+1/(1-y)-(1+y)*np.log((1+y)/y))
-def fS(y): return np.sqrt(y)*(2/(1-y)-np.log((1+y)/y))
+def fC(y):
+    # loop function; series in u=1/y for large y (direct form loses all precision once y>~1e6)
+    if y>1e4:
+        u=1/y; return np.sqrt(y)*(-1.5*u-5/6*u**2-13/12*u**3)
+    return np.sqrt(y)*(1+1/(1-y)-(1+y)*np.log1p(1/y))
+def fS(y):
+    if y>1e4:
+        u=1/y; return np.sqrt(y)*(-3*u-1.5*u**2-7/3*u**3)
+    return np.sqrt(y)*(2/(1-y)-np.log1p(1/y))
 def eps_matrix(h,M,i,susy):
     hh=h.conj().T@h; E=np.zeros((3,3),complex)
     for j in range(len(M)):
@@ -33,7 +40,7 @@ def eps_matrix(h,M,i,susy):
         t2=(4/3 if susy else 2/3)/(x-1)
         E+=1j*(a-a.conj().T)*t1 + 1j*t2*(b-b.conj().T)
     return 3/(32*np.pi*hh[i,i].real)*E
-def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1e3,rtol=1e-9,atol=1e-14,flav=True,N0=None):
+def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1e3,rtol=1e-9,atol=1e-14,flav=True,N0=None,decouple2=False):
     """h_sm: 3x2 Yukawa in the SM normalisation (m_D/174 GeV), from a5_lepto.h_matrix; M: (M1,M2), M1 lighter."""
     h_sm=np.asarray(h_sm,complex)[:,:2]; M=np.asarray(M,float)[:2]
     if susy:
@@ -59,7 +66,7 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     cm=lambda A,B: A@B-B@A
     def rhs(z,y):
         N=y[:2]; n=(y[2:11]+1j*y[11:20]).reshape(3,3); dN=np.zeros(2); dn=np.zeros((3,3),complex)
-        for i in range(2):
+        for i in range(1 if decouple2 else 2):
             dN[i]=-D(Kd[i],i,z)*(N[i]-Neq(i,z))
             dn+=ns*eps[i]*D(Kd[i],i,z)*(N[i]-Neq(i,z)) - wfac*ns*0.5*W(Kw[i],i,z)*(P[i]@n+n@P[i])
         dn-=gt*cm(It,cm(It,n))+gm*cm(Im_,cm(Im_,n))

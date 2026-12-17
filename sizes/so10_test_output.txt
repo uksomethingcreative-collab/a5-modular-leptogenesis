@@ -1,0 +1,8 @@
+mu 2e+16  f=1  y_t 0.438 y_c 1.42e-03 | larger coupling on atm: M_atm 1.1e+14  M_sol 7.5e+09  x 6.8e-05 | eta_B zero-start +9.68e-11 (0.16 x obs), thermal +2.49e-10
+mu 2e+16  f=1  y_t 0.438 y_c 1.42e-03 | larger coupling on sol: M_atm 2.5e+09  M_sol 3.3e+14  x 1.3e+05 | eta_B zero-start -1.17e-12 (-0.00 x obs), thermal -1.06e-11
+mu 2e+16  f=3  y_t 0.438 y_c 1.42e-03 | larger coupling on atm: M_atm 9.9e+14  M_sol 6.8e+10  x 6.8e-05 | eta_B zero-start +1.08e-09 (1.77 x obs), thermal +1.41e-09
+mu 2e+16  f=3  y_t 0.438 y_c 1.42e-03 | larger coupling on sol: M_atm 2.3e+10  M_sol 2.9e+15  x 1.3e+05 | eta_B zero-start -3.30e-11 (-0.05 x obs), thermal -4.86e-11
+mu 1e+12  f=1  y_t 0.510 y_c 1.70e-03 | larger coupling on atm: M_atm 1.5e+14  M_sol 1.1e+10  x 7.1e-05 | eta_B zero-start +1.45e-10 (0.24 x obs), thermal +3.17e-10
+mu 1e+12  f=1  y_t 0.510 y_c 1.70e-03 | larger coupling on sol: M_atm 3.6e+09  M_sol 4.4e+14  x 1.2e+05 | eta_B zero-start -2.29e-12 (-0.00 x obs), thermal -1.32e-11
+mu 1e+12  f=3  y_t 0.510 y_c 1.70e-03 | larger coupling on atm: M_atm 1.3e+15  M_sol 9.6e+10  x 7.1e-05 | eta_B zero-start +1.53e-09 (2.50 x obs), thermal +1.96e-09
+mu 1e+12  f=3  y_t 0.510 y_c 1.70e-03 | larger coupling on sol: M_atm 3.2e+10  M_sol 4.0e+15  x 1.2e+05 | eta_B zero-start -4.92e-11 (-0.08 x obs), thermal -6.53e-11

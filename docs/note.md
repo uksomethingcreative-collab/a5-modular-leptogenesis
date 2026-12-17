@@ -599,6 +599,46 @@ Together they fix every direction, so the mixing angles, δ, the octant and the 
 
 VIII's ±1° prediction needs |u| ≲ 10⁻³. Statistical studies of flux vacua find moduli typically within |δτ| ≈ 10⁻⁵ of fixed points (Ishiguro, Okada, Otsuka, arXiv:2206.04313). At that level VIII's predictions move by about 0.01°. On the other hand, generating the charged-lepton hierarchy from the deviation itself (the near-fixed-point mechanism, with m_μ/m_τ ~ |u|) would need |u| ~ 0.06, which is incompatible with VIII's predictions. In case VIII the residual symmetry fixes shapes, and the sizes come from elsewhere.
 
+### 8.7 Where the sizes could come from: an SO(10)-like test
+
+Section 8.6 showed that the residual symmetries fix directions, not magnitudes. In the source paper, the two Majorana masses M_atm and M_sol are free constants. This section asks whether a grand-unified relation can supply them, and whether the result survives contact with leptogenesis. The test can strengthen or weaken the argument; it is not tuned to pass.
+
+**Assumption.** In SO(10) and Pati–Salam models, the neutrino Dirac matrix is tied to the up-quark Yukawas. For two right-handed neutrinos, we impose that the singular values of m_D = v [y_a Y_atm, y_s Y_sol] equal f·(y_c, y_t) at a scale μ. Here f = 1 for a Dirac mass from the 10 alone and f = 3 for the 126 Clebsch. The up-quark eigenvalue drops out with the absent third heavy neutrino. With each case's fitted m_a and r held fixed, the seesaw then *predicts* M_atm = y_a²v²/m_a and M_sol = y_s²v²/(r m_a). The density-matrix solver then predicts η_B with no further freedom. The up-quark Yukawas come from our validated SM running: y_t = 0.438 and y_c = 1.42×10⁻³ at 2×10¹⁶ GeV, matching the 2510.01312 values of 0.445 and 1.45×10⁻³.
+
+**Solver fix found on the way.** The heavy-neutrino hierarchy here is about 10⁴ in mass. At that hierarchy, the loop functions ξ(x) and f_C, f_S, evaluated directly, lose all precision once (M₂/M₁)² ≳ 10⁶; they need M₂/M₁ ≳ 10³. A run on case VIII against ULYSSES 2DME, scanning x from 0.1 down to 10⁻⁵, exposed this. The functions now switch to their large-x series. Our solver then agrees with ULYSSES to 0.2% at every hierarchy (`sizes/hier_check.py`). Every earlier result in this note had M₂/M₁ < 10³ and is unchanged; the SM-limit validation still reproduces to 10⁻⁹.
+
+**Case VIII.** There are two branches, depending on which heavy neutrino carries the top-like coupling (`sizes/so10_test.py`, `so10_fstar.py`).
+
+| Branch | M₁ (lighter) | M₂ | η_B / η_B^obs (f = 1 → 3) |
+|---|---|---|---|
+| top-like on N_atm (natural) | N_sol, 0.8–1×10¹⁰ (f = 1) to 0.7–1×10¹¹ GeV (f = 3) | N_atm, 10¹⁴–10¹⁵ GeV | +0.16 → +1.8 (μ = 2×10¹⁶); +0.24 → +2.5 (μ = 10¹²) |
+| top-like on N_sol | N_atm, 2–3×10⁹ (f = 1) to 2–3×10¹⁰ GeV (f = 3) | N_sol, 10¹⁴–10¹⁵ GeV | −0.00 → −0.08 (wrong sign, too small) |
+
+The observed value is hit on the natural branch at f* = 2.28 for a zero start and 1.85 for a thermal start (μ = 2×10¹⁶ GeV), and at f* = 1.91 and 1.55 respectively for μ = 10¹² GeV. In all cases M₁ = 2.6–3.9×10¹⁰ GeV (N_sol) and M₂ ≈ 4–6×10¹⁴ GeV. The solver's Yukawa matrix reproduces f*(y_c, y_t) to 10⁻³. The ordering is the one VIII needs (N_sol lighter), M₂ sits below the GUT scale, and M₁ sits where the hot-fork reheating of Section 8.2 (T_RH ≳ 1.4×10¹⁰ GeV) already placed it.
+
+**Does it discriminate?** We ran the same sizing for all nine cases at μ = 2×10¹⁶ GeV with a zero start (`sizes/so10_allcases.py`). η_B/η_B^obs on the natural branch:
+
+| Case | f = 1 | f = 2 | f = 3 | Verdict |
+|---|---|---|---|---|
+| VIII | +0.16 | +0.76 | +1.77 | passes, f* ≈ 2.3 (smallest) |
+| VI | +0.12 | +0.58 | +1.32 | passes, f* ≈ 2.7 |
+| VII | +0.13 | +0.55 | +1.20 | passes, f* ≈ 2.8 |
+| V | +0.12 | +0.49 | +1.11 | passes, f* ≈ 2.9 |
+| II | +0.00 | +0.01 | −0.02 | fails (far too small) |
+| III | −0.19 | −0.66 | −1.23 | fails (wrong sign) |
+| I | −0.17 | −0.67 | −1.51 | fails (wrong sign) |
+| IV | −0.06 | −0.21 | −0.33 | fails (wrong sign) |
+| IX | −0.01 | −0.07 | −0.15 | fails (wrong sign) |
+
+The other branch fails for every case (|η_B| ≤ 0.05 η_B^obs). The sign is a shape, fixed by the residual symmetries (Section 8.6), so the SO(10) sizing acts as a genuine filter. Four of nine cases pass with f between 1 and 3. Combined with the gravitino bound (Section 5.2), only **VIII and V** pass both, and VIII needs the smaller Clebsch factor.
+
+**What this does and does not show.**
+- *Strengthens:* a standard grand-unified relation, imported with no new parameters except an O(1) Clebsch factor, gives VIII the right heavy-neutrino ordering, the right sign and the right magnitude of the baryon asymmetry. It does this at the same M₁ ≈ 3×10¹⁰ GeV that the inflation analysis independently needs. The wrong branch and five of nine cases fail, so passing is not automatic.
+- *Weakens or limits:* f* ≈ 1.6–2.3 lies between the pure-10 (f = 1) and pure-126 (f = 3) values, so a realistic model needs a 10 + 126 mixture with an O(1) coefficient. This is a consistency check, not a parameter-free prediction. We have also not built the SO(10) model: we did not check the down-quark and charged-lepton relations, the left-handed rotation that aligns the up-quark basis with our U_ℓ = ST-eigenvector basis (we assumed it is absorbed), or the SO(10) breaking chain. A direct embedding of the A5 modular structure in SU(5) was already a no-go (Section 8.1), and the same obstacle would need revisiting for SO(10).
+- *Contrast with the literature:* standard SO(10)-inspired leptogenesis with three right-handed neutrinos gives M₁ ~ 10⁵ GeV (from y_u) and needs N₂ leptogenesis (Di Bari, review 2604.19434). With only two right-handed neutrinos, the y_u state is absent, the charm-like state becomes N₁, and N₁ leptogenesis works. We did not find this two-right-handed-neutrino version with (y_c, y_t) singular values in the literature (King's two-RHN papers treat the Yukawas as free). The closest related work is Ding, King, Lu and Qu's SO(10)×A4 modular model (2206.14675), which fits rather than imposes the relation and finds M₁ ~ 3–7×10¹⁰ GeV, the same scale as here.
+
+Book-level summary: the flavour modulus fixes the shapes. A grand-unified relation to the quarks can plausibly fix the sizes, and when it does, the shapes decide which cases survive. VIII is the one that survives most comfortably.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

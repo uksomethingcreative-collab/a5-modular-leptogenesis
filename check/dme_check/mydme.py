@@ -17,7 +17,10 @@ def K1(x): return kn(1,x) if x<600 else 0.0
 def K2(x): return kn(2,x) if x<600 else 1e-300
 
 def xi(x):
-    return 2/3*x*((1+x)*np.log((1+x)/x)-(2-x)/(1-x))
+    # series in u=1/x for large x: the direct form cancels catastrophically once x>~1e6
+    if x>1e4:
+        u=1/x; return 1+5/9*u+13/18*u**2
+    return 2/3*x*((1+x)*np.log1p(1/x)-(2-x)/(1-x))
 
 def eps_matrix(h,M,i):
     hh=h.conj().T@h; E=np.zeros((3,3),complex)
