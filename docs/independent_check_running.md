@@ -1,4 +1,6 @@
-# Independent check of Section 4d (RG running of the predictions)
+# Independent AI re-derivation (separate session): renormalisation-group running
+
+*These checks were made by separate AI sessions that had not seen the original work. They are not peer review. Section references in this file refer to the note's numbering at the time; see CHANGELOG.md for the current numbering.*
 
 Referee scripts (not in repo): /tmp/referee_rg/{common,c1,c1b,c3,c4,c4b,c5,c6}.py. The angles are extracted with a separately written routine, and ε_τ is computed independently. The repo's `run_m`/`eps` and `angles` are not reused.
 

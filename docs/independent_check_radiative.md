@@ -1,4 +1,6 @@
-# Independent check: radiative resonant leptogenesis (note Section 4g, draft v1.5)
+# Independent AI re-derivation (separate session): radiative resonant leptogenesis
+
+*These checks were made by separate AI sessions that had not seen the original work. They are not peer review. Section references in this file refer to the note's numbering at the time; see CHANGELOG.md for the current numbering.*
 
 Referee scripts (not committed) are in `/tmp/referee_rad/`:
 - `mine.py`: analytic leading-order RGE solved for δ = M − M₀·1 directly, my own 2×2 Takagi, and my own three-flavour resonant Boltzmann solver;

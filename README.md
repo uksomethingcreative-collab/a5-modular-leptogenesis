@@ -2,56 +2,65 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309130.svg)](https://doi.org/10.5281/zenodo.25309130)
 
-**Version 1.6.** Pre-flight checks (note Section 7): rephasing invariance; a benchmark against King, Molina Sedgwick & Rowley (2018), which reproduces their signs and phases but gives a Y_B about 3.4× smaller (ULYSSES and a standard analytic recipe agree with each other; cause not identified); fit-region robustness; and corrected robust windows for cases II and III.
+Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), JHEP 06 (2026) 036) found A5 modular fixed-point models with two right-handed neutrinos. Nine of them (cases I–IX) agree with JUNO's preliminary 2026 measurement of sin²θ₁₂. That paper does not consider leptogenesis. This repository computes thermal leptogenesis for those nine cases with the public ULYSSES code.
 
-**Version 1.5.** Adds radiative resonant leptogenesis (note Section 4g, with an independent check in docs/independent_check_radiative.md). If the two heavy neutrinos are exactly degenerate at the GUT scale, running supplies the needed splitting. In the MSSM, cases I, III, IV, V, VII and VIII then make matter within JUNO-compatible tan β windows (IV marginally); VI makes antimatter; II and IX are disfavoured. The SM version fails. Section 4h shows that the source paper's modular assignments cannot themselves enforce the degeneracy (the two heavy neutrinos always have different modular weights), so the scenario is conditional on physics beyond these models.
+**Main result (non-supersymmetric treatment).**
+- Eight of the nine cases can produce the observed baryon asymmetry from a vanishing initial heavy-neutrino abundance.
+- Each needs a specific ordering of its two heavy neutrinos:
+  - V, VI, VII and VIII work robustly with M_sol < M_atm, from M₁ ≈ 3–6×10¹⁰ GeV;
+  - II works only for 1/5 ≲ M_sol/M_atm ≲ 1/2;
+  - I, III and IV need M_atm < M_sol at ≳ 10¹² GeV, where the result is treatment-dependent;
+  - IX works only from a thermal initial abundance.
+- The two best-fitting cases (I and IV) are among the hardest to make work.
 
-**Version 1.4.** Adds resonant (near-degenerate) leptogenesis down to ~TeV, which avoids the gravitino problem of the supersymmetric versions (note Section 4f), with an independent check (docs/independent_check_resonant.md). For I and III–VIII, the ordering that makes matter is the same as in the hierarchical regime. II and IX are flavour-driven and fragile. This needs a mass degeneracy of about 10⁻⁹ at 1 TeV, which the models do not explain.
+**Supersymmetry.** The source models are supersymmetric, so these scales are in tension with gravitino bounds. The note estimates supersymmetric effects, renormalisation-group running and low-scale resonant options. It also shows that the source paper's modular assignments cannot themselves make the two heavy neutrinos degenerate.
 
-**Version 1.3.** Adds renormalisation-group running of the predictions (note Section 4d), with an independent check (docs/independent_check_running.md): negligible in the SM and for tan β ≲ 10, but at large tan β JUNO's sin²θ₁₂ constrains tan β case by case. Also adds a map of which experiment tests which case (Section 4e), and a small Page–Wootters demonstration in `demos/` (unrelated to the leptogenesis results).
+| Case | sin²θ₁₂ | δ | Ordering needed | M₁ (GeV) | Status |
+|---|---|---|---|---|---|
+| V | 0.295 | 291° | M_sol < M_atm | ≈ 6×10¹⁰ | robust |
+| VI | 0.303 | 281° | M_sol < M_atm | ≈ 6×10¹⁰ | robust |
+| VII | 0.305 | 332° | M_sol < M_atm | ≈ 3×10¹⁰–10¹¹ | robust |
+| VIII | 0.305 | 216° | M_sol < M_atm | ≈ 10¹¹ | robust |
+| II | 0.305 | 183° | 1/5 ≲ M_sol/M_atm ≲ 1/2 | ≈ 2×10¹¹ | narrow window |
+| III | 0.305 | 208° | M_atm < M_sol | ≈ 1–2×10¹² | high scale, treatment-dependent |
+| I | 0.295 | 249° | M_atm < M_sol | ≈ 0.6–2×10¹² | high scale, treatment-dependent |
+| IV | 0.303 | 259° | M_atm < M_sol | ≈ 2–3×10¹² | marginal |
+| IX | 0.305 | 357° | M_sol/M_atm ≈ 0.7–0.8 | ≈ 1–2×10¹¹ | thermal start only |
 
-**Version 1.2.** Adds four more A5 cases (I, IV, V, VI), with an independent check (docs/independent_check_extra.md). Eight of the nine JUNO-compatible A5 cases make matter from a zero initial abundance, each with a required heavy-neutrino ordering; the two best-fitting cases (I, IV) need the highest scale (≳10¹² GeV). See note Section 4c.
+Each ordering is tied to the sign of sin δ that the case predicts: CP conjugation flips both δ and the asymmetry.
 
-**Version 1.1.** The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which keeps the same ordering pattern for II, III, VII and VIII, with its own referee report (docs/independent_check_susy.md). v1.1 also fixes a bug in ULYSSES 3.0.2's two-flavour solver (note Section 6). As a result, **case IX is downgraded**: it now works only if the heavy neutrinos start in thermal equilibrium.
+The full write-up is in [`docs/note.md`](docs/note.md). Its sections cover:
+- the supersymmetric version;
+- renormalisation-group running;
+- which experiment tests which case;
+- low-scale outlook;
+- validation, including a benchmark against King, Molina Sedgwick and Rowley (2018) and a bug found in ULYSSES 3.0.2, which has been reported upstream.
 
-This repository checks whether the five A5 modular fixed-point models of Shang, Lu, Ding & King (2026), [arXiv:2601.09598](https://arxiv.org/abs/2601.09598) (cases II, III, VII, VIII and IX), can produce the observed baryon asymmetry of the Universe through thermal leptogenesis. These models predict sin²θ₁₂ ≈ 0.305, so they remain viable after JUNO's 2026 measurements. The paper fits the neutrino data but does not compute leptogenesis. We do, using the published ULYSSES code.
-
-## Headline results
-
-- All five models have non-orthogonal Dirac columns (|cos| = 0.63–0.74), so leptogenesis is not forbidden.
-- With the two heavy-neutrino masses free, all five can produce η_B ≈ 6.1×10⁻¹⁰ with the correct sign in ULYSSES (case IX only from a thermal initial abundance), but each case requires a particular heavy-neutrino ordering:
-  - **II:** robust only for 1/5 ≲ M_sol/M_atm ≲ 1/2, from M₁ ≈ 2×10¹¹ GeV (corrected in v1.6).
-  - **III:** needs M_sol > M_atm, robustly for M_sol/M_atm ≳ 5 at ≈ 1–2×10¹² GeV.
-  - **VII and VIII:** need M_sol < M_atm, from a few ×10¹⁰ GeV.
-  - **IX:** only near x ≈ 0.7–0.8, and only if the heavy neutrinos start in thermal equilibrium (downgraded in v1.1).
-- **v1.2, four more cases:** V and VI are robust for M_sol < M_atm from ≈ 6×10¹⁰ GeV. I and IV need M_sol > M_atm and ≳ 10¹² GeV (marginal; IV is not viable below 3×10¹² GeV in a consistent one-flavour treatment). IV/VI are exact CP mirror images, and I/V approximate ones.
-- All nine give Σmν = 58.9 meV (m₁ = 0), inside DESI DR2's ΛCDM bound, and δ values allowed by T2K+NOvA.
-
-The full write-up is in [`docs/note.md`](docs/note.md).
+Version history is in [`CHANGELOG.md`](CHANGELOG.md).
 
 ## Reproducing
 
 ```
 pip install -r requirements.txt
 cd code
-python a5_cases.py      # reconstructs the five cases; compare with the paper's masses
-python a5_lepto.py      # leptogenesis at benchmark points (ULYSSES)
-python a5_scan.py 2DME  # full scan (slow); results are already stored in data/
-python a5_balanced.py   # optional "balanced hill" add-on, which reads the stored scans
-cd ../susy && python validate.py && python a5_susy.py   # supersymmetric re-run
+python a5_cases.py && python a5_extra_check.py   # reconstruct the nine cases; compare with the paper
+python a5_scan.py 2DME                           # main scan (slow); results stored in data/
+python a5_scan_extra.py dme0                     # cases I, IV, V, VI
+cd ../preflight && python king2018.py && python rephasing.py && python robust_windows.py
 ```
 
 ## Contents
 
-- `susy/`: an approximate MSSM leptogenesis patch for ULYSSES, with validation and the A5 scan
-- `check/`: the independent reproduction (scripts and scan data)
-- `code/`: the reconstruction (`a5_cases.py`, `a5_mix*.py`), the leptogenesis runs (`a5_lepto.py`, `a5_scan.py`) and the add-on (`a5_balanced.py`)
-- `data/`: the stored scan grids for the 2DME and 2BE2F treatments
-- `docs/note.md`: the technical note
+- `code/`: reconstruction of the cases, leptogenesis runs, resonant scans, and `uls_fix.py` (the ULYSSES 2BE2F fix)
+- `susy/`, `running/`, `radiative/`: supersymmetric patch, RG running, radiative resonant analysis
+- `preflight/`: validation (rephasing, 2018 benchmark, fit region, robust windows)
+- `check/`: independent re-derivations' scripts, and the ULYSSES bug reproduction
+- `data/`: stored scan grids
+- `docs/note.md`: the technical note; `docs/independent_check*.md`: independent AI re-derivations; `docs/redteam_review.md`: red-team review
 - `AI_USE.md`: how AI tools were used
 
-## Author and licence
+## Author, citation and licence
 
-Josh Butler, independent researcher, Stafford, UK. Cite as: J. Butler, *Leptogenesis in the A5 modular fixed-point Littlest Seesaw models*, v1.3 (2026), Zenodo, doi:[10.5281/zenodo.25309130](https://doi.org/10.5281/zenodo.25309130) (v1.2: doi:[10.5281/zenodo.25308878](https://doi.org/10.5281/zenodo.25308878); v1.1: doi:[10.5281/zenodo.25301489](https://doi.org/10.5281/zenodo.25301489); v1.0: doi:[10.5281/zenodo.25297339](https://doi.org/10.5281/zenodo.25297339)). See also `CITATION.cff`.
+Josh Butler, independent researcher, Stafford, UK. Cite via `CITATION.cff` or the DOI badge above (each version also has its own DOI, listed in CHANGELOG.md).
 
 The code is released under the MIT licence (`LICENSE`), and the text under CC BY 4.0.

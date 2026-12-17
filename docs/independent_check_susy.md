@@ -1,4 +1,6 @@
-# Referee report: approximate MSSM re-run (note Section 4b, Table 3)
+# Independent AI re-derivation (separate session): approximate supersymmetric re-run
+
+*These checks were made by separate AI sessions that had not seen the original work. They are not peer review. Section references in this file refer to the note's numbering at the time; see CHANGELOG.md for the current numbering.*
 
 Scope: `susy/susy_uls.py`, `susy/validate.py`, `susy/a5_susy.py`, `susy/a5_susy_scan.json`, `code/a5_lepto.py`, `code/a5_cases.py`, and ULYSSES 3.0.2 as installed (`/usr/local/lib/python3.13/site-packages/ulysses`). All my scripts are in `/tmp/referee_susy` (`t1_eps.py` … `t9_exact.py`). Nothing in the repo was edited apart from this file.
 

@@ -1,4 +1,6 @@
-# Referee report: leptogenesis in the A5 modular 2RHN cases II, III, VII, VIII and IX (Shang, Lu, Ding & King, arXiv:2601.09598)
+# Independent AI re-derivation (separate session): leptogenesis in A5 cases II, III, VII, VIII and IX
+
+*These checks were made by separate AI sessions that had not seen the original work. They are not peer review. Section references in this file refer to the note's numbering at the time; see CHANGELOG.md for the current numbering.*
 
 Working directory: check/. Scripts: model.py, reps.py, vecs.py, phys.py, obs.py, fitperm.py, uly.py, a5h.py, ls_bench.py, grid.py, scan.py (output in scan.json), analyse.py and cmp.py.
 I did my own reproduction first, then compared it with the scripts in code/.
@@ -47,7 +49,7 @@ Paper values are in brackets. m₂ and m₃ match to better than 0.1%.
 - Flipping to η = −2π/3 gives δ = +86.7° and EtaB = −3.5×10⁻¹⁰.
 - This matches King et al.'s statement that M_atm ≪ M_sol with η > 0 and δ ≈ −87° gives a positive baryon asymmetry.
 - The code structure agrees: ULYSSES's ε = −ε_Covi, and normfact = +0.013, so positive EtaB means baryons.
-- Caveat: the benchmark paper and ULYSSES share authors, so this is a consistency check, not a fully independent one.
+- Caveat: a single benchmark is a consistency check of the sign convention, not a proof. (An earlier version of this file wrongly said the benchmark paper and ULYSSES share authors; they do not.)
 
 **Note on the code (one real bug, now fixed).** My first δ-extraction helper wrongly conjugated U. I caught it by round-tripping ULYSSES's own U(): δ = −87° came back as +87°. Every number above uses the corrected helper.
 

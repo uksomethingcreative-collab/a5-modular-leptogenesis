@@ -1,0 +1,31 @@
+# Changelog
+
+Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
+
+## 1.6
+
+Pre-flight checks (rephasing invariance; benchmark against King, Molina Sedgwick and Rowley 2018; fit-region robustness; robust windows re-derived), which narrowed the windows for cases II and III. Red-team review (docs/redteam_review.md). Note restructured, with an abstract and headline table, logical section numbering and related literature added. A false statement about authorship of the 2018 benchmark removed. DESI bounds updated. The Page–Wootters demonstration moved out of this repository.
+
+## 1.5
+
+Adds radiative resonant leptogenesis (note Section 4g, with an independent check in docs/independent_check_radiative.md). If the two heavy neutrinos are exactly degenerate at the GUT scale, running supplies the needed splitting. In the MSSM, cases I, III, IV, V, VII and VIII then make matter within JUNO-compatible tan β windows (IV marginally); VI makes antimatter; II and IX are disfavoured. The SM version fails. Section 4h shows that the source paper's modular assignments cannot themselves enforce the degeneracy (the two heavy neutrinos always have different modular weights), so the scenario is conditional on physics beyond these models.
+
+## 1.4
+
+Adds resonant (near-degenerate) leptogenesis down to ~TeV, which avoids the gravitino problem of the supersymmetric versions (note Section 4f), with an independent check (docs/independent_check_resonant.md). For I and III–VIII, the ordering that makes matter is the same as in the hierarchical regime. II and IX are flavour-driven and fragile. This needs a mass degeneracy of about 10⁻⁹ at 1 TeV, which the models do not explain.
+
+## 1.3 (doi:10.5281/zenodo.25309130)
+
+Adds renormalisation-group running of the predictions (note Section 4d), with an independent check (docs/independent_check_running.md): negligible in the SM and for tan β ≲ 10, but at large tan β JUNO's sin²θ₁₂ constrains tan β case by case. Also adds a map of which experiment tests which case (Section 4e), and a small Page–Wootters demonstration in `demos/` (unrelated to the leptogenesis results).
+
+## 1.2 (doi:10.5281/zenodo.25308878)
+
+Adds four more A5 cases (I, IV, V, VI), with an independent check (docs/independent_check_extra.md). Eight of the nine JUNO-compatible A5 cases make matter from a zero initial abundance, each with a required heavy-neutrino ordering; the two best-fitting cases (I, IV) need the highest scale (≳10¹² GeV). See note Section 4c.
+
+## 1.1 (doi:10.5281/zenodo.25301489)
+
+The key conventions and results were reproduced by an independent check (see docs/independent_check.md). New in v1.1: an approximate supersymmetric re-run (`susy/`), which keeps the same ordering pattern for II, III, VII and VIII, with its own referee report (docs/independent_check_susy.md). v1.1 also fixes a bug in ULYSSES 3.0.2's two-flavour solver (note Section 6). As a result, **case IX is downgraded**: it now works only if the heavy neutrinos start in thermal equilibrium.
+
+## 1.0 (doi:10.5281/zenodo.25297339)
+
+Leptogenesis for A5 cases II, III, VII, VIII and IX with ULYSSES (2DME and 2BE2F): each case requires a specific heavy-neutrino ordering. Independent check in docs/independent_check.md.

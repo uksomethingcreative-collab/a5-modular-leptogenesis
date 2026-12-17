@@ -1,4 +1,6 @@
-# Referee report: A5 cases I, IV, V and VI (v1.2 extension)
+# Independent AI re-derivation (separate session): A5 cases I, IV, V and VI
+
+*These checks were made by separate AI sessions that had not seen the original work. They are not peer review. Section references in this file refer to the note's numbering at the time; see CHANGELOG.md for the current numbering.*
 
 Independent check of `code/a5_cases_extra.py`, `a5_extra_check.py`, `a5_scan_extra.py`, `a5_extra_analyse.py`, `a5_extra_1f.py` and `data/a5_extra_scan_*.json`. My own scripts are in `/tmp/referee_extra/` (not part of the repo): `a5grp.py`, `rep_check.py`, `orbit.py`, `forms2.py` (modular forms), `recon.py`, `hcmp.py`, `drive.py`, `cmpgrid.py`, `highM.py`, `numstab.py` and `thresh.py`. ULYSSES 3.0.2 is used throughout. Where 2BE2F is used, the `uls_fix` patch is applied, and `drive.py` asserts that it is.
 
