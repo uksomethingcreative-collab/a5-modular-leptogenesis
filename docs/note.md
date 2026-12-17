@@ -639,6 +639,54 @@ The other branch fails for every case (|η_B| ≤ 0.05 η_B^obs). The sign is a 
 
 Book-level summary: the flavour modulus fixes the shapes. A grand-unified relation to the quarks can plausibly fix the sizes, and when it does, the shapes decide which cases survive. VIII is the one that survives most comfortably.
 
+### 8.8 Testing the embedding: down quarks, quark mixing, the third heavy neutrino and the breaking chain
+
+Section 8.7 found that a continuous factor f ≈ 2 reproduces η_B. Here we ask whether a real grand-unified embedding delivers this. In a real embedding the factor is discrete, and the same structure also has to get the down quarks, the charged leptons, quark mixing and the symmetry-breaking scales right. Code and outputs are in `sizes/` (`ps_tests.py`, `mappingB_eps.py`, `ps_mssm.py`). Literature numbers are quoted with arXiv references; GUT-scale Yukawas come from 2510.01312 unless stated.
+
+**Which group.** In SO(10), each generation's L and N^c sit in one 16, so they must carry the same flavour representation and modular weight. Our cases have L as a triplet and N_atm, N_sol as singlets, so **direct SO(10) embedding is excluded**. This is the same structural obstacle as the SU(5) no-go of Section 8.1. Pati–Salam (PS, SU(4)×SU(2)_L×SU(2)_R) keeps (Q, L) in (4,2,1) and (u^c, d^c, e^c, N^c) in (4̄,1,2), so the left/right split is allowed. Modular A4 PS models with exactly this split exist (Ding, Jiang, King, Lu, Qu, 2404.06520, models 3–4). In PS the operator coupling L to F^c_i gives the up-quark column and the Dirac column i together, differing only by a **discrete** Clebsch: f_i = 1 from (1,2,2) or 3 from (15,2,2). The same holds for down quarks versus charged leptons.
+
+**Two ways to assign the families.** Mapping A (ours): N_atm ↔ top family, N_sol ↔ charm family, and the up-family heavy neutrino is decoupled. Mapping B (King's PS models, 1406.7005, 1705.01555, 1710.03229): N_atm ↔ up, N_sol ↔ charm, and the top-family heavy neutrino is heavy (~10^15–10^16 GeV).
+
+**(1) Leptogenesis with discrete Clebsches, mapping A** (SM, μ = 2×10¹⁶ GeV, zero start). η_B depends only on f_c, because N_sol is the decaying state; f_t changes only M_atm (1.1–1.3×10¹⁴ GeV for f_t = 1, about 10¹⁵ GeV for f_t = 3).
+
+| Case | f_c = 1 | f_c = 3 | M_sol at f_c = 3 |
+|---|---|---|---|
+| VIII | 0.16 | 1.77 | 6.8×10¹⁰ GeV |
+| V | 0.12 | **1.11** | 6.0×10¹⁰ GeV |
+| VI | 0.12 | 1.32 | 7.0×10¹⁰ GeV |
+| VII | 0.13 | 1.21 | 5.6×10¹⁰ GeV |
+
+MSSM (tan β = 10, 2510.01312 Yukawas), f_c = 3, zero start: VIII 1.71, V 1.37, VI 1.24, VII 2.24. f_c = 1 fails for every case. **The Clebsch that leptogenesis selects, (15,2,2) on the second family, is the textbook Georgi–Jarlskog assignment.** No continuous factor is needed. V lands within 11% (SM); VIII overshoots by about 1.8×. That overshoot is comparable to the inputs' spread: η_B ∝ M₁ ∝ y_c², the running scale, initial conditions, and the ±1σ fit region.
+
+**(2) The third heavy neutrino.** Mapping A: the up-family state has |m_D| = f_u y_u v ≈ 0.5–1.5 MeV. It leaves the light spectrum and the asymmetry untouched (contamination < 0.1 meV, washout K < 0.1) for M₃ > 2.4×10⁶ GeV (f_u = 1) or 2.2×10⁷ GeV (f_u = 3). This is easily satisfied. Mapping B: the top-family state adds (y_t v)²/M₃ to the light masses: 5.8 meV at 10¹⁵ GeV and 0.58 meV at 10¹⁶ GeV. Staying below 0.1 meV needs M₃ > 5.8×10¹⁶ GeV.
+
+**(3) Mapping B fails leptogenesis for our cases.** With the top neutrino in the loop and its column along τ (the best direction for CKM; see below), ε(N_sol) is at most 1.1×10⁻⁷ (VIII) and 4.7×10⁻⁸ (V) at M₃ = 10¹⁵ GeV. That point already spoils the two-neutrino predictions. ε falls as 1/M₃ (≤ 10⁻⁸ at 10¹⁶ GeV), compared with 3.3×10⁻⁶ (VIII) and 1.5×10⁻⁶ (V) in mapping A. The very light N_atm (10⁴–10⁵ GeV, K ≈ 37) then washes out further. In the pure two-neutrino limit η_B ≈ 0. So of the two assignments, only ours can make the asymmetry.
+
+**(4) Down quarks and charged leptons.** In PS, family 3 with (1,2,2) predicts y_τ = y_b, and family 2 with (15,2,2) predicts y_μ = 3 y_s. Measured GUT-scale ratios (2510.01312): SM y_τ/y_b ≈ 1.59, y_μ/y_s ≈ 4.40, y_e/y_d ≈ 0.41. MSSM with thresholds: y_τ/y_b ≈ 1.31–1.35, y_μ/y_s = 4.33 ± 0.06, y_e/y_d = 0.410 ± 0.007. Our own SM run gives y_b/y_τ = 0.62 at 2×10¹⁶ GeV, consistent. The double ratio (y_μ/y_s)(y_d/y_e) = 10.58 ± 0.11 excludes pure Georgi–Jarlskog (9) by more than 4σ (2510.01312). So the Clebsch that leptogenesis selects for the up/neutrino sector cannot also be the whole story in the down/charged-lepton sector. Down and charged lepton need a different bidoublet mixture from up and neutrino, or a non-minimal operator such as the 9/2 option in 1406.7005. This costs at least one extra parameter. It is not fatal, but the "one operator per family" picture is not enough.
+
+**(5) Quark mixing: the main failure of mapping A.** In PS, Q shares L's flavour structure. So V_uL is fixed by the Dirac columns (up to the per-column Clebsches), and if down quarks and charged leptons come from the same operators, V_dL = V_eL. At the fixed point, the charged-lepton columns are residual-symmetry eigenvectors, so V_dL is exactly U_ℓ. The prediction is then CKM = V_uL† in the charged-lepton mass basis:
+
+| Case | \|V_us\| | \|V_cb\| | \|V_ub\| | \|V_tb\| |
+|---|---|---|---|---|
+| VIII (mapping A) | 0.29 | 0.57 | 0.49 | 0.66 |
+| V | 0.42 | 0.69 | 0.37 | 0.62 |
+| VI | 0.40 | 0.55 | 0.40 | 0.74 |
+| VII | 0.47 | 0.76 | 0.31 | 0.58 |
+| observed | 0.225 | 0.042 | 0.0037 | 0.999 |
+
+The reason is structural. In mapping A the top-family column is Y_atm, which has large e, μ and τ components, and that large lepton mixing is inherited by the quarks. Mapping B avoids this because the top column is free and can point along τ. With that best choice |V_cb| and |V_ub| come out at the observed size (0.016–0.038 and 0.006–0.012), but |V_us| is 0.44–0.96. King's models fix the Cabibbo angle with extra down-sector operators (1406.7005, 1705.01555, 1710.03229). So the leptogenesis-viable assignment (A) and the CKM-friendly assignment (B) are different. **Mapping A can only survive if the down quarks get their own left rotation of about 35° away from the charged leptons**, which means a large, non-minimal down sector (as in 1705.01555, where an adjoint 45_H splits Y_d from Y_e). The down quarks would then not sit at the residual-symmetry point. That is a real cost, not a small correction.
+
+**(6) Breaking chain.** The heavy masses in mapping A are fixed by the seesaw: M_atm ≈ 1.1–1.7×10¹⁴ GeV (f_t = 1) and M_sol ≈ 6×10¹⁰ GeV (f_c = 3). They need a right-handed breaking scale v_R ≳ M_atm/√(4π) ≈ 3–5×10¹³ GeV.
+- *Non-SUSY SO(10) → PS without D-parity:* M_I = 10^9.4 (two-loop) or 10^11.1 (one-loop), M_GUT = 10^16.3–10^16.6. Proton decay is allowed (τ_p ~ 10^38 yr), but v_R is 300–30,000× too low for M_atm (1911.11411).
+- *Non-SUSY SO(10) → PS with D-parity:* M_I = 10^13.6–10^13.7. Our own one-loop check gives 10^13.7. M_atm would then just about be reachable (y_R ≈ 3), but M_GUT = 10^14.9 gives τ_p ~ 3×10^31 yr. That is excluded by Super-K (> 2.4×10^34 yr, 2010.16098).
+- *SUSY PS* breaking near 10¹⁶ GeV reaches both scales with perturbative couplings, and the MSSM numbers in (1) apply. Here the earlier gravitino results matter: VIII and V survive for a 0.1–1 PeV gravitino (Section 5.2). M_sol ≈ 6×10¹⁰ GeV then needs T_RH of about 10¹⁰ GeV or more, which is the hot fork.
+
+**Verdict.**
+- *Strengthens:* the up-quark sizing survives with a discrete, textbook Clebsch. The factor-2 tuning of Section 8.7 is gone: the (15,2,2) assignment lands η_B within a factor 2 for all four surviving cases, and V within about 10%. Our family assignment is the only one of the two that makes the asymmetry. The extra heavy neutrino is harmless.
+- *Weakens:* in its minimal form the embedding fails on quark mixing (|V_cb| ≈ 0.6 against 0.04). The same Clebsch is disfavoured in the down/charged-lepton ratios. Non-SUSY breaking chains cannot supply M_atm. A working model therefore needs supersymmetric Pati–Salam (not SO(10)) plus a non-minimal down sector carrying its own large mixing.
+
+So the "sizes from the up quarks" idea holds up as an effective relation for the neutrino sector. As a full quark–lepton unified model it is not yet viable, and quark mixing is the obstacle to solve.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

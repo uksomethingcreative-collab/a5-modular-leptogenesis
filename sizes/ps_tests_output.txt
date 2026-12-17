@@ -1,0 +1,73 @@
+GUT-scale (2e16, SM) y_t 0.4376 y_c 1.424e-03 y_u 2.82e-06
+
+=== case VIII
+ Mapping A (atm<->t, sol<->c): up-matrix column weights y_atm 0.438 y_sol 2.10e-03
+   f_t=1 f_c=1 : M_atm 1.6e+14 M_sol 1.6e+10  eta_B/obs +0.37
+   f_t=1 f_c=3 : M_atm 1.6e+14 M_sol 1.4e+11  eta_B/obs +3.57
+   f_t=3 f_c=1 : M_atm 1.4e+15 M_sol 1.6e+10  eta_B/obs +0.37
+   f_t=3 f_c=3 : M_atm 1.4e+15 M_sol 1.4e+11  eta_B/obs +3.57
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.4e+06 GeV (f_u=1)
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.2e+07 GeV (f_u=3)
+   predicted CKM, A: |V_us| 0.289 |V_cb| 0.568 |V_ub| 0.488 |V_tb| 0.663   (observed 0.225, 0.042, 0.0037, 0.999)
+ Mapping B (atm<->u, sol<->c, top RHN decoupled): weights y_atm 4.16e-06 y_sol 1.42e-03
+   f_u=1 f_c=1 : M_atm 1.4e+04 M_sol 7.1e+09  eta_B/obs -0.000
+   f_u=1 f_c=3 : M_atm 1.4e+04 M_sol 6.4e+10  eta_B/obs -0.000
+   f_u=3 f_c=1 : M_atm 1.3e+05 M_sol 7.1e+09  eta_B/obs -0.000
+   f_u=3 f_c=3 : M_atm 1.3e+05 M_sol 6.4e+10  eta_B/obs -0.000
+   top-family RHN harmless only if M_3 > 5.8e+16 GeV (f_t=1)
+   top-family RHN harmless only if M_3 > 5.2e+17 GeV (f_t=3)
+   predicted CKM, B (best free top direction, |t|=[0.013 0.013 1.   ]): |V_us| 0.961 |V_cb| 0.016 |V_ub| 0.009 |V_tb| 1.000   (observed 0.225, 0.042, 0.0037, 0.999)
+
+=== case V
+ Mapping A (atm<->t, sol<->c): up-matrix column weights y_atm 0.438 y_sol 1.71e-03
+   f_t=1 f_c=1 : M_atm 6.9e+14 M_sol 1.4e+10  eta_B/obs +0.25
+   f_t=1 f_c=3 : M_atm 6.9e+14 M_sol 1.3e+11  eta_B/obs +2.31
+   f_t=3 f_c=1 : M_atm 6.2e+15 M_sol 1.4e+10  eta_B/obs +0.25
+   f_t=3 f_c=3 : M_atm 6.2e+15 M_sol 1.3e+11  eta_B/obs +2.31
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.4e+06 GeV (f_u=1)
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.2e+07 GeV (f_u=3)
+   predicted CKM, A: |V_us| 0.420 |V_cb| 0.691 |V_ub| 0.367 |V_tb| 0.623   (observed 0.225, 0.042, 0.0037, 0.999)
+ Mapping B (atm<->u, sol<->c, top RHN decoupled): weights y_atm 3.38e-06 y_sol 1.42e-03
+   f_u=1 f_c=1 : M_atm 4.1e+04 M_sol 9.7e+09  eta_B/obs -0.000
+   f_u=1 f_c=3 : M_atm 4.1e+04 M_sol 8.7e+10  eta_B/obs -0.000
+   f_u=3 f_c=1 : M_atm 3.7e+05 M_sol 9.7e+09  eta_B/obs -0.000
+   f_u=3 f_c=3 : M_atm 3.7e+05 M_sol 8.7e+10  eta_B/obs -0.000
+   top-family RHN harmless only if M_3 > 5.8e+16 GeV (f_t=1)
+   top-family RHN harmless only if M_3 > 5.2e+17 GeV (f_t=3)
+   predicted CKM, B (best free top direction, |t|=[0.011 0.037 0.999]): |V_us| 0.442 |V_cb| 0.038 |V_ub| 0.006 |V_tb| 0.999   (observed 0.225, 0.042, 0.0037, 0.999)
+
+=== case VI
+ Mapping A (atm<->t, sol<->c): up-matrix column weights y_atm 0.438 y_sol 1.86e-03
+   f_t=1 f_c=1 : M_atm 1.5e+14 M_sol 1.6e+10  eta_B/obs +0.28
+   f_t=1 f_c=3 : M_atm 1.5e+14 M_sol 1.4e+11  eta_B/obs +2.59
+   f_t=3 f_c=1 : M_atm 1.3e+15 M_sol 1.6e+10  eta_B/obs +0.28
+   f_t=3 f_c=3 : M_atm 1.3e+15 M_sol 1.4e+11  eta_B/obs +2.59
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.4e+06 GeV (f_u=1)
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.2e+07 GeV (f_u=3)
+   predicted CKM, A: |V_us| 0.400 |V_cb| 0.547 |V_ub| 0.399 |V_tb| 0.736   (observed 0.225, 0.042, 0.0037, 0.999)
+ Mapping B (atm<->u, sol<->c, top RHN decoupled): weights y_atm 3.69e-06 y_sol 1.42e-03
+   f_u=1 f_c=1 : M_atm 1.1e+04 M_sol 9.4e+09  eta_B/obs -0.000
+   f_u=1 f_c=3 : M_atm 1.1e+04 M_sol 8.5e+10  eta_B/obs -0.000
+   f_u=3 f_c=1 : M_atm 9.6e+04 M_sol 9.4e+09  eta_B/obs -0.000
+   f_u=3 f_c=3 : M_atm 9.6e+04 M_sol 8.5e+10  eta_B/obs -0.000
+   top-family RHN harmless only if M_3 > 5.8e+16 GeV (f_t=1)
+   top-family RHN harmless only if M_3 > 5.2e+17 GeV (f_t=3)
+   predicted CKM, B (best free top direction, |t|=[0.013 0.013 1.   ]): |V_us| 0.961 |V_cb| 0.016 |V_ub| 0.009 |V_tb| 1.000   (observed 0.225, 0.042, 0.0037, 0.999)
+
+=== case VII
+ Mapping A (atm<->t, sol<->c): up-matrix column weights y_atm 0.438 y_sol 1.83e-03
+   f_t=1 f_c=1 : M_atm 5.2e+14 M_sol 8.6e+09  eta_B/obs +0.18
+   f_t=1 f_c=3 : M_atm 5.2e+14 M_sol 7.7e+10  eta_B/obs +1.59
+   f_t=3 f_c=1 : M_atm 4.7e+15 M_sol 8.6e+09  eta_B/obs +0.18
+   f_t=3 f_c=3 : M_atm 4.7e+15 M_sol 7.7e+10  eta_B/obs +1.59
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.4e+06 GeV (f_u=1)
+   third (u-family) RHN harmless (contamination <0.1 meV) if M_3 > 2.2e+07 GeV (f_u=3)
+   predicted CKM, A: |V_us| 0.473 |V_cb| 0.756 |V_ub| 0.309 |V_tb| 0.577   (observed 0.225, 0.042, 0.0037, 0.999)
+ Mapping B (atm<->u, sol<->c, top RHN decoupled): weights y_atm 3.62e-06 y_sol 1.42e-03
+   f_u=1 f_c=1 : M_atm 3.5e+04 M_sol 5.2e+09  eta_B/obs -0.000
+   f_u=1 f_c=3 : M_atm 3.5e+04 M_sol 4.7e+10  eta_B/obs -0.000
+   f_u=3 f_c=1 : M_atm 3.2e+05 M_sol 5.2e+09  eta_B/obs -0.000
+   f_u=3 f_c=3 : M_atm 3.2e+05 M_sol 4.7e+10  eta_B/obs -0.000
+   top-family RHN harmless only if M_3 > 5.8e+16 GeV (f_t=1)
+   top-family RHN harmless only if M_3 > 5.2e+17 GeV (f_t=3)
+   predicted CKM, B (best free top direction, |t|=[0.012 0.03  0.999]): |V_us| 0.685 |V_cb| 0.031 |V_ub| 0.012 |V_tb| 0.999   (observed 0.225, 0.042, 0.0037, 0.999)

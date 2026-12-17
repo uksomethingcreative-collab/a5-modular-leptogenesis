@@ -18,6 +18,15 @@ Where the sizes come from (note Section 8.7, code in `sizes/`). We imposed an SO
 
 Solver fix: the loop functions ξ, f_C and f_S now use large-x series. The direct forms lost precision once the heavy-neutrino mass ratio exceeded about 10³. Our solver now agrees with ULYSSES 2DME to 0.2% down to x = 10⁻⁵. No earlier result is affected (all had M₂/M₁ < 10³).
 
+Embedding test (note Section 8.8, code in `sizes/`).
+- **SO(10):** direct embedding excluded, because L and N^c must share a 16. Pati–Salam remains, which allows the left/right split.
+- **Discrete Clebsches:** with these, η_B depends only on the charm-family factor. The (15,2,2) Georgi–Jarlskog choice f_c = 3 gives η_B/obs = 1.77 (VIII), 1.11 (V), 1.32 (VI) and 1.21 (VII) in the SM, and 1.2–2.2 in the MSSM. f_c = 1 fails.
+- **King's reverse assignment** (u on N_atm, top on a third heavy neutrino) gives ε ≤ 10⁻⁷ for our cases and fails.
+- **Third heavy neutrino:** harmless above 2×10⁶–2×10⁷ GeV.
+- **Minimal embedding fails on CKM:** with V_dL = V_eL the prediction is |V_cb| ≈ 0.55–0.76. It needs a non-minimal down sector.
+- **Georgi–Jarlskog disfavoured:** it is now disfavoured in y_μ/y_s and the double ratio (2510.01312).
+- **Breaking scales:** non-SUSY Pati–Salam chains cannot reach M_atm ≈ 10¹⁴ GeV (without D-parity, v_R too low) or are excluded by proton decay (with D-parity). Supersymmetric Pati–Salam is required.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

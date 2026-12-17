@@ -1,0 +1,8 @@
+VIII MSSM tanb=10 f_c=1: M_sol 7.1e+09 M_atm 1.4e+14 (f_t=1) | eta_B/obs zero +0.29 thermal +1.13
+VIII MSSM tanb=10 f_c=3: M_sol 6.4e+10 M_atm 1.4e+14 (f_t=1) | eta_B/obs zero +1.71 thermal +8.83
+V    MSSM tanb=10 f_c=1: M_sol 6.3e+09 M_atm 1.5e+14 (f_t=1) | eta_B/obs zero +0.17 thermal +0.15
+V    MSSM tanb=10 f_c=3: M_sol 5.7e+10 M_atm 1.5e+14 (f_t=1) | eta_B/obs zero +1.37 thermal +1.44
+VI   MSSM tanb=10 f_c=1: M_sol 7.3e+09 M_atm 1.3e+14 (f_t=1) | eta_B/obs zero +0.20 thermal +0.85
+VI   MSSM tanb=10 f_c=3: M_sol 6.6e+10 M_atm 1.3e+14 (f_t=1) | eta_B/obs zero +1.24 thermal +6.74
+VII  MSSM tanb=10 f_c=1: M_sol 5.9e+09 M_atm 1.7e+14 (f_t=1) | eta_B/obs zero +0.29 thermal +0.59
+VII  MSSM tanb=10 f_c=3: M_sol 5.3e+10 M_atm 1.7e+14 (f_t=1) | eta_B/obs zero +2.24 thermal +5.17
