@@ -1,5 +1,5 @@
 import sys, numpy as np, warnings; warnings.filterwarnings("ignore")
-sys.path.insert(0,'/home/claude/a5-modular-leptogenesis/code')
+sys.path.insert(0,__import__('os').path.join(__import__('os').path.dirname(__import__('os').path.abspath(__file__)),'..','..','code'))
 from a5_cases import cases; from a5_cases_extra import cases_extra
 from a5_lepto import basis, h_matrix
 allc=dict(cases); allc.update(cases_extra)
