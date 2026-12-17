@@ -1,0 +1,13 @@
+modified King-Wang best fit (N=55): n_s 0.9646, r 2.5e-05, Lambda_V 8.0e-04 M_Pl, H_inf 1.2e+12 GeV, inflaton mass at omega 2.35e+12 GeV
+  c=0.3  Gamma 1.6e-02 GeV  T_RH 1.1e+08 GeV
+  c=1    Gamma 1.7e-01 GeV  T_RH 3.5e+08 GeV
+  c=3    Gamma 1.6e+00 GeV  T_RH 1.1e+09 GeV
+thermal leptogenesis needs T_RH >= 1.4e10 GeV: NO for c = 1
+kinematics: M1 < m/2 = 1.2e+12 GeV
+  SM   M1 = 3e+11 GeV: inflaton-fed needs BR(phi -> N1 N1) >= 0.69 at c = 1 (>= 0.23 at c = 3)
+  SM   M1 = 1e+12 GeV: inflaton-fed needs BR(phi -> N1 N1) >= 0.21 at c = 1 (>= 0.07 at c = 3)
+  MSSM M1 = 3e+11 GeV: inflaton-fed needs BR(phi -> N1 N1) >= 0.35 at c = 1 (>= 0.12 at c = 3)
+  MSSM M1 = 1e+12 GeV: inflaton-fed needs BR(phi -> N1 N1) >= 0.10 at c = 1 (>= 0.03 at c = 3)
+rho_end^1/4 = 2.5e+15 GeV
+T_RH 3.5e+08: N* = 49.3 -> n_s 0.9615, r 3.1e-05
+T_RH 1.0e+09: N* = 49.6 -> n_s 0.9617, r 3.0e-05

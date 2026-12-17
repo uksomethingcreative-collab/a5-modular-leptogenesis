@@ -485,6 +485,35 @@ Today's data mildly prefer the hot fork. The size of that preference depends on 
 
 Caveats: instantaneous inflaton decay; production during reheating at temperatures above T_RH is not included; and BR(φ → N₁N₁) ≈ 1 is assumed, which needs an inflaton coupled mainly to the right-handed neutrinos.
 
+### 8.3 Feasibility: the flavour modulus as the inflaton (exploratory)
+
+In modular models the modulus τ plays the role of a "flavon": its resting point fixes the mixing. King and Wang showed that τ can also be the inflaton. In their model it starts near τ = i and ends exactly at the de Sitter vacuum τ = ω (arXiv:2405.08924). Case VIII's charged-lepton modulus sits at exactly ω (Section 8.1). So we asked whether τ_ℓ could be the inflaton for case VIII. Code is in `joshitron/`.
+
+**Rebuild.** We derived the potential from the supergravity F-term with W ∝ H(τ)/η⁶, H = 1 + αδ:
+
+V ∝ [(2 Im τ)²/3 · |H′ − (3i/2π) Ĝ₂ H|² + (A − 3)|H|²] / [(2 Im τ)³ |η|¹²],
+
+which reduces to their Eq. 7 for H = 1. Checks:
+- τ = i becomes a saddle at A = 3.596, as in the paper;
+- the modified best fit (A = 3.636, α = −2.73×10⁻³) gives n_s = 0.966 at N = 55, as in the paper (`joshitron/kw_check_output.txt`);
+- our r is 10⁻⁶ to a few ×10⁻⁵, within an order of magnitude of theirs.
+
+**Results** (`joshitron/feasibility_output.txt`):
+
+- **Flavour.** The vacuum is exactly τ = ω, so case VIII's charged-lepton sector, and with it every VIII prediction, is untouched. By contrast, a vacuum displaced from ω by about 0.02, as in Ding et al. (arXiv:2411.18603), would perturb U_ℓ at O(10⁻²) and blur VIII's ±1° δ prediction.
+- **Inflaton.** At ω the inflaton mass is m_φ ≈ 2.4×10¹² GeV, with H_inf ≈ 1.2×10¹² GeV. That is heavy enough to decay into heavy neutrinos with M₁ < m_φ/2 ≈ 1.2×10¹² GeV. In the small-field A4 model of Ding et al. the inflaton was too light (≲ 10⁸ GeV), and leptogenesis failed there.
+- **Reheating.** Planck-suppressed modulus decay, Γ = c² m_φ³/(4π M_Pl²), gives T_RH ≈ 1×10⁸ to 1×10⁹ GeV for c = 0.3–3. That is too cool for thermal leptogenesis, which needs at least 1.4×10¹⁰ GeV. It suits inflaton-fed leptogenesis (Section 8.2) with M₁ ≈ 3×10¹¹ to 1.2×10¹² GeV, provided BR(φ → N₁N₁) is at least 0.07–0.7 (SM) or 0.03–0.35 (MSSM), depending on M₁ and c. If the heavy-neutrino masses depend on τ_ℓ, the φ → NN coupling is also Planck-suppressed, of order M_N/M_Pl. The branching ratio is then roughly (2M₁/m_φ)² × O(1), about 10–30% near the kinematic limit, which is in the required range. This is the model-building condition: the heavy neutrinos must feel the inflaton modulus. In the source paper they carry weights only under their own moduli.
+- **Spectral index.** With self-consistent reheating, N* ≈ 49–50. The published best fit then drops to n_s ≈ 0.962, but α ≈ −3×10⁻³ restores n_s ≈ 0.966 at N* = 49.5 (`joshitron/scan_ns_output.txt`). So n_s is tunable here, not a prediction.
+- **Gravitational waves.** r ≈ 10⁻⁵ to 10⁻⁶. A B-mode detection at r ≈ 0.03 would exclude this scenario, while the wide hill of Section 8.2 requires such a detection. The reheating knee of Section 8.2 would sit at about 10–100 Hz, but with Ω_GW ~ 10⁻²⁰ it is unobservable.
+
+**Verdict.** The scenario is feasible but not yet a model. It would make the flavour modulus the hill, the flavour-setter and the source of the heavy neutrinos. Its sharp predictions are:
+- no detectable primordial B-modes;
+- case VIII's δ ≈ 216° with an upper-octant θ₂₃;
+- M₁ just below m_φ/2;
+- T_RH ≈ 10⁸–10⁹ GeV, which is compatible with a supersymmetric gravitino.
+
+What is missing is an explicit assignment in which the heavy-neutrino masses depend on τ_ℓ without disturbing VIII's structure, and a proper reheating calculation with the waterfall field that ends inflation. Both are left as future work.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

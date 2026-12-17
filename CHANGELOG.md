@@ -6,6 +6,8 @@ Versions are archived on Zenodo (concept DOI: see the README). Section numbers b
 
 Narrowing the hot fork (note Section 8.2): SM lower edge T_RH = 1.4×10¹⁰ GeV (VIII) and 2.1×10¹⁰ GeV (V); n_s and r cannot separate the hill shape from the reheating temperature; the decisive discriminator is the reheating knee in the 0.1–10 Hz gravitational-wave background (DECIGO/BBO), present in the cool fork and absent in the hot one.
 
+Modulus-as-inflaton feasibility (note Section 8.3, code in `joshitron/`). A rebuild of King and Wang's modular hilltop inflation, validated against their n_s. The vacuum at exactly ω keeps case VIII intact. Inflaton mass ≈ 2.4×10¹² GeV; modulus reheating 10⁸–10⁹ GeV; inflaton-fed leptogenesis works if BR(φ → N₁N₁) ≳ 0.1–0.7, natural if the heavy-neutrino masses depend on τ_ℓ. Predicts r ~ 10⁻⁵ (no detectable B-modes). n_s is tunable.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)
