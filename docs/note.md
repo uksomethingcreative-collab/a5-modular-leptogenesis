@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.5, 17 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.6, 17 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
@@ -45,8 +45,8 @@ None of the cases has orthogonal Dirac columns, so the CP asymmetries do not van
 
 | Case | Required ordering | Smallest M₁ that works | Notes |
 |---|---|---|---|
-| II | x < 1 is robust | 0.9–1.1×10¹¹ GeV (6–7×10¹⁰ with thermal initial abundance) | For x > 1 it needs M₁ ≳ 2–8×10¹¹. For 1.5 ≲ x ≲ 5 the sign flips with thermal initial abundance, so that range is not robust. x ≈ 0.7 gives the wrong sign in 2BE2F. |
-| III | x > 1 is required | ≈ 4–8×10¹¹ (from x ≈ 1.5; 2DME-zero needs x ≳ 5–10) | x < 1 gives the wrong sign in every variant. |
+| II | robust only for 1/5 ≲ x ≲ 1/2 (corrected in v1.6), and for x ≳ 10 | ≈ 2×10¹¹ GeV (x = 1/5–1/3); ≈ 10¹² GeV (x ≳ 10) | For x ≲ 1/10, 2DME from zero initial abundance gives the wrong sign; v1.0's "x < 1 robust" relied on the pre-fix 2BE2F. For 1.5 ≲ x ≲ 5 the sign depends on the treatment. |
+| III | x > 1 is required; robust only for x ≳ 5 (corrected in v1.6) | ≈ 1–2×10¹² GeV | x < 1 gives the wrong sign in every variant. For 1.5 ≲ x ≲ 3 it is viable in some treatments only. |
 | VII | x < 1 | 2.2–3.6×10¹⁰ GeV | Wrong sign for x > 1 below 10¹² GeV. |
 | VIII | x < 1 | ≈ 4–5×10¹⁰ GeV (2×10¹⁰ only at x = 0.1) | Wrong sign for x > 1 below 10¹² GeV. |
 | IX | x ≈ 0.7–0.8, **only with thermal initial abundance** | ≈ 1–2×10¹¹ GeV (2DME, thermal start) | With zero initial abundance it never reaches 6.1×10⁻¹⁰ (peak ≈ 3×10⁻¹⁰, wrong sign above ≈ 3×10¹¹). Corrected 2BE2F gives no window at x = 0.7 below 10¹² GeV. Wrong sign almost everywhere else. Its δ ≈ 357° is close to CP-conserving. (Corrected in v1.1.) |
@@ -61,9 +61,9 @@ Windows that appear only for M₁ ≳ 3×10¹² GeV are not counted here. The tw
 
 The A5 modular fixed-point models that fit JUNO's 2026 data can also explain the baryon asymmetry through thermal leptogenesis. Leptogenesis also predicts which of the two right-handed neutrinos is lighter, and that differs from case to case:
 
-- **Case II** has the lowest χ² in the original fit. It works robustly when the "solar" right-handed neutrino is the lighter one (x < 1), with M₁ ≈ 10¹¹ GeV.
+- **Case II** works robustly when the "solar" right-handed neutrino is moderately lighter (1/5 ≲ x ≲ 1/2), with M₁ ≈ 2×10¹¹ GeV, or when it is much heavier (x ≳ 10) at ≈ 10¹² GeV (corrected in v1.6).
 - **Cases VII and VIII** also need x < 1, down to M₁ of a few ×10¹⁰ GeV.
-- **Case III** needs the opposite ordering (x > 1).
+- **Case III** needs the opposite ordering, robustly only for x ≳ 5, at M₁ ≈ 1–2×10¹² GeV (corrected in v1.6).
 - **Case IX** is the weakest. It works only near x ≈ 0.7–0.8 and only if the heavy neutrinos start in thermal equilibrium; from a zero initial abundance it falls short. (v1.0 described it as viable in a narrow window. That relied partly on the ULYSSES bug described in Section 6.)
 
 These ordering requirements are a new constraint on model building. They also show that leptogenesis in these models can be sensitive to the initial abundance of the heavy neutrinos when x is between about 1.5 and 5.
@@ -143,8 +143,8 @@ No case has an x < 1 window for I or IV below 3×10¹² GeV. All four have m₁ 
 **Interpretation.** The two cases that fit the oscillation data best, I and IV, are the ones that make matter only at the highest scale (≳ 10¹² GeV), where the different treatments disagree most. In the supersymmetric versions they would also be under the strongest gravitino pressure. Cases V and VI behave like II, VII and VIII: robust for M_sol < M_atm from about 10¹¹ GeV.
 
 **Overall, across the nine JUNO-compatible A5 cases (I–IX).**
-- **Robust from a zero initial abundance at M₁ ≲ 10¹¹ GeV:** II, V, VI, VII and VIII. All need M_sol < M_atm.
-- **Needing M_sol > M_atm:** III (≈ 4–8×10¹¹ GeV), and I and IV (≳ 10¹² GeV, marginal).
+- **Robust from a zero initial abundance at M₁ ≲ 10¹¹ GeV:** V, VI, VII and VIII, all with M_sol < M_atm. II is robust only for 1/5 ≲ x ≲ 1/2, from ≈ 2×10¹¹ GeV.
+- **Needing M_sol > M_atm:** III (x ≳ 5, ≈ 1–2×10¹² GeV), and I and IV (≳ 10¹² GeV, marginal).
 - **Thermal initial abundance only:** IX.
 
 An independent check of these four cases is in docs/independent_check_extra.md.
@@ -335,3 +335,26 @@ The v1.1 referee found that ULYSSES 3.0.2's `EtaB_2BE2F` (`fast_RHS` in `etab2BE
 - **Cases II, III, VII and VIII:** the v1.0 conclusions stand. The fix moves individual values by up to about 30% and strengthens II at x < 1 and VIII.
 
 The v1.0 independent check used the same ULYSSES version, so it could not catch this. We plan to report the bug to the ULYSSES authors.
+
+## 7. Pre-flight checks (v1.6)
+
+Before sharing the results we ran four further checks (`preflight/`).
+
+**7.1 Rephasing invariance** (`preflight/rephasing.py`). Physical results must not change under random rephasing of the lepton doublets or sign flips of the heavy neutrinos. We checked five cases with 2DME (zero and thermal start), 2BE2F, 2BE3F and 2RESmix: η_B changes by at most 1×10⁻⁵ (relative), which is the ODE tolerance.
+
+**7.2 Benchmark against King, Molina Sedgwick and Rowley** [[arXiv:1808.01005]](https://arxiv.org/abs/1808.01005) (`preflight/king2018.py`, `preflight/king2018_analytic.py`). We used their published Littlest Seesaw Yukawas and heavy masses (Table 2, cases A1, D1, A2, D2; SM).
+- **Signs and low-energy phases are reproduced.** δ is −85° (A) and −92° (D), against their −87° and −93°, and η_B > 0.
+- **Magnitudes are not.** ULYSSES gives Y_B ≈ 0.24×10⁻¹⁰ in all four cases (2BE2F and 2DME agree), against their published 0.86×10⁻¹⁰.
+- **The textbook formula agrees with ULYSSES, not with the published values.** Applying a standard analytic two-flavour recipe to the same inputs (one-loop ε_α, K_α with m* = 1.08×10⁻³ eV, the Blanchet–Di Bari efficiency fit, Y_B = (12/37) Y_N^eq Σ ε_α κ_α) gives 0.25–0.27×10⁻¹⁰.
+- **So the difference is a constant factor of ≈ 3.4,** the same in all four cases, between the published values and both ULYSSES and the textbook recipe. That points to a normalisation difference rather than physics. Their RG running (which we omit) changes η_B by only a few per cent in our estimate.
+- **We have not identified the cause.**
+- **What it means for this note.** If their normalisation were the appropriate one, every minimum mass quoted here would be ≈ 3× lower. Signs, orderings and the case-by-case pattern would be unchanged.
+
+**7.3 Fit-region robustness** (`preflight/fit_region.py`). Each case's three parameters (m_a, r, η) were sampled around the best fit, keeping points with Δχ² ≤ 9 against JUNO sin²θ₁₂, sin²θ₁₃, Δm²₂₁ (JUNO), Δm²₃₁ (NuFIT 6.0) and with sin²θ₂₃ in its 3σ range (19–24 points per case). At each case's benchmark (an ordering and mass where its conclusion holds), all nine cases keep their sign and η_B ≥ 6.1×10⁻¹⁰ at every sampled point. The radiative-resonant MSSM sign (Section 4g, tan β = 30) is kept at every point except for IV (95%).
+
+**7.4 Corrected windows** (`preflight/robust_windows.py`). Re-deriving the "robust" windows of the v1.0 cases with all three treatments, using the corrected 2BE2F, narrowed II and III (Table 2 and Section 4 updated):
+- **II:** robust only for 1/5 ≲ x ≲ 1/2, and for x ≳ 10.
+- **III:** robust only for x ≳ 5.
+- **VII and VIII:** confirmed robust for all x < 1.
+- **IX:** confirmed to have no robust window.
+

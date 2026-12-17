@@ -1,0 +1,8 @@
+A1 lambda   delta_ULYSSES  -84.6 deg  s12 0.316 s13 0.0257 s23 0.524 | eta_B 2BE2F +1.714e-10  2DME +1.728e-10  -> Y_B 2BE2F +0.244, 2DME +0.245 (x1e-10)  published 0.860
+A1 lambda*  delta_ULYSSES   84.6 deg  s12 0.316 s13 0.0257 s23 0.524 | eta_B 2BE2F -1.714e-10  2DME -1.728e-10  -> Y_B 2BE2F -0.244, 2DME -0.245 (x1e-10)  published 0.860
+D1 lambda   delta_ULYSSES  -92.0 deg  s12 0.319 s13 0.0209 s23 0.492 | eta_B 2BE2F +1.667e-10  2DME +1.372e-10  -> Y_B 2BE2F +0.237, 2DME +0.195 (x1e-10)  published 0.860
+D1 lambda*  delta_ULYSSES   92.0 deg  s12 0.319 s13 0.0209 s23 0.492 | eta_B 2BE2F -1.667e-10  2DME -1.372e-10  -> Y_B 2BE2F -0.237, 2DME -0.195 (x1e-10)  published 0.860
+A2 lambda   delta_ULYSSES  -85.2 deg  s12 0.316 s13 0.0247 s23 0.520 | eta_B 2BE2F +1.670e-10  2DME +1.685e-10  -> Y_B 2BE2F +0.237, 2DME +0.239 (x1e-10)  published 0.860
+A2 lambda*  delta_ULYSSES   85.2 deg  s12 0.316 s13 0.0247 s23 0.520 | eta_B 2BE2F -1.670e-10  2DME -1.685e-10  -> Y_B 2BE2F -0.237, 2DME -0.239 (x1e-10)  published 0.860
+D2 lambda   delta_ULYSSES  -91.3 deg  s12 0.320 s13 0.0200 s23 0.495 | eta_B 2BE2F +1.674e-10  2DME +1.366e-10  -> Y_B 2BE2F +0.238, 2DME +0.194 (x1e-10)  published 0.861
+D2 lambda*  delta_ULYSSES   91.3 deg  s12 0.320 s13 0.0200 s23 0.495 | eta_B 2BE2F -1.674e-10  2DME -1.366e-10  -> Y_B 2BE2F -0.238, 2DME -0.194 (x1e-10)  published 0.861

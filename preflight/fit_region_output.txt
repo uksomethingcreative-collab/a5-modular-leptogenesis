@@ -1,0 +1,9 @@
+I    n=24 chi2min 1.8 | eta range eta/pi 1.181-1.287 r 0.089-0.094 | benchmark eta_B best +2.40e-09, sign kept 100%, viable kept 100%, range [+2.0e-09,+2.7e-09] | radiative MSSM sign +1 kept 100%
+II   n=24 chi2min 0.1 | eta range eta/pi 1.291-1.341 r 0.596-0.633 | benchmark eta_B best -4.63e-10, sign kept  58%, viable kept  n/a, range [-1.1e-09,+4.1e-10] | radiative MSSM sign -1 kept 100%
+III  n=24 chi2min 0.1 | eta range eta/pi 1.301-1.361 r 1.028-1.081 | benchmark eta_B best +3.75e-09, sign kept 100%, viable kept 100%, range [+3.3e-09,+4.2e-09] | radiative MSSM sign +1 kept 100%
+IV   n=20 chi2min 0.1 | eta range eta/pi 1.327-1.363 r 0.166-0.173 | benchmark eta_B best +1.46e-09, sign kept 100%, viable kept 100%, range [+1.3e-09,+1.6e-09] | radiative MSSM sign +1 kept  95%
+V    n=24 chi2min 2.0 | eta range eta/pi 1.100-1.201 r 0.734-0.780 | benchmark eta_B best +1.62e-09, sign kept 100%, viable kept 100%, range [+1.3e-09,+1.7e-09] | radiative MSSM sign +1 kept 100%
+VI   n=19 chi2min 0.3 | eta range eta/pi 0.642-0.673 r 0.167-0.172 | benchmark eta_B best +1.91e-09, sign kept 100%, viable kept 100%, range [+1.8e-09,+2.0e-09] | radiative MSSM sign -1 kept 100%
+VII  n=24 chi2min 0.1 | eta range eta/pi 0.639-0.698 r 1.022-1.087 | benchmark eta_B best +2.68e-09, sign kept 100%, viable kept 100%, range [+2.5e-09,+2.8e-09] | radiative MSSM sign +1 kept 100%
+VIII n=19 chi2min 0.3 | eta range eta/pi 0.320-0.346 r 0.227-0.236 | benchmark eta_B best +2.94e-09, sign kept 100%, viable kept 100%, range [+2.9e-09,+3.0e-09] | radiative MSSM sign +1 kept 100%
+IX   n=24 chi2min 0.2 | eta range eta/pi 1.664-1.712 r 1.088-1.154 | benchmark eta_B best +1.34e-09, sign kept 100%, viable kept 100%, range [+1.2e-09,+1.5e-09] | radiative MSSM sign -1 kept 100%

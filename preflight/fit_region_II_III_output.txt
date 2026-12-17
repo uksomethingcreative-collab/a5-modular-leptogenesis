@@ -1,0 +1,2 @@
+II   n=24 chi2min 0.1 | eta range eta/pi 1.285-1.344 r 0.594-0.631 | benchmark eta_B best +1.46e-09, sign kept 100%, viable kept 100%, range [+1.0e-09,+1.9e-09] | radiative MSSM sign -1 kept 100%
+III  n=24 chi2min 0.2 | eta range eta/pi 1.298-1.358 r 1.021-1.075 | benchmark eta_B best +7.99e-09, sign kept 100%, viable kept 100%, range [+7.2e-09,+9.0e-09] | radiative MSSM sign +1 kept 100%

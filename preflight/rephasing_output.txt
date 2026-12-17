@@ -1,0 +1,27 @@
+II   2DME    init0: eta +6.5991e-10   max relative change under rephasing 2.1e-06
+II   2DME    init1: eta +8.7002e-10   max relative change under rephasing 2.8e-06
+II   2BE2F   init0: eta +5.1212e-10   max relative change under rephasing 7.3e-06
+II   2BE3F   init0: eta +3.6107e-11   max relative change under rephasing 9.7e-07
+II   2RESmix init0: eta +7.4733e-08   max relative change under rephasing 9.5e-08
+V    2DME    init0: eta +7.0467e-10   max relative change under rephasing 6.5e-06
+V    2DME    init1: eta +5.5955e-10   max relative change under rephasing 1.9e-06
+V    2BE2F   init0: eta +1.1168e-09   max relative change under rephasing 8.2e-06
+V    2BE3F   init0: eta +4.3838e-11   max relative change under rephasing 4.8e-06
+V    2RESmix init0: eta +1.1677e-07   max relative change under rephasing 1.1e-07
+VIII 2DME    init0: eta +1.1660e-09   max relative change under rephasing 9.5e-06
+VIII 2DME    init1: eta +1.1643e-09   max relative change under rephasing 1.1e-05
+VIII 2BE2F   init0: eta +1.7860e-09   max relative change under rephasing 7.4e-06
+VIII 2BE3F   init0: eta +1.0653e-10   max relative change under rephasing 1.9e-06
+VIII 2RESmix init0: eta +2.7429e-07   max relative change under rephasing 9.4e-08
+I    2DME    init0: eta -1.6253e-09   max relative change under rephasing 3.6e-06
+I    2DME    init1: eta -1.7622e-09   max relative change under rephasing 9.8e-07
+I    2BE2F   init0: eta -1.5999e-09   max relative change under rephasing 1.2e-06
+I    2BE3F   init0: eta -4.3995e-11   max relative change under rephasing 7.1e-06
+I    2RESmix init0: eta -1.1803e-07   max relative change under rephasing 1.2e-07
+IX   2DME    init0: eta -4.1191e-10   max relative change under rephasing 4.4e-06
+IX   2DME    init1: eta -3.7406e-10   max relative change under rephasing 2.6e-06
+IX   2BE2F   init0: eta -5.1633e-10   max relative change under rephasing 5.0e-06
+IX   2BE3F   init0: eta -3.6344e-11   max relative change under rephasing 7.9e-07
+IX   2RESmix init0: eta -7.5605e-08   max relative change under rephasing 9.9e-08
+
+WORST relative change over all tests: 1.1e-05
