@@ -1,0 +1,1 @@
+max |ours - PyR@TE| over 20 random complex points, all betas (gauge, y_t, y_c, y_b, Ye, Ynu, M, lambda_H): 7.11e-15

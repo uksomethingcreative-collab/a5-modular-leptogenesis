@@ -1,0 +1,36 @@
+SM inputs at M_Z: fitted to their Table 3 {'lH': 0.902, 'yt': 1.01}
+A1: Lambda_GUT=1.0e+16  (tree level: t12 34.19 t13 9.22 t23 46.36 delta -84.6)
+    run to M_Z:  t12 34.21 t13 8.59 t23 45.40 dm21 7.40e-5 dm31 2.479e-3 delta -88.6
+    King Table 3: t12 34.20 t13 8.58 t23 45.33 dm21 7.43e-5 dm31 2.49e-3 delta -89.0
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.286 | run down to M2 (their fn. 4) 0.286  ratio 1.001 | published 0.860
+D1: Lambda_GUT=1.0e+16  (tree level: t12 34.39 t13 8.32 t23 44.56 delta -92.0)
+    run to M_Z:  t12 34.32 t13 8.64 t23 44.24 dm21 7.36e-5 dm31 2.486e-3 delta -93.2
+    King Table 3: t12 34.32 t13 8.64 t23 44.24 dm21 7.33e-5 dm31 2.48e-3 delta -93.2
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.275 | run down to M2 (their fn. 4) 0.276  ratio 1.000 | published 0.860
+A2: Lambda_GUT=2.0e+16  (tree level: t12 34.23 t13 9.05 t23 46.17 delta -85.2)
+    run to M_Z:  t12 34.30 t13 8.58 t23 45.61 dm21 7.36e-5 dm31 2.500e-3 delta -87.4
+    King Table 3: t12 34.30 t13 8.59 t23 45.62 dm21 7.36e-5 dm31 2.50e-3 delta -87.4
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.278 | run down to M2 (their fn. 4) 0.278  ratio 1.000 | published 0.860
+D2: Lambda_GUT=2.0e+16  (tree level: t12 34.43 t13 8.13 t23 44.72 delta -91.3)
+    run to M_Z:  t12 34.33 t13 8.59 t23 44.23 dm21 7.36e-5 dm31 2.504e-3 delta -93.0
+    King Table 3: t12 34.33 t13 8.59 t23 44.24 dm21 7.34e-5 dm31 2.50e-3 delta -93.0
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.276 | run down to M2 (their fn. 4) 0.276  ratio 1.000 | published 0.861
+
+=== with today's measured SM inputs ===
+SM inputs at M_Z: measured {'lH': 0.52, 'yt': 0.967}
+A1: Lambda_GUT=1.0e+16  (tree level: t12 34.19 t13 9.22 t23 46.36 delta -84.6)
+    run to M_Z:  t12 34.14 t13 8.89 t23 45.71 dm21 10.35e-5 dm31 3.274e-3 delta -87.4
+    King Table 3: t12 34.20 t13 8.58 t23 45.33 dm21 7.43e-5 dm31 2.49e-3 delta -89.0
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.286 | run down to M2 (their fn. 4) 0.285  ratio 1.000 | published 0.860
+D1: Lambda_GUT=1.0e+16  (tree level: t12 34.39 t13 8.32 t23 44.56 delta -92.0)
+    run to M_Z:  t12 34.36 t13 8.47 t23 44.40 dm21 9.58e-5 dm31 3.340e-3 delta -92.6
+    King Table 3: t12 34.32 t13 8.64 t23 44.24 dm21 7.33e-5 dm31 2.48e-3 delta -93.2
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.275 | run down to M2 (their fn. 4) 0.275  ratio 0.997 | published 0.860
+A2: Lambda_GUT=2.0e+16  (tree level: t12 34.23 t13 9.05 t23 46.17 delta -85.2)
+    run to M_Z:  t12 34.25 t13 8.82 t23 45.85 dm21 10.17e-5 dm31 3.304e-3 delta -86.5
+    King Table 3: t12 34.30 t13 8.59 t23 45.62 dm21 7.36e-5 dm31 2.50e-3 delta -87.4
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.278 | run down to M2 (their fn. 4) 0.278  ratio 0.999 | published 0.860
+D2: Lambda_GUT=2.0e+16  (tree level: t12 34.43 t13 8.13 t23 44.72 delta -91.3)
+    run to M_Z:  t12 34.39 t13 8.35 t23 44.46 dm21 9.60e-5 dm31 3.426e-3 delta -92.1
+    King Table 3: t12 34.33 t13 8.59 t23 44.24 dm21 7.34e-5 dm31 2.50e-3 delta -93.0
+    their recipe Y_B (x1e-10): Yukawas at GUT 0.276 | run down to M2 (their fn. 4) 0.276  ratio 0.997 | published 0.861
