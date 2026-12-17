@@ -13,7 +13,7 @@ def zB(K): return 2+4*K**0.13*np.exp(-2.5/K)
 def kap(K): return 2/(zB(K)*K)*(1-np.exp(-zB(K)*K/2))
 def eps_std(h,M1,M2,a):   # N1 decays, flavour a, hierarchical SM 1-loop (Covi et al.), sign: eps>0 = more leptons
     hh=np.conj(h.T)@h; x=(M2/M1)**2
-    f=np.sqrt(x)*(1+1/(1-x)-(1+x)*np.log((1+x)/x))
+    f=np.sqrt(x)*(1+1/(1-x)-(1+x)*np.log1p(1/x))   # log1p: avoids round-off at large M2/M1 (was 4% off for A1)
     g=1/(1-x)
     t1=np.imag(np.conj(h[a,0])*h[a,1]*hh[0,1])*f + np.imag(np.conj(h[a,0])*h[a,1]*hh[1,0])*g
     return t1/(8*np.pi*hh[0,0].real)

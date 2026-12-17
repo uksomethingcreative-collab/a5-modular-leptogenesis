@@ -4,7 +4,7 @@ Versions are archived on Zenodo (concept DOI: see the README). Section numbers b
 
 ## 1.7
 
-Validation only, no change to results. All A5 alignment vectors and charged-lepton matrices were recomputed from modular symmetry (note Section 9.6). ULYSSES's density-matrix solver was checked against an independent implementation and found correct (Section 9.7).
+Validation only, no change to results. All A5 alignment vectors and charged-lepton matrices were recomputed from modular symmetry (note Section 9.6). ULYSSES's density-matrix solver was checked against an independent implementation and found correct (Section 9.7). Benchmark (Section 9.3): our analytic check of the A1 CP asymmetries had floating-point round-off in the loop function; fixed with log1p, it now matches Eq. 24 of arXiv:1808.01005, and the A1 printed-recipe Y_B is 0.285 (was 0.297). ULYSSES results unchanged; the factor of about 3 against their Table 3 stands.
 
 ## 1.6
 

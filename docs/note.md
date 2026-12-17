@@ -273,14 +273,14 @@ An earlier independent check used the same ULYSSES version, so it could not catc
 
 We used the published Littlest Seesaw benchmarks of [[arXiv:1808.01005]](https://arxiv.org/abs/1808.01005): their Table 2 Yukawas and heavy masses, cases A1, D1, A2 and D2 (SM). Scripts: `preflight/king2018.py`, `preflight/king2018_analytic.py`.
 
-**What is reproduced.** The signs and low-energy phases: δ is −85° (A) and −92° (D), against their −87° and −93°, and η_B > 0. The CP asymmetries ε_α and washout parameters K_α agree exactly with their printed hierarchical formulas (their Eqs. 24–25). For A1, for example, ε_μ = −2.32×10⁻⁶, ε_τ = −7.74×10⁻⁷ and K_μ = K_τ = 36.7.
+**What is reproduced.** The signs and low-energy phases: δ is −85° (A) and −92° (D), against their −87° and −93°, and η_B > 0. The CP asymmetries ε_α and washout parameters K_α agree with their printed hierarchical formulas (their Eqs. 24–25) to three significant figures in all four cases. For A1, for example, ε_μ = −2.23×10⁻⁶, ε_τ = −7.43×10⁻⁷ and K_μ = K_τ = 36.7. (An earlier version of our analytic check gave −2.32×10⁻⁶ for A1: floating-point round-off in the loop function at M₂/M₁ ≈ 6400, fixed with log1p. ULYSSES itself uses a stable form and was not affected.)
 
 **The magnitudes do not match their Table 3.**
 
 | Y_B (×10⁻¹⁰) | A1 | D1 | A2 | D2 |
 |---|---|---|---|---|
 | ULYSSES 2BE2F (this work) | 0.244 | 0.237 | 0.237 | 0.238 |
-| Their printed recipe (Eqs. 17–32), applied as written | 0.297 | 0.275 | 0.278 | 0.276 |
+| Their printed recipe (Eqs. 17–32), applied as written | 0.285 | 0.275 | 0.278 | 0.276 |
 | Published (their Table 3) | 0.860 | 0.860 | 0.860 | 0.861 |
 
 **Our normalisation checks out.**

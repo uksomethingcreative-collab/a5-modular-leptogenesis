@@ -82,7 +82,7 @@ King would spot this immediately. Delete it. (The real point, that one benchmark
 
 | | ε_μ | ε_τ | ε_e | K_μ, K_τ (K_e) | Davidson–Ibarra ε_max |
 |---|---|---|---|---|---|
-| A1 | −2.32×10⁻⁶ | −7.74×10⁻⁷ | 0 | 36.7, 36.7 (0) | 5.05×10⁻⁶ |
+| A1 | −2.32×10⁻⁶ ¹ | −7.74×10⁻⁷ ¹ | 0 | 36.7, 36.7 (0) | 5.05×10⁻⁶ |
 | D1 | −2.66×10⁻⁷ | −7.96×10⁻⁷ | 0 | 3.6, 32.0 (3.6) | 1.07×10⁻⁶ |
 
 These agree exactly with the paper's own printed hierarchical formulas (their Eqs. 24–25: −(3/16π)(M₁/M₂)n(n−1)b² sin η, etc.). So ε and K are not the issue.
@@ -138,3 +138,6 @@ Suggested email wording: *"Reproducing your Table 2 benchmarks with your Eqs. 17
 9. Fix the stale CITATION.cff abstract, the "five" vs "nine" wording, and the v1.3/v1.6 DOI mismatch. Retitle the "Referee report" files.
 10. Report the ULYSSES 2BE2F bug upstream before emailing.
 11. Keep the email itself to about 10 lines: who you are, the one finding (ordering per case plus minimum M₁), the 2018 question, and the link.
+
+
+¹ Correction (17 Dec 2026): these A1 values carried floating-point round-off in the loop function (M₂/M₁ ≈ 6400). The correct values are ε_μ = −2.23×10⁻⁶, ε_τ = −7.43×10⁻⁷, matching Eq. 24 of arXiv:1808.01005, and the A1 printed-recipe Y_B becomes 0.285 (was 0.297). The other three cases and all ULYSSES results are unaffected. Found by reading Eq. 24 against our numbers.
