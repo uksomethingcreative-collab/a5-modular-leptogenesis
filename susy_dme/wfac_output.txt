@@ -1,0 +1,8 @@
+V    x=0.1  M1=3.63e+10  eta(std) 6.13e-10  x(2/3 washout) 1.75  x(2 washout) 0.41
+VII  x=0.1  M1=1.08e+10  eta(std) 6.13e-10  x(2/3 washout) 1.29  x(2 washout) 0.51
+II   x=0.2  M1=3.13e+10  eta(std) 6.15e-10  x(2/3 washout) 1.21  x(2 washout) 0.57
+III  x=10   M1=3.09e+11  eta(std) 6.02e-10  x(2/3 washout) 1.68  x(2 washout) 0.37
+VI   x=0.1  M1=1.23e+10  eta(std) 6.13e-10  x(2/3 washout) 1.14  x(2 washout) 0.76
+VIII x=0.1  M1=7.67e+09  eta(std) 6.14e-10  x(2/3 washout) 1.17  x(2 washout) 0.72
+I    x=10   M1=2.51e+11  eta(std) 6.21e-10  x(2/3 washout) 1.56  x(2 washout) 0.39
+IV   x=10   M1=3.33e+11  eta(std) 6.06e-10  x(2/3 washout) 1.31  x(2 washout) 0.55

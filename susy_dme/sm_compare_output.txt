@@ -1,0 +1,10 @@
+SM V    x=0.1   M1min 3.78e+10 thermal +3.98e-10
+SM VII  x=0.1   M1min 2.20e+10 thermal +5.88e-10
+SM II   x=0.2   M1min 1.02e+11 thermal +9.28e-10
+SM I    x=10    M1min 3.59e+11 thermal +8.18e-10
+SM IV   x=10    M1min 4.72e+11 thermal +1.63e-10
+SM VI   x=0.1   M1min 3.04e+10 thermal +4.90e-10
+SM VIII x=0.1   M1min 2.08e+10 thermal +4.55e-10
+SM II   x=0.5   M1min 1.22e+11 thermal +8.54e-10
+SM III  x=10    M1min 1.82e+11 thermal +2.04e-10
+SM IX   x=0.75  M1min none thermal -

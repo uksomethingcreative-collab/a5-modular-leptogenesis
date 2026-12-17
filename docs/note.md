@@ -180,6 +180,49 @@ The source models are supersymmetric, so we repeated the Boltzmann analysis with
 - The largest systematic is the size of the sneutrino washout enhancement. Plausible alternatives to the factor 2 used here (from 4/3 to 4) move η_B by ×0.45 to ×1.6, comparable to the whole SUSY effect.
 - The sharp 2F/3F switch makes entries near (1+tan²β)10⁹ GeV unreliable; the real transition is spread over about an order of magnitude in temperature.
 
+### 5.1 Supersymmetric density-matrix treatment
+
+The Boltzmann treatment above covers only five cases and switches flavour regime sharply. We have now extended our independent density-matrix solver (Section 9.7) to the MSSM (`susy_dme/mssm_dme.py`) and run all nine cases. The new solver:
+
+- **CP asymmetry.** Uses the MSSM loop function, with the lepton-number-conserving term doubled and h = m_D/v_u.
+- **Neutrinos and sneutrinos.** Tracks N and Ñ as two species with the same T = 0 asymmetry. Each relaxes at Γ_N = 2Γ_SM(v_u) and each washes out the combined lepton-plus-slepton asymmetry with W(m̃/m*). Superequilibrium and equal Maxwell–Boltzmann degrees of freedom mean the doubled rate meets a halved chemical potential.
+- **Constants.** m* = 1.58×10⁻³ eV (g* = 228.75), a_sph = 8/23 with g* dilution.
+- **Flavour decoherence.** τ and μ decoherence rates are scaled by (1 + tan²β), so the flavour transitions move with tan β smoothly instead of through a sharp switch.
+
+**Validation** (`susy_dme/validate_output.txt`). With supersymmetry off, the solver equals the validated SM solver to 10⁻⁹. Its MSSM asymmetries match the separately written ULYSSES patch of Section 5 to all printed digits, and ε_MSSM/ε_SM → 2.0001 in the hierarchical limit.
+
+**Table 3b. Smallest lighter-N mass (GeV) for η_B = 6.12×10⁻¹⁰ from zero initial abundance, MSSM density matrix** (source-paper parameters; `susy_dme/scan_output.txt`). The SM column uses the same solver with supersymmetry off (`susy_dme/sm_compare_output.txt`). "Thermal" says whether a thermal start at that mass also gives at least about 5×10⁻¹⁰ with the right sign.
+
+| Case, x | tan β = 5 | tan β = 10 | tan β = 30 | SM (same solver) | Thermal start |
+|---|---|---|---|---|---|
+| VIII, 0.1 | 7.8×10⁹ | 7.7×10⁹ | 7.8×10⁹ | 2.1×10¹⁰ | yes |
+| VII, 0.1 | 1.1×10¹⁰ | 1.1×10¹⁰ | 1.1×10¹⁰ | 2.2×10¹⁰ | yes |
+| VI, 0.1 | 1.3×10¹⁰ | 1.2×10¹⁰ | 1.2×10¹⁰ | 3.0×10¹⁰ | yes |
+| II, 0.2 | 3.5×10¹⁰ | 3.1×10¹⁰ | 3.0×10¹⁰ | 1.0×10¹¹ | yes |
+| V, 0.1 | 3.3×10¹⁰ | 3.6×10¹⁰ | 3.7×10¹⁰ | 3.8×10¹⁰ | yes |
+| I, 10 | 1.8×10¹¹ | 2.5×10¹¹ | 5.7×10¹¹ | 3.6×10¹¹ | yes |
+| IV, 10 | 4.7×10¹¹ | 3.3×10¹¹ | 1.4×10¹¹ | 4.7×10¹¹ | only at tan β = 30 |
+| III, 10 | 2.2×10¹¹ | 3.1×10¹¹ | 7.2×10¹¹ | 1.8×10¹¹ | no (2–4×10⁻¹⁰) |
+| IX, 0.75 | 1.6×10¹¹ | fragile | wrong sign | none | yes at tan β = 5 |
+
+**Results.**
+
+- **Orderings.** Every ordering statement of the SM analysis survives.
+  - II and V–VIII need M_sol < M_atm. At x = 3, VI, VII, VIII and II give the wrong sign.
+  - I, III and IV need M_atm < M_sol. At x = 0.3 they give the wrong sign by large margins.
+  - The exceptions are fragile points, where η_B changes sign as M₁ varies: IV at x = 3 for tan β = 5 and 10, V at x = 3 for tan β = 5, and IX at x = 0.75 for tan β = 10. V at x = 3 also works at tan β = 10 and 30, from about 4–7×10¹¹ GeV.
+- **Size of the SUSY effect.** Compared like for like, supersymmetry, including its shift of the flavour transitions, lowers the required M₁ by a factor of about 2–3 for II, VI, VII and VIII. It barely changes V and changes I and IV by up to a factor of 2–3 depending on tan β. It raises III's required mass by up to ×4 at large tan β. The lowest values (VIII, 7.7×10⁹ GeV; VII, 1.1×10¹⁰ GeV) agree with the three-flavour Boltzmann entries of Table 3, so those were not artefacts of the sharp switch.
+- **Washout systematic.** Replacing the factor-2 sneutrino-era washout by 4/3 or 4 changes η_B by ×1.14–1.75 and ×0.37–0.76 respectively, with no sign change (`susy_dme/wfac_output.txt`). The required M₁ moves in inverse proportion, up to about ×2.7.
+
+**Gravitino.** Thermal leptogenesis from zero abundance needs T_RH ≳ M₁. For a 0.1–10 TeV unstable gravitino, its hadronic decays during nucleosynthesis limit T_RH to about 10⁶ GeV (Fujii, Ibe and Yanagida, hep-ph/0310142, and references there). That excludes every case. A gravitino above roughly 50–100 TeV decays before nucleosynthesis. The remaining bound comes from the LSPs its decays produce, Ω_LSP h² ≈ 0.054 (m_LSP/100 GeV)(T_RH/10¹⁰ GeV), which allows T_RH up to about 2×10¹⁰ GeV for a 100 GeV LSP (Antusch, Arganda, Herrero and Teixeira, hep-ph/0607263). In that scenario:
+- VI, VII and VIII fit with room to spare;
+- II and V fit within the washout systematic;
+- I, III and IV (1.4–7×10¹¹ GeV) would need an LSP lighter than a few GeV.
+
+So, within supersymmetry, the cases that survive gravitino bounds most comfortably are the M_sol < M_atm cases, and the gravitino has to be heavy.
+
+**Limitations.** As in the SM runs, no scatterings and no spectator or superequilibrium-breaking effects are included. The high-temperature scattering issue of Section 9.9 applies here too, again mainly to I, III and IV.
+
 ## 6. Renormalisation-group running of the predictions
 
 The paper compares its predictions directly with low-energy data. If the modular structure is imposed at a high scale Λ, the effective neutrino mass operator runs down to the electroweak scale. At one loop, in the charged-lepton-diagonal basis, only y_τ matters: κ_ij(low) = κ_ij(Λ) · exp[−C(y_i² + y_j²)Δt/16π²], with C = −3/2 in the SM and +1 in the MSSM (Antusch et al., hep-ph/0108005, hep-ph/0305273). We apply this to each case's mass matrix in the same basis used for the leptogenesis runs (`running/rg_running.py`, `running/tanb_limits.py`; outputs stored alongside).

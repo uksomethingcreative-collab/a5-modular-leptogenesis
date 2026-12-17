@@ -1,0 +1,7 @@
+SM limit II   1.072289e-09 1.072289e-09 ratio 1.000000000 (2.3s)
+SM limit I    2.398856e-09 2.398856e-09 ratio 1.000000000 (2.5s)
+SM limit VII  2.300989e-09 2.300989e-09 ratio 1.000000000 (2.1s)
+eps1 MSSM II   ULYSSES-patch [ 8.3316e-07 -7.4237e-06  1.1836e-06]  mine [ 8.3316e-07 -7.4237e-06  1.1836e-06]
+eps1 MSSM III  ULYSSES-patch [-1.0713e-06  9.6892e-06  8.0899e-06]  mine [-1.0713e-06  9.6892e-06  8.0899e-06]
+eps1 MSSM V    ULYSSES-patch [-1.7567e-07  5.3940e-06 -2.0714e-07]  mine [-1.7567e-07  5.3940e-06 -2.0714e-07]
+hierarchical eps1 ratio MSSM/SM (same h): 2.0001
