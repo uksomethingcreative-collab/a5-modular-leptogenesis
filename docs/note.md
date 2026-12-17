@@ -248,6 +248,49 @@ The upper limit on d grows in proportion to M. In this treatment ε ∝ (Γ/M)/d
 - Non-supersymmetric. In the MSSM the sneutrinos would roughly double both source and washout, as in Section 4b.
 - At M ~ TeV, sphaleron decoupling near 130 GeV matters. ULYSSES integrates to z = 1000 and converts with a fixed factor of 28/79, ignoring sphaleron freeze-out. Stopping at z = M/131.7 GeV changes η_B at M = 10³ GeV by ×0.93 (II, IX) to ×1.28 (III, VII), without changing any sign. Effects that are also not included at TeV: the broken-phase conversion factor (12/37), ΔL = 1 scatterings, and thermal masses. The 10³ GeV limits on d should be read as accurate to a factor of about 2. The 2RESsp spectator factors assume all SM Yukawa interactions are in equilibrium, which is not true at the upper end of the scanned masses.
 
+## 4g. Radiative resonant leptogenesis: where the degeneracy could come from (draft, v1.5)
+
+Section 4f needs the two heavy neutrinos degenerate to about 10⁻⁹–10⁻⁶ but does not say why. A standard possibility is "radiative resonant leptogenesis". A symmetry makes the masses exactly equal at a high scale, and one-loop running splits them on the way down (Branco, González Felipe, Joaquim, Nobre, hep-ph/0507092, and references therein). Here we test that scenario for each case. In this scenario the running, not us, decides which mass eigenstate is lighter, so the sign of η_B becomes a prediction.
+
+**Setup** (`radiative/radiative_resonant.py`; cross-check `radiative/crosscheck_ode.py`; outputs stored).
+- M_atm = M_sol = M₀ exactly at Λ = 2×10¹⁶ GeV, with M₀ = 10⁴ or 10⁶ GeV.
+- One-loop running (Antusch et al., hep-ph/0203233):
+  - 16π² dM/dt = c_M[(h†h)*M + M(h†h)], with c_M = 1 (SM) or 2 (MSSM);
+  - 16π² dh/dt = C y_τ² P_τ h, with C = −3/2 (SM) or +1 (MSSM), plus flavour-blind terms, which only rescale h. The O(|h|²) terms in dh/dt (≤ 10⁻⁹) are dropped.
+- Boundary value: h(Λ) is the low-scale h of each case at M₀. This keeps the light-neutrino fit to first order.
+- At M₀ the mass matrix is diagonalised, h is rotated into the mass basis, and η_B is computed with ULYSSES 2RESmix (as in Section 4f).
+- Cross-check: the leading-order solution agrees with a direct ODE integration of h and δM = M − M₀ to four digits.
+
+**Results.**
+- **Splitting.** The running gives d ≈ 6–15 Γ/M. That lies inside the resonant window and is essentially independent of M₀, as expected, since both the splitting and the width scale as |h|². The degeneracy needed in Section 4f is therefore what running produces automatically.
+- **Which state is lighter.** The running always makes the state that is mostly "atm" (81–99%) the lighter one.
+- **Size of the CP effect.** It comes from y_τ: η_B scales as 1 + tan²β (ratio 8.8 between tan β = 30 and 10), and is the same at M₀ = 10⁴ and 10⁶ GeV.
+- **SM.** |η_B| ≤ 1.6×10⁻¹⁰ in every case, so this scenario fails in the SM.
+- **MSSM.** The sign is fixed for each case, independent of tan β and M₀:
+
+| Case | Sign | Minimum tan β for η_B ≥ 6.1×10⁻¹⁰ | JUNO + running window (Table 5, Λ = GUT, 1σ) | Combined |
+|---|---|---|---|---|
+| VIII | + | ≈ 5 | ≤ 29 | 5–29 |
+| VII | + | ≈ 8 | ≤ 50 | 8–50 |
+| V | + | ≈ 8 | 31–56 | 31–56 |
+| III | + | ≈ 9 | ≤ 32 | 9–32 |
+| I | + | ≈ 11 | 25–51 | 25–51 |
+| IV | + | ≈ 24 | ≤ 41 | 24–41 |
+| II, VI, IX | − | wrong sign at every tan β | — | excluded in this scenario |
+
+**Interpretation.** If the supersymmetric versions get their degeneracy from a symmetry at the GUT scale, the scenario is self-contained. It needs no tuned splitting, works at M₀ ~ 10⁴–10⁶ GeV (below the gravitino bounds), and makes a sharp prediction:
+- six cases (I, III, IV, V, VII and VIII) produce matter, each within a tan β window that is also compatible with JUNO;
+- three cases (II, VI and IX) produce antimatter and are excluded.
+
+Cases I and V, which JUNO plus running already pushed to large tan β (Section 4d), fall naturally in this scenario's preferred range.
+
+**Limitations (exploratory).**
+- The degeneracy at Λ is assumed, not derived: we do not construct the symmetry within the modular models.
+- Leading order in the running, and h(Λ) is approximated by the low-scale h (an O(1%) effect on the inputs).
+- Boltzmann equations are non-supersymmetric. Sneutrino effects (Section 4b) would shift η_B by O(1), and the tan β edges by roughly ±15%; signs are unaffected.
+- The MSSM is run all the way down to M₀, with no SUSY threshold; with M₀ = 10⁴ GeV and M_SUSY ~ 1 TeV, the missing range is short.
+- The classical resonant treatment and its caveats from Section 4f apply.
+
 ## 5. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 4b), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.

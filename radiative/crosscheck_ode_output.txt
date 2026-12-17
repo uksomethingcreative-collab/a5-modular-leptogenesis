@@ -1,0 +1,4 @@
+I    MSSM30 M0=1e6: leading-order eta +4.429e-09 d 8.223e-10 | ODE eta +4.429e-09 d 8.223e-10
+II   MSSM30 M0=1e6: leading-order eta -8.205e-09 d 8.213e-10 | ODE eta -8.205e-09 d 8.213e-10
+VI   MSSM30 M0=1e6: leading-order eta -4.758e-09 d 8.241e-10 | ODE eta -4.758e-09 d 8.241e-10
+VIII MSSM30 M0=1e6: leading-order eta +2.246e-08 d 8.248e-10 | ODE eta +2.246e-08 d 8.248e-10

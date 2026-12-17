@@ -1,0 +1,22 @@
+
+=== M0 = 1e+04 GeV (exact degeneracy at 2e16 GeV) ===
+I    SM: d/(G/M)  7.4, lighter= 91% atm, eta -3.3e-11 | MSSM10: d/(G/M) 14.8, lighter= 91% atm, eta +5.1e-10 | MSSM30: d/(G/M) 14.9, lighter= 91% atm, eta +4.5e-09 OK | MSSM50: d/(G/M) 15.1, lighter= 91% atm, eta +1.3e-08 OK
+II   SM: d/(G/M)  7.4, lighter= 81% atm, eta +8.5e-12 | MSSM10: d/(G/M) 14.9, lighter= 81% atm, eta -9.1e-10 | MSSM30: d/(G/M) 15.0, lighter= 81% atm, eta -8.2e-09 | MSSM50: d/(G/M) 15.2, lighter= 80% atm, eta -2.3e-08
+III  SM: d/(G/M)  7.4, lighter= 83% atm, eta -2.1e-11 | MSSM10: d/(G/M) 14.8, lighter= 83% atm, eta +7.8e-10 OK | MSSM30: d/(G/M) 14.9, lighter= 83% atm, eta +7.1e-09 OK | MSSM50: d/(G/M) 15.1, lighter= 82% atm, eta +2.0e-08 OK
+IV   SM: d/(G/M)  6.9, lighter= 99% atm, eta +3.9e-12 | MSSM10: d/(G/M) 13.7, lighter= 99% atm, eta +1.1e-10 | MSSM30: d/(G/M) 13.8, lighter= 99% atm, eta +9.6e-10 OK | MSSM50: d/(G/M) 13.9, lighter= 99% atm, eta +2.7e-09 OK
+V    SM: d/(G/M)  7.4, lighter= 91% atm, eta -3.6e-11 | MSSM10: d/(G/M) 14.7, lighter= 91% atm, eta +8.8e-10 OK | MSSM30: d/(G/M) 14.8, lighter= 91% atm, eta +7.9e-09 OK | MSSM50: d/(G/M) 15.0, lighter= 91% atm, eta +2.2e-08 OK
+VI   SM: d/(G/M)  6.9, lighter= 99% atm, eta +3.7e-12 | MSSM10: d/(G/M) 13.7, lighter= 99% atm, eta -5.3e-10 | MSSM30: d/(G/M) 13.8, lighter= 99% atm, eta -4.8e-09 | MSSM50: d/(G/M) 14.1, lighter= 99% atm, eta -1.4e-08
+VII  SM: d/(G/M)  7.4, lighter= 83% atm, eta -3.9e-11 | MSSM10: d/(G/M) 14.8, lighter= 83% atm, eta +9.5e-10 OK | MSSM30: d/(G/M) 14.9, lighter= 83% atm, eta +8.6e-09 OK | MSSM50: d/(G/M) 15.1, lighter= 84% atm, eta +2.4e-08 OK
+VIII SM: d/(G/M)  6.7, lighter= 92% atm, eta -1.6e-10 | MSSM10: d/(G/M) 13.4, lighter= 92% atm, eta +2.5e-09 OK | MSSM30: d/(G/M) 13.5, lighter= 92% atm, eta +2.3e-08 OK | MSSM50: d/(G/M) 13.7, lighter= 92% atm, eta +6.4e-08 OK
+IX   SM: d/(G/M)  7.4, lighter= 81% atm, eta +4.0e-12 | MSSM10: d/(G/M) 14.9, lighter= 81% atm, eta -1.1e-09 | MSSM30: d/(G/M) 15.0, lighter= 81% atm, eta -1.0e-08 | MSSM50: d/(G/M) 15.2, lighter= 82% atm, eta -2.8e-08
+
+=== M0 = 1e+06 GeV (exact degeneracy at 2e16 GeV) ===
+I    SM: d/(G/M)  6.2, lighter= 91% atm, eta -1.5e-11 | MSSM10: d/(G/M) 12.4, lighter= 91% atm, eta +4.9e-10 | MSSM30: d/(G/M) 12.4, lighter= 91% atm, eta +4.4e-09 OK | MSSM50: d/(G/M) 12.6, lighter= 91% atm, eta +1.3e-08 OK
+II   SM: d/(G/M)  6.2, lighter= 81% atm, eta +2.7e-11 | MSSM10: d/(G/M) 12.5, lighter= 81% atm, eta -9.1e-10 | MSSM30: d/(G/M) 12.5, lighter= 81% atm, eta -8.2e-09 | MSSM50: d/(G/M) 12.7, lighter= 80% atm, eta -2.3e-08
+III  SM: d/(G/M)  6.2, lighter= 83% atm, eta -2.3e-11 | MSSM10: d/(G/M) 12.4, lighter= 83% atm, eta +7.9e-10 OK | MSSM30: d/(G/M) 12.5, lighter= 83% atm, eta +7.1e-09 OK | MSSM50: d/(G/M) 12.6, lighter= 82% atm, eta +2.0e-08 OK
+IV   SM: d/(G/M)  5.7, lighter= 99% atm, eta -3.2e-12 | MSSM10: d/(G/M) 11.5, lighter= 99% atm, eta +1.1e-10 | MSSM30: d/(G/M) 11.5, lighter= 99% atm, eta +9.6e-10 OK | MSSM50: d/(G/M) 11.6, lighter= 99% atm, eta +2.7e-09 OK
+V    SM: d/(G/M)  6.2, lighter= 91% atm, eta -2.6e-11 | MSSM10: d/(G/M) 12.3, lighter= 91% atm, eta +8.9e-10 OK | MSSM30: d/(G/M) 12.4, lighter= 91% atm, eta +7.9e-09 OK | MSSM50: d/(G/M) 12.5, lighter= 91% atm, eta +2.2e-08 OK
+VI   SM: d/(G/M)  5.7, lighter= 99% atm, eta +1.6e-11 | MSSM10: d/(G/M) 11.5, lighter= 99% atm, eta -5.3e-10 | MSSM30: d/(G/M) 11.6, lighter= 99% atm, eta -4.8e-09 | MSSM50: d/(G/M) 11.7, lighter= 99% atm, eta -1.4e-08
+VII  SM: d/(G/M)  6.2, lighter= 83% atm, eta -2.8e-11 | MSSM10: d/(G/M) 12.4, lighter= 83% atm, eta +9.5e-10 OK | MSSM30: d/(G/M) 12.5, lighter= 83% atm, eta +8.6e-09 OK | MSSM50: d/(G/M) 12.6, lighter= 84% atm, eta +2.4e-08 OK
+VIII SM: d/(G/M)  5.6, lighter= 92% atm, eta -7.3e-11 | MSSM10: d/(G/M) 11.2, lighter= 92% atm, eta +2.5e-09 OK | MSSM30: d/(G/M) 11.3, lighter= 92% atm, eta +2.2e-08 OK | MSSM50: d/(G/M) 11.5, lighter= 92% atm, eta +6.4e-08 OK
+IX   SM: d/(G/M)  6.2, lighter= 81% atm, eta +3.3e-11 | MSSM10: d/(G/M) 12.5, lighter= 81% atm, eta -1.1e-09 | MSSM30: d/(G/M) 12.6, lighter= 81% atm, eta -1.0e-08 | MSSM50: d/(G/M) 12.7, lighter= 81% atm, eta -2.8e-08
