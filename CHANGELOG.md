@@ -42,6 +42,12 @@ Dark energy (note Section 8.10, code in `dark_energy/`):
 - **VIII's Σm_ν = 58–59 meV sits at the normal-ordering minimum,** against DESI's ΛCDM bound of 64 meV.
 - **Convention flag:** the King–Wang arc parametrisation differs from the standard canonical normalisation by √2 (to verify).
 
+King–Wang normalisation check (note Section 8.3):
+- **The check:** from K = −3 log(2 Im τ) and the standard kinetic term, the fields of 2405.08924 are √2 times canonical. Their Eq. 9 and the stated ½(∂x)² are inconsistent with their Kähler potential.
+- **Their benchmark:** in the standard normalisation it gives n_s ≈ 0.930 (excluded). Retuning A by 0.5% (3.6055 or 3.6174) restores n_s = 0.968, with r = 3–9×10⁻⁶ and m_φ(ω) = 1.2–2.0×10¹² GeV (was 2.4×10¹²).
+- **Section 8.3 corrected:** T_RH = 4×10⁷–8×10⁸ GeV; inflaton-fed leptogenesis needs c ≳ 1–3.
+- **Section 8.4 conclusion strengthened.**
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

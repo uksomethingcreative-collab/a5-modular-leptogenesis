@@ -1,0 +1,5 @@
+standard norm., alpha -2.73e-03: A 3.60549 gives n_s 0.9681 (N=55), r 3.1e-06, inflaton mass at omega 8.46e+11 GeV, H_inf 4.4e+11 GeV | N=50: n_s 0.9626, N=60: n_s 0.9729
+standard norm., alpha -2.73e-03: A 3.61738 gives n_s 0.9682 (N=55), r 8.8e-06, inflaton mass at omega 1.41e+12 GeV, H_inf 7.4e+11 GeV | N=50: n_s 0.9669, N=60: n_s 0.9685
+standard norm., alpha -2.73e-03: A 3.60424 gives n_s 0.9649 (N=55), r 2.6e-06, inflaton mass at omega 7.71e+11 GeV, H_inf 4.0e+11 GeV | N=50: n_s 0.9591, N=60: n_s 0.9701
+standard norm., alpha -2.73e-03: A 3.61925 gives n_s 0.9650 (N=55), r 9.4e-06, inflaton mass at omega 1.45e+12 GeV, H_inf 7.6e+11 GeV | N=50: n_s 0.9644, N=60: n_s 0.9648
+their convention & benchmark (for reference): n_s 0.9637 r 2.7e-05 m 1.72e+12 GeV

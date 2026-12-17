@@ -1,0 +1,3 @@
+validation, their convention (s=1), A 3.636 alpha -2.73e-3: [0.9606 0.9637 0.9657] (paper/our earlier: 0.9620 0.9646 0.9661)
+standard, same point: [0.9313 0.9299 0.9288]
+standard normalisation, best n_s(N=55) over A in [3.592,3.75], alpha in [-0.02,0.01]: 1.7009 at A 3.6589 alpha -2.0e-02; N=50,55,60 -> [-1.8958  1.7009  1.3934]

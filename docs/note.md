@@ -504,24 +504,31 @@ V ∝ [(2 Im τ)²/3 · |H′ − (3i/2π) Ĝ₂ H|² + (A − 3)|H|²] / [(2 Im
 
 which reduces to their Eq. 7 for H = 1. Checks:
 - τ = i becomes a saddle at A = 3.596, as in the paper;
-- the modified best fit (A = 3.636, α = −2.73×10⁻³) gives n_s = 0.966 at N = 55, as in the paper (`joshitron/kw_check_output.txt`);
+- the modified best fit (A = 3.636, α = −2.73×10⁻³) gives n_s = 0.966 at N = 55, as in the paper (`joshitron/kw_check_output.txt`), when we use *their* field normalisation. The normalisation check below shows their field is √2 times the canonical one; the numbers in this section are corrected for that;
 - our r is 10⁻⁶ to a few ×10⁻⁵, within an order of magnitude of theirs.
 
 **Results** (`joshitron/feasibility_output.txt`):
 
 - **Flavour.** The vacuum is exactly τ = ω, so case VIII's charged-lepton sector, and with it every VIII prediction, is untouched. By contrast, a vacuum displaced from ω by about 0.02, as in Ding et al. (arXiv:2411.18603), would perturb U_ℓ at O(10⁻²) and blur VIII's ±1° δ prediction.
-- **Inflaton.** At ω the inflaton mass is m_φ ≈ 2.4×10¹² GeV, with H_inf ≈ 1.2×10¹² GeV. That is heavy enough to decay into heavy neutrinos with M₁ < m_φ/2 ≈ 1.2×10¹² GeV. In the small-field A4 model of Ding et al. the inflaton was too light (≲ 10⁸ GeV), and leptogenesis failed there.
-- **Reheating.** Planck-suppressed modulus decay, Γ = c² m_φ³/(4π M_Pl²), gives T_RH ≈ 1×10⁸ to 1×10⁹ GeV for c = 0.3–3. That is too cool for thermal leptogenesis, which needs at least 1.4×10¹⁰ GeV. It suits inflaton-fed leptogenesis (Section 8.2) with M₁ ≈ 3×10¹¹ to 1.2×10¹² GeV, provided BR(φ → N₁N₁) is at least 0.07–0.7 (SM) or 0.03–0.35 (MSSM), depending on M₁ and c. If the heavy-neutrino masses depend on τ_ℓ, the φ → NN coupling is also Planck-suppressed, of order M_N/M_Pl. The branching ratio is then roughly (2M₁/m_φ)² × O(1), about 10–30% near the kinematic limit, which is in the required range. This is the model-building condition: the heavy neutrinos must feel the inflaton modulus. In the source paper they carry weights only under their own moduli.
+- **Inflaton.** In the standard normalisation, retuned to Planck n_s (A = 3.605–3.617, α = −2.73×10⁻³), the inflaton mass at ω is m_φ ≈ 1.2–2.0×10¹² GeV, with H_inf ≈ 4–7×10¹¹ GeV. (Their normalisation at their benchmark gives 2.4×10¹² GeV.) That is heavy enough to decay into heavy neutrinos with M₁ < m_φ/2 ≈ 0.6–1.0×10¹² GeV. In the small-field A4 model of Ding et al. the inflaton was too light (≲ 10⁸ GeV), and leptogenesis failed there.
+- **Reheating.** Planck-suppressed modulus decay, Γ = c² m_φ³/(4π M_Pl²), gives T_RH ≈ 4×10⁷ to 8×10⁸ GeV for c = 0.3–3 (`joshitron/feasibility_std_output.txt`; it was 10⁸–10⁹ GeV before the normalisation correction). That is too cool for thermal leptogenesis, which needs at least 1.4×10¹⁰ GeV. It can suit inflaton-fed leptogenesis (Section 8.2) with M₁ up to the kinematic limit, but only for c ≳ 1–3. At c = 3 it needs BR(φ → N₁N₁) ≥ 0.10–0.63 (SM) or 0.05–0.32 (MSSM), depending on M₁ and m_φ. At c = 0.3 it would need BR > 1, which is impossible. If the heavy-neutrino masses depend on τ_ℓ, the φ → NN coupling is also Planck-suppressed, of order M_N/M_Pl. The branching ratio is then roughly (2M₁/m_φ)² × O(1), about 10–30% near the kinematic limit, which is in the required range. This is the model-building condition: the heavy neutrinos must feel the inflaton modulus. In the source paper they carry weights only under their own moduli.
 - **Spectral index.** With self-consistent reheating, N* ≈ 49–50. The published best fit then drops to n_s ≈ 0.962, but α ≈ −3×10⁻³ restores n_s ≈ 0.966 at N* = 49.5 (`joshitron/scan_ns_output.txt`). So n_s is tunable here, not a prediction.
-- **Gravitational waves.** r ≈ 10⁻⁵ to 10⁻⁶. A B-mode detection at r ≈ 0.03 would exclude this scenario, while the wide hill of Section 8.2 requires such a detection. The reheating knee of Section 8.2 would sit at about 10–100 Hz, but with Ω_GW ~ 10⁻²⁰ it is unobservable.
+- **Gravitational waves.** r ≈ 3–9×10⁻⁶ (standard normalisation). A B-mode detection at r ≈ 0.03 would exclude this scenario, while the wide hill of Section 8.2 requires such a detection. The reheating knee of Section 8.2 would sit at about 10–100 Hz, but with Ω_GW ~ 10⁻²⁰ it is unobservable.
 
 **Verdict.** The scenario is feasible but not yet a model. It would make the flavour modulus the hill, the flavour-setter and the source of the heavy neutrinos. Its sharp predictions are:
 - no detectable primordial B-modes;
 - case VIII's δ ≈ 216° with an upper-octant θ₂₃;
 - M₁ just below m_φ/2;
-- T_RH ≈ 10⁸–10⁹ GeV, which is compatible with a supersymmetric gravitino.
+- T_RH ≈ 10⁸–10⁹ GeV (corrected: 4×10⁷–8×10⁸ GeV), which is compatible with a supersymmetric gravitino.
 
 What is missing is an explicit assignment in which the heavy-neutrino masses depend on τ_ℓ without disturbing VIII's structure, and a proper reheating calculation with the waterfall field that ends inflation. Section 8.4 shows that, with the vacuum at exactly ω, the first of these cannot work: the residual symmetry forbids the needed decay.
+
+**Normalisation check against King and Wang (2405.08924, v3; `joshitron/kw_normalisation.py`, `kw_retune.py`, `kw_mass_fixed_output.txt`).** From their Kähler potential K = −3 log(2 Im τ), the metric is K_ττ̄ = 3/(4(Im τ)²). With the standard kinetic term K_ττ̄|∂τ|² (K = |Φ|² gives canonical Φ = (a+ib)/√2), their fields t = e^{−ρ/√3} and θ = 2 arctan(e^{x/√3}) give L_kin = ¼[(∂ρ)² + (∂x)²]. So the canonical fields are ρ/√2 and x/√2. This agrees with the α-attractor result T = e^{−√(2/3)φ} for K = −3 log(T + T̄). Their Eq. 9, as rendered in the arXiv HTML, has prefactor 3 instead of 3/4. It then states L = ½[(∂ρ)² + (∂x)²], which needs prefactor 3/2. Neither form matches their own Kähler potential with the standard kinetic term. The effect of using x as if it were canonical:
+- **Their benchmark is excluded in the standard normalisation:** A = 3.636, α = −2.73×10⁻³ gives n_s ≈ 0.930 at N = 55 (their normalisation: 0.964–0.966).
+- **The model survives after retuning:** A = 3.6055 or 3.6174 (same α) gives n_s = 0.968 at N = 55, with r = 3×10⁻⁶ or 9×10⁻⁶ and m_φ(ω) = 1.2×10¹² or 2.0×10¹² GeV.
+- **What changes:** benchmark values, r, the inflaton mass and everything that depends on them. The model's viability does not.
+
+We read the HTML rendering, not the PDF, and the authors may use a convention we have not identified. The check should therefore be read as "their stated canonical fields do not follow from their stated Kähler potential under the standard convention", and worth raising politely. The corrected numbers above are used everywhere in this note. Section 8.4's conclusion gets stronger: a lighter inflaton reheats less, so the |u₀| needed for reheating moves further from the |u₀| ≲ 0.003 that VIII needs. Section 8.10 already used the standard normalisation.
 
 ### 8.4 A selection rule: the fixed point that protects the predictions also protects the inflaton from decaying
 
@@ -745,7 +752,7 @@ DESI wants w0 ≈ −0.8 *with* wa ≈ −0.6 to −0.9, with w rising toward to
 - *Neutral for the dark-energy modulus idea:* a separate modulus at ω gives quintessence with η_V = O(1), and its thawing epoch matches the dark-energy era without extra tuning. In the King–Wang class it produces w0 ≳ −0.9 with wa ≥ 0, which does not reproduce the DESI trend.
 - *A link worth noting:* case VIII has m₁ = 0, so Σm_ν = 58.1–59.3 meV, at the normal-ordering minimum. DESI's ΛCDM bound Σm_ν < 64 meV (95%) leaves little room, and it loosens to 160 meV in w0wa (2503.14738). If the ΛCDM bound drops below about 58 meV, the tension is with normal ordering itself, not just VIII. Evolving dark energy would relieve it.
 
-*Convention note.* The King–Wang rebuild in `joshitron/` used their arc parametrisation τ = exp(2i arctan(e^{x/√3})), matched to their published n_s. With K = −3 log(2 Im τ) and the standard ½(∂φ)² normalisation, that x equals √2 φ. Here we use the standard normalisation, checked against the vertical direction where φ = √(3/2) ln Im τ. If King and Wang use the standard normalisation, the inflaton mass quoted in Section 8.3 would rise by √2. That does not change the qualitative conclusions of Sections 8.3–8.4. To verify against 2405.08924.
+*Convention note.* This section uses the standard canonical normalisation. The King–Wang arc variable x is √2 times the canonical field; see the normalisation check in Section 8.3, which corrects the inflation numbers there.
 
 ## 9. Validation
 

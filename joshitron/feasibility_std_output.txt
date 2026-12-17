@@ -1,0 +1,8 @@
+m_phi = 1.20e+12 GeV (kinematic limit M1 < 6.0e+11 GeV)
+  c=0.3 T_RH 3.9e+07 GeV | SM M1 3.0e+11: BR >= 6.25; SM M1 5.4e+11: BR >= 3.47; MSSM M1 3.0e+11: BR >= 3.17; MSSM M1 5.4e+11: BR >= 1.76;
+  c=1   T_RH 1.3e+08 GeV | SM M1 3.0e+11: BR >= 1.88; SM M1 5.4e+11: BR >= 1.04; MSSM M1 3.0e+11: BR >= 0.95; MSSM M1 5.4e+11: BR >= 0.53;
+  c=3   T_RH 3.9e+08 GeV | SM M1 3.0e+11: BR >= 0.63; SM M1 5.4e+11: BR >= 0.35; MSSM M1 3.0e+11: BR >= 0.32; MSSM M1 5.4e+11: BR >= 0.18;
+m_phi = 1.99e+12 GeV (kinematic limit M1 < 1.0e+12 GeV)
+  c=0.3 T_RH 8.2e+07 GeV | SM M1 3.0e+11: BR >= 2.93; SM M1 9.0e+11: BR >= 0.98; MSSM M1 3.0e+11: BR >= 1.48; MSSM M1 9.0e+11: BR >= 0.50;
+  c=1   T_RH 2.7e+08 GeV | SM M1 3.0e+11: BR >= 0.88; SM M1 9.0e+11: BR >= 0.29; MSSM M1 3.0e+11: BR >= 0.44; MSSM M1 9.0e+11: BR >= 0.15;
+  c=3   T_RH 8.2e+08 GeV | SM M1 3.0e+11: BR >= 0.29; SM M1 9.0e+11: BR >= 0.10; MSSM M1 3.0e+11: BR >= 0.15; MSSM M1 9.0e+11: BR >= 0.05;
