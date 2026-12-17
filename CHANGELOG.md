@@ -2,6 +2,10 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
+## 1.7
+
+Validation only, no change to results. All A5 alignment vectors and charged-lepton matrices were recomputed from modular symmetry (note Section 9.6). ULYSSES's density-matrix solver was checked against an independent implementation and found correct (Section 9.7).
+
 ## 1.6
 
 Pre-flight checks (rephasing invariance; benchmark against King, Molina Sedgwick and Rowley 2018; fit-region robustness; robust windows re-derived), which narrowed the windows for cases II and III. Red-team review (docs/redteam_review.md). Note restructured, with an abstract and headline table, logical section numbering and related literature added. A false statement about authorship of the 2018 benchmark removed. DESI bounds updated. The Page–Wootters demonstration moved out of this repository.

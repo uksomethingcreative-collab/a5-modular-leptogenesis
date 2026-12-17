@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.6, 17 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
+Josh Butler (independent researcher, Stafford, UK). Version 1.7, 17 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
 
 ## Abstract
 
@@ -301,6 +301,20 @@ So the difference lies between their published values and their own printed form
 - **III:** robust only for x ≳ 5.
 - **VII and VIII:** confirmed robust for all x < 1.
 - **IX:** confirmed to have no robust window.
+
+### 9.6 Model inputs verified from first principles
+
+All 18 alignment vectors (atmospheric and solar, for cases I–IX) and both charged-lepton matrices were recomputed from A5 modular symmetry (`preflight/verify_alignments.py`).
+- **Method.** At a fixed point τ = γ(τ₀), a weight-k multiplet satisfies Y(τ) = (cτ+d)^k ρ(h)Y(τ) for the stabiliser h. Where that eigenspace is one-dimensional (all weight-4 solar vectors), symmetry alone fixes the alignment. Elsewhere (weight 2), the forms are evaluated explicitly.
+- **Result.** Every vector matches the source paper's printed values to ≤ 5×10⁻⁴, which is its three-digit rounding. Both U_ℓ diagonalise ρ(ST) to the same precision.
+
+### 9.7 Density-matrix solver checked against an independent implementation
+
+A separate AI session wrote its own two-heavy-neutrino density-matrix solver from the literature (arXiv:1112.4528, 1804.05066) before reading ULYSSES's `etab2DME.py`, then compared the two at 14 points: II at x = 1/10–1/2 (zero and thermal start), VII, VIII, III, I and IX (`check/dme_check/`; docs/independent_check_dme.md).
+- **Agreement.** Signs agree everywhere, and magnitudes agree to ≤ 0.1% (0.7% at a near-cancellation). The residual comes entirely from ULYSSES's rounded decoherence-rate constants; with those constants adopted, agreement is ≤ 5×10⁻⁵.
+- **Sensitivity.** Deliberately broken variants (ε_ee dropped, wrong conjugate, missing ½, halved Γ_τ) are off by large factors, so the comparison is sensitive to bugs of the kind found in 2BE2F.
+- **Line-by-line reading.** No error found in `etab2DME.py`.
+- **Case II window.** The zero-start sign flip lies at x ≈ 0.11, moving only to 0.10–0.12 when the decoherence rates are varied by 0.6–1.5×. From zero start, η_B reaches 6.1×10⁻¹⁰ at x ≈ 0.15, so II's lower edge is ≈ 1/7 in 2DME alone; the three-treatment window quoted in Table 2 (from 1/5) stands.
 
 ## 10. Caveats
 
