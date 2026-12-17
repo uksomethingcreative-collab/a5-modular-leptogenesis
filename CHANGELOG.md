@@ -12,6 +12,8 @@ Residual-symmetry selection rule (note Section 8.4, independently refereed). At 
 
 Protected modulus as dark matter (note Section 8.5): no testable version. It would need m < 106 MeV (otherwise φ → μe is too fast) and a tuned abundance (fixed points forbid misalignment), and it would decay only to invisible neutrino pairs.
 
+Shapes, not sizes (note Section 8.6): case VIII's ±1° δ needs all three moduli within |u| ≲ 10⁻³ of their fixed points; the landscape-typical 10⁻⁵ moves δ by 0.01°. A charged-lepton hierarchy from near-fixed-point deviations (|u| ~ 0.06) is incompatible with VIII.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

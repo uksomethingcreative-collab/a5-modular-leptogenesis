@@ -574,6 +574,31 @@ The selection rule of Section 8.4 makes a modulus at exactly ω long-lived, so w
 
 **Verdict.** A protected flavour modulus could be dark matter only if it is very light and its abundance is tuned, and it would then be undetectable. We do not pursue it. One by-product is a constraint rather than a model: a heavier fixed-point modulus, if produced, decays into flavour-changing lepton pairs on timescales of 10¹²–10¹⁶ s, which would inject energy after recombination.
 
+### 8.6 What the flavour modulus fixes: shapes, not sizes
+
+Sections 8.3–8.5 tested whether the flavour modulus, sitting at its fixed points, could also be the inflaton or the dark matter. Both answers were no. This section records what it does do, and how robust that is.
+
+**Why fixed points.** Any modular-invariant potential is stationary at τ = i and ω (arXiv:2510.19927; arXiv:hep-th/9806124). These are the natural resting points.
+
+**How they set the flavour.** At a fixed point a residual subgroup survives, and it forces each Yukawa vector to be one of its eigenvectors. Case VIII uses three such residual symmetries:
+- ST at τ_ℓ = ω for the charged leptons;
+- one stabiliser at τ_atm for the atmospheric Dirac column;
+- one stabiliser at τ_sol for the solar Dirac column.
+
+Together they fix every direction, so the mixing angles, δ, the octant and the sign of η_B (Section 3). They fix no size: m_a, r, the relative phase η, the three charged-lepton masses and M₁ are all free. The same residual symmetry also forbids linear couplings of the modulus, so it cannot be pushed off its fixed point and cannot decay into neutral pairs (Section 8.4).
+
+**Robustness** (`joshitron/robustness_output.txt`). All three moduli are displaced together by |u|, with generic O(1) coefficients along the other residual eigen-directions, and m_a, r, η are refitted to the oscillation data:
+
+| \|u\| | max shift in δ (median) | max shift in sin²θ₂₃ (median) | worst χ² |
+|---|---|---|---|
+| 10⁻⁵ | 0.011° (0.003°) | 0.00005 | 0.11 |
+| 10⁻⁴ | 0.10° (0.03°) | 0.0006 | 0.15 |
+| 10⁻³ | 0.86° (0.33°) | 0.0047 | 0.60 |
+| 3×10⁻³ | 3.8° (0.8°) | 0.013 | 1.4 |
+| 10⁻² | 16° (2.6°) | 0.057 | 36 |
+
+VIII's ±1° prediction needs |u| ≲ 10⁻³. Statistical studies of flux vacua find moduli typically within |δτ| ≈ 10⁻⁵ of fixed points (Ishiguro, Okada, Otsuka, arXiv:2206.04313). At that level VIII's predictions move by about 0.01°. On the other hand, generating the charged-lepton hierarchy from the deviation itself (the near-fixed-point mechanism, with m_μ/m_τ ~ |u|) would need |u| ~ 0.06, which is incompatible with VIII's predictions. In case VIII the residual symmetry fixes shapes, and the sizes come from elsewhere.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver
