@@ -1,0 +1,8 @@
+u0      max|d delta| (median)    max|d s23| (median)    T_RH (c=1)   needs BR >= (MSSM / SM)
+0.001      0.9 deg ( 0.11)      0.0029 (0.0001)      8.6e+05     impossible / impossible
+0.003      2.6 deg ( 0.30)      0.0085 (0.0003)      2.6e+06     impossible / impossible
+0.01       8.8 deg ( 1.11)      0.0280 (0.0010)      8.6e+06     impossible / impossible
+0.03      29.2 deg ( 3.36)      0.0880 (0.0030)      2.6e+07     impossible / impossible
+0.1      178.2 deg (11.34)      0.2823 (0.0116)      8.6e+07     0.43 / 0.84
+0.3      179.8 deg (37.55)      0.5654 (0.0650)      2.6e+08     0.14 / 0.28
+case VIII window (Delta chi2 <= 9): delta 215-217 deg (+-1), s23 0.569-0.585 (+-0.008)

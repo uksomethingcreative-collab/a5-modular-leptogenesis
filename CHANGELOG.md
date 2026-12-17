@@ -8,6 +8,8 @@ Narrowing the hot fork (note Section 8.2): SM lower edge T_RH = 1.4×10¹⁰ GeV
 
 Modulus-as-inflaton feasibility (note Section 8.3, code in `joshitron/`). A rebuild of King and Wang's modular hilltop inflation, validated against their n_s. The vacuum at exactly ω keeps case VIII intact. Inflaton mass ≈ 2.4×10¹² GeV; modulus reheating 10⁸–10⁹ GeV; inflaton-fed leptogenesis works if BR(φ → N₁N₁) ≳ 0.1–0.7, natural if the heavy-neutrino masses depend on τ_ℓ. Predicts r ~ 10⁻⁵ (no detectable B-modes). n_s is tunable.
 
+Residual-symmetry selection rule (note Section 8.4, independently refereed). At exactly ω the modulus cannot decay linearly into any residual-neutral pair (N₁N₁, Higgs, gauge bosons, gravitinos). The trade-off with a vacuum displaced from ω has no overlap for case VIII: predictions need |u₀| ≲ 0.003, reheating needs |u₀| ≳ 0.1. So the modulus cannot be both VIII's fixed point and its matter-maker; only a separate field, such as the waterfall, remains.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

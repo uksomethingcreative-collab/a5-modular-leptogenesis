@@ -1,0 +1,20 @@
+delta tau -> ratio (gamma(omega+dt)-omega)/dt = (-0.49992-0.86596j) ; omega^2 = (-0.5-0.86603j)
+delta tau -> ratio (gamma(omega+dt)-omega)/dt = (-0.49999-0.86602j) ; omega^2 = (-0.5-0.86603j)
+
+physical couplings sqrt((2 Im tau)^w |f|^2): value and gradient (d/dRe, d/dIm) at omega
+  E6     w=6  value 1.497e+01   gradient (0.0e+00, 1.9e-08)   relative 1.3e-09
+  E6^2   w=12 value 2.242e+02   gradient (0.0e+00, 5.7e-07)   relative 2.5e-09
+  Delta  w=12 value 1.297e-01   gradient (-9.7e-12, 2.2e-11)   relative 2.5e-10
+  E4     w=4  value 4.644e-15   gradient (4.8e-10, -1.0e-04)   relative 2.3e+10
+  E4^2   w=8  value 2.157e-29   gradient (1.7e-13, -3.8e-08)   relative 1.8e+21
+
+Serre derivative D E6 = E6' - (pi i/1)(E2 E6) at omega: |D E6| = 3.78e-11  (|E6'| = 9.98e+00, |E6| = 2.88e+00)
+
+residual phases at omega (gamma = ST): field of weight k gets (-omega^2)^(-k):
+  k=0: phase = omega^0
+  k=1: phase = (0.5-0.866j) (odd weight: needs the double cover)
+  k=2: phase = omega^2
+  k=3: phase = (-1-0j) (odd weight: needs the double cover)
+  k=4: phase = omega^1
+  k=5: phase = (0.5+0.866j) (odd weight: needs the double cover)
+  k=6: phase = omega^0

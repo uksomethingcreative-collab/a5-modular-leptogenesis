@@ -521,7 +521,44 @@ which reduces to their Eq. 7 for H = 1. Checks:
 - M₁ just below m_φ/2;
 - T_RH ≈ 10⁸–10⁹ GeV, which is compatible with a supersymmetric gravitino.
 
-What is missing is an explicit assignment in which the heavy-neutrino masses depend on τ_ℓ without disturbing VIII's structure, and a proper reheating calculation with the waterfall field that ends inflation. Both are left as future work.
+What is missing is an explicit assignment in which the heavy-neutrino masses depend on τ_ℓ without disturbing VIII's structure, and a proper reheating calculation with the waterfall field that ends inflation. Section 8.4 shows that, with the vacuum at exactly ω, the first of these cannot work: the residual symmetry forbids the needed decay.
+
+### 8.4 A selection rule: the fixed point that protects the predictions also protects the inflaton from decaying
+
+Section 8.3 left one condition open: the modulus must decay into the heavy neutrinos. At exactly τ = ω this is forbidden by the residual symmetry. Code and outputs are in `joshitron/`. The argument was checked by an independent referee pass, whose corrections are included below.
+
+**The rule.** γ = ST fixes ω, with cω + d = −ω². The modulus fluctuation transforms as δτ → ω² δτ, so it has weight +2 in the matter convention Φ → (cτ + d)^(−k) Φ (checked numerically in `joshitron/residual_decay_output.txt`). The residual Z₃ is exact at the vacuum. It acts as an R-symmetry, because W → −W. So δτ, which carries a nontrivial charge, cannot couple linearly to any residual-neutral final state.
+
+Any pair with a nonzero mass term at ω is neutral. That includes:
+- a single heavy neutrino pair N₁N₁;
+- particle–antiparticle pairs;
+- |H|²;
+- gauge-boson pairs;
+- gravitino pairs.
+
+The physical, Kähler-normalised derivative coupling is the Maass derivative. At ω this reduces to the Serre derivative D f = f′ − (πi w/6) E₂ f, because Ê₂(ω) = E₂(ω) − 3/(π Im ω) = 0. The Serre derivative of a nonvanishing singlet form vanishes at ω. For example D E₆ ∝ E₄², numerically 4×10⁻¹¹ against |E₆′| ≈ 10. The plain holomorphic derivative f′(ω) is not zero, which is why the distinction matters. Equivalently, the gradients of the modular invariants √((2 Im τ)^w |f|²) for E₆, E₆² and Δ vanish at ω to 10⁻⁹.
+
+**What survives.**
+
+- *Flavour-changing three-body decays* through ∂_τ Y_ℓ · δτ · L e^c H_d, with coupling y′/M_Pl. These give T_RH of roughly 10⁴–10⁶ GeV (an order-of-magnitude estimate that depends on the model). That is above the nucleosynthesis bound, but far too low for thermal or inflaton-fed leptogenesis at M₁ ≳ 10¹⁰ GeV.
+- *Couplings through the neutral cubic invariant u³*, e.g. u³N₁N₁. After inflation the amplitude is large, |u| ≈ 0.27 from i to ω, so a nonlinear condensate decay is not negligible at first. It switches off as the amplitude redshifts and leaves an incomplete-decay remnant. This needs a numerical treatment, which we have not done.
+- *φ → N L H_u* would be allowed if the Dirac Yukawas depended on τ_ℓ. In the source models they depend on τ_atm and τ_sol instead.
+- *Anomalies.* An uncancelled modular anomaly would give a linear δτ F F̃ coupling. With Green–Schwarz cancellation its coefficient is proportional to Ê₂(ω) = 0. We assume anomaly freedom.
+- *Gravitinos.* F_τ = 0 at ω, so there is no moduli-induced gravitino problem.
+
+**The trade-off away from ω** (`joshitron/offset_tradeoff_output.txt`). If the vacuum sits a distance |u₀| from ω, the neutral-pair couplings switch on in proportion to |u₀|. But the charged-lepton mixing also rotates, by O(|u₀|) and O(|u₀|²) with O(1) coefficients:
+
+| \|u₀\| | max shift in δ | T_RH (c = 1) | inflaton-fed leptogenesis for VIII |
+|---|---|---|---|
+| 0.001 | 0.9° | 9×10⁵ GeV | impossible |
+| 0.003 | 2.6° | 3×10⁶ GeV | impossible |
+| 0.01 | 8.8° | 9×10⁶ GeV | impossible |
+| 0.1 | up to 180° | 9×10⁷ GeV | needs BR ≥ 0.43 (MSSM), 0.84 (SM) |
+| 0.3 | up to 180° | 3×10⁸ GeV | needs BR ≥ 0.14 (MSSM), 0.28 (SM) |
+
+VIII keeps its ±1° δ prediction only for |u₀| ≲ 0.001–0.003. The modulus reheats enough for VIII's leptogenesis only for |u₀| ≳ 0.1. These two windows do not overlap.
+
+**Conclusion.** The flavour modulus cannot be both VIII's exact fixed point and the field whose decay makes VIII's matter. The same residual symmetry that makes the predictions sharp also locks the modulus against the decays it would need. One route remains open: a separate, residual-neutral field, such as the waterfall field that ends King–Wang inflation (their toy Appendix C), could do the reheating and feed the heavy neutrinos. That makes it a two-field picture again, and the modulus's own oscillation then still needs the decay analysis above. We found no paper stating this selection rule. Ding et al. (arXiv:2411.18603) note that the residual symmetry at ω complicates flavour and choose a minimum slightly away from it, but do not state the decay rule. Our literature search was limited, so we describe the rule as apparently new rather than new.
 
 ## 9. Validation
 
