@@ -193,9 +193,9 @@ The predictions are the paper's best fits (Table 5 of the source), shown with ou
 
 | Case | δ (°) | sin²θ₂₃ (octant) | m_ββ (meV) | Leptogenesis (this work) |
 |---|---|---|---|---|
-| II | 183 | 0.485 (lower) | 3.2 | robust, M_sol < M_atm, ~10¹¹ GeV |
+| II | 183 | 0.485 (lower) | 3.2 | robust only for 1/5 ≲ x ≲ 1/2, ~2×10¹¹ GeV |
 | VIII | 216 | 0.575 (upper) | 3.6 | robust, M_sol < M_atm, few ×10¹⁰ |
-| III | 208 | 0.512 (≈ maximal) | 3.5 | M_sol > M_atm, ~4–8×10¹¹ |
+| III | 208 | 0.512 (≈ maximal) | 3.5 | M_sol > M_atm (x ≳ 5), ~1–2×10¹² |
 | I | 249 | 0.485 (lower) | 3.6 | M_sol > M_atm, ≳ 10¹² (marginal) |
 | IV | 259 | 0.456 (lower) | 3.6 | M_sol > M_atm, ≳ 10¹² (marginal) |
 | VI | 281 | 0.544 (upper) | 3.6 | robust, M_sol < M_atm, ~6×10¹⁰ |
