@@ -426,6 +426,46 @@ With CKM-sized right-handed rotations, which is natural because they then are th
 
 **What it would and would not give.** Gauge-mediated (dimension-6) proton decay in such a completion would have its overall rate set by the unification scale. Its channel pattern would be set mostly by the new quark-sector structure. The fixed-point charged-lepton rotation enters only through the 5̄ current (d^c with L), so how much of VIII's flavour fingerprint survives into the decay channels needs the full model. We do not claim it. Whatever the GUT, there is a model-independent link: the electroweak sphalerons that converted the lepton asymmetry into baryons are the same B+L-violating, B−L-conserving transitions that make nucleons unstable at zero temperature through instantons. That rate is suppressed by about e^(−4π/α_W) ~ 10⁻¹⁷⁰ ('t Hooft 1976). Because both those transitions and dimension-6 proton decay conserve B − L, the B − L asymmetry made by the heavy neutrinos is never removed by them.
 
+### 8.2 Linking to inflation: reheating, the spectral index and inflaton-fed leptogenesis
+
+Leptogenesis needs the universe to have been hot enough, and the reheating temperature T_RH also fixes how many e-folds of inflation N* separate the CMB pivot scale from the end of inflation. That gives a two-way link between the inflation model and the leptogenesis scale. Code is in `inflaton/`.
+
+**Reheating sets the inflation predictions.** We take the hilltop-with-valley family V = V₀(1 − (φ/μ)^p)² and Starobinsky as reference. N* follows from the expansion history (Planck 2018 X, eq. 47; matter-like reheating, k* = 0.05 Mpc⁻¹), solved self-consistently with the CMB normalisation (`inflaton/inflation/reheat_link.py`). N* = 52–57, not 60, for T_RH between 10¹⁰ GeV and instant reheating. Across the family with r < 0.034, the highest n_s is (`inflaton/inflation/max_ns_output.txt`, steep-hill limit p → ∞):
+
+| T_RH | highest n_s (r < 0.034) | r there | Starobinsky n_s |
+|---|---|---|---|
+| ≈ 10⁷ GeV | ≈ 0.964 | ≈ 0.034 | 0.961 |
+| 10¹⁰ GeV | 0.9656 | 0.033 | 0.963 |
+| instant | 0.968 | 0.029–0.034 | 0.965 |
+
+Against n_s = 0.9682 ± 0.0032 (CMB) the family is fine with fast reheating and about 1.3σ low at 10⁷ GeV. Against the CMB+DESI value of about 0.973 it is 1.6σ to about 3σ low. The highest-n_s members all have r ≈ 0.03, at the current bound and within reach of BICEP Array, Simons Observatory and LiteBIRD. The inflaton mass is 1.8–2.3×10¹³ GeV throughout.
+
+**Inflaton-fed leptogenesis.** The inflaton is heavier than case VIII's heavy neutrinos, so it can decay into them directly. If it decays to pairs of N₁ with branching ratio BR, instantaneously at T_RH, it injects Y_N₁ = (3/2) BR T_RH/m_φ. We evolve this with the density-matrix solver from z_RH = M₁/T_RH, with washout, inverse decays and thermal production all included (`inflaton/nonthermal.py`; m_φ = 2.2×10¹³ GeV; case VIII, x = 0.1). The lowest T_RH giving η_B = 6.12×10⁻¹⁰ for BR = 1 (`inflaton/nonthermal_output.txt`) is:
+
+| M₁ (GeV) | ε₁ | lowest T_RH, SM | lowest T_RH, MSSM (tan β = 10) |
+|---|---|---|---|
+| 3×10¹⁰ | 1.5×10⁻⁶ | — | 1.2×10⁹ |
+| 10¹¹ | 5.0×10⁻⁶ | 7.2×10⁸ | 3.7×10⁸ |
+| 3×10¹¹ | 1.5×10⁻⁵ | 2.4×10⁸ | 1.2×10⁸ |
+| 10¹² | 5.0×10⁻⁵ | 7.2×10⁷ | 3.7×10⁷ |
+| 3×10¹² | 1.5×10⁻⁴ | 2.4×10⁷ | 1.2×10⁷ |
+
+The required T_RH falls as 1/M₁, the analytic non-thermal scaling, down to the kinematic limit M₁ < m_φ/2 ≈ 10¹³ GeV. That limit corresponds to T_RH ≈ 7×10⁶ GeV (SM) and 3×10⁶ GeV (MSSM). For smaller BR the required T_RH scales up as 1/BR. The thermal minimum is about 10¹⁰ GeV, so inflaton-fed leptogenesis lowers it by a factor of 100 to 1000.
+
+(A numerical note: the solver in `check/dme_check/mydme.py` sets the Bessel functions to zero above z = 600, which stops injected heavy neutrinos from decaying at very low T_RH. `susy_dme/mssm_dme.py` now uses the exact scaled ratio K₁/K₂. Thermal results are unchanged; for example, VIII and V reproduce their Table 3b points to 0.7%.)
+
+**What follows.**
+
+1. *Supersymmetry is rescued.* At T_RH ≈ 10⁷ GeV the gravitino → LSP bound of Section 5.2 allows LSP masses up to about 140 TeV, so any LHC-allowed wino or higgsino is fine. The gravitino need only be heavy enough to escape nucleosynthesis bounds at that T_RH, roughly tens of TeV.
+2. *The price is paid in n_s.* Lower reheating means fewer e-folds and a redder spectrum: the highest n_s drops from about 0.968 to about 0.964, and the tension with CMB+DESI grows to about 3σ.
+3. *So the two pictures make different predictions:*
+   - **Hot reheating** (SM, thermal leptogenesis at ≥ 10¹⁰ GeV): n_s up to 0.968 and r ≈ 0.03;
+   - **Cool reheating** (supersymmetric, inflaton-fed at about 10⁷ GeV): n_s ≲ 0.964 and r ≈ 0.034.
+
+   CMB experiments of the next decade, aiming at σ(n_s) ≈ 0.002, can tell these apart. In this framework a precise n_s measures how hot the universe got, and therefore how the matter was made.
+
+Caveats: instantaneous inflaton decay; production during reheating at temperatures above T_RH is not included; and BR(φ → N₁N₁) ≈ 1 is assumed, which needs an inflaton coupled mainly to the right-handed neutrinos.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

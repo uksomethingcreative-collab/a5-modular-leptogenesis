@@ -1,0 +1,5 @@
+T_RH 1e10: best n_s 0.9656 (p=64, mu=316, r 0.0325, N* 52.4)
+T_RH instant: best n_s 0.9683 (p=64, mu=364, r 0.0339, N* 56.7)
+(p -> infinity limit of max_ns3.py; earlier coarser scans in max_ns.py, max_ns2.py)
+Low reheating, steep hilltop p=40 mu=200: T_RH 3e6 n_s 0.9637 r 0.0357; 1e7 n_s 0.9640 r 0.0352; 7e7 n_s 0.9644 r 0.0345; 1e10 n_s 0.9655 r 0.0328; instant n_s 0.9680 r 0.0290
+Starobinsky: T_RH 3e6 n_s 0.9607; 1e7 0.9610; 1e10 0.9627; instant 0.9654

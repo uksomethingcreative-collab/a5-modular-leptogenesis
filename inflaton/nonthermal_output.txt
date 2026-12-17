@@ -1,0 +1,12 @@
+SM   M1 1e+10  eps1 +4.96e-07  lowest T_RH none below M1/3
+SM   M1 3e+10  eps1 +1.49e-06  lowest T_RH none below M1/3
+SM   M1 1e+11  eps1 +4.96e-06  lowest T_RH 7.24e+08 GeV (M1/T_RH = 138)
+SM   M1 3e+11  eps1 +1.49e-05  lowest T_RH 2.41e+08 GeV (M1/T_RH = 1243)
+SM   M1 1e+12  eps1 +4.96e-05  lowest T_RH 7.24e+07 GeV (M1/T_RH = 13808)
+SM   M1 3e+12  eps1 +1.49e-04  lowest T_RH 2.38e+07 GeV (M1/T_RH = 125847)
+MSSM M1 1e+10  eps1 +4.96e-07  lowest T_RH none below M1/3
+MSSM M1 3e+10  eps1 +1.49e-06  lowest T_RH 1.23e+09 GeV (M1/T_RH = 24)
+MSSM M1 1e+11  eps1 +4.96e-06  lowest T_RH 3.65e+08 GeV (M1/T_RH = 274)
+MSSM M1 3e+11  eps1 +1.49e-05  lowest T_RH 1.22e+08 GeV (M1/T_RH = 2463)
+MSSM M1 1e+12  eps1 +4.96e-05  lowest T_RH 3.66e+07 GeV (M1/T_RH = 27322)
+MSSM M1 3e+12  eps1 +1.49e-04  lowest T_RH 1.21e+07 GeV (M1/T_RH = 247338)

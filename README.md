@@ -19,7 +19,8 @@ Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), 
 - a joint GUT-scale fit with the baryon asymmetry included, which leaves every low-energy prediction unchanged to ≤ 0.5°;
 - flavour-decoherence and scattering checks, which show exactly where I, III and IV are treatment-dependent;
 - a detailed workup of case VIII: δ = 215–217°, sin²θ₂₃ = 0.569–0.585, testable at DUNE and Hyper-K;
-- an SU(5) feasibility study, which finds a no-go for the direct embedding and a way around it.
+- an SU(5) feasibility study, which finds a no-go for the direct embedding and a way around it;
+- a link to inflation. The reheating temperature fixes n_s; inflaton-fed leptogenesis works down to T_RH ≈ 10⁷ GeV, rescuing supersymmetry at the cost of a lower n_s.
 
 | Case | sin²θ₁₂ | δ | Ordering needed | M₁ (GeV) | Status |
 |---|---|---|---|---|---|
@@ -39,7 +40,7 @@ The full write-up is in [`docs/note.md`](docs/note.md). Its sections cover:
 - the supersymmetric version and the gravitino;
 - renormalisation-group running and the joint high-scale fit;
 - case VIII in detail;
-- SU(5) feasibility;
+- SU(5) feasibility and the link to inflation;
 - which experiment tests which case;
 - low-scale outlook;
 - validation, including a benchmark against King, Molina Sedgwick and Rowley (2018) and a bug found in ULYSSES 3.0.2, which has been reported upstream.

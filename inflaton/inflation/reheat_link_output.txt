@@ -1,0 +1,29 @@
+T_RH needed by leptogenesis: >= ~1e10 GeV (case VIII, the lowest).  Data: n_s = 0.9682 +- 0.0032 (CMB), ~0.973 with DESI; r < 0.034
+Starobinsky            T_RH 1e+10    N* 51.5  n_s 0.9627  r 0.0040  m_inflaton 1.8e+13 GeV  V_end^1/4 6.6e+15 GeV
+Starobinsky            T_RH 1e+12    N* 53.1  n_s 0.9637  r 0.0037  m_inflaton 1.8e+13 GeV  V_end^1/4 6.5e+15 GeV
+Starobinsky            T_RH 1e+14    N* 54.6  n_s 0.9647  r 0.0035  m_inflaton 1.7e+13 GeV  V_end^1/4 6.4e+15 GeV
+Starobinsky            T_RH instant  N* 55.7  n_s 0.9654  r 0.0034  m_inflaton 1.7e+13 GeV  V_end^1/4 6.4e+15 GeV
+hilltop p=6 mu=23      T_RH 1e+10    N* 52.2  n_s 0.9612  r 0.0186  m_inflaton 2.3e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=6 mu=23      T_RH 1e+12    N* 53.7  n_s 0.9622  r 0.0176  m_inflaton 2.2e+13 GeV  V_end^1/4 7.1e+15 GeV
+hilltop p=6 mu=23      T_RH 1e+14    N* 55.3  n_s 0.9631  r 0.0167  m_inflaton 2.2e+13 GeV  V_end^1/4 7.0e+15 GeV
+hilltop p=6 mu=23      T_RH instant  N* 56.4  n_s 0.9638  r 0.0161  m_inflaton 2.1e+13 GeV  V_end^1/4 6.9e+15 GeV
+hilltop p=6 mu=30      T_RH 1e+10    N* 52.4  n_s 0.9629  r 0.0290  m_inflaton 2.3e+13 GeV  V_end^1/4 7.4e+15 GeV
+hilltop p=6 mu=30      T_RH 1e+12    N* 53.9  n_s 0.9639  r 0.0276  m_inflaton 2.2e+13 GeV  V_end^1/4 7.3e+15 GeV
+hilltop p=6 mu=30      T_RH 1e+14    N* 55.4  n_s 0.9648  r 0.0262  m_inflaton 2.2e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=6 mu=30      T_RH instant  N* 56.6  n_s 0.9654  r 0.0253  m_inflaton 2.1e+13 GeV  V_end^1/4 7.1e+15 GeV
+hilltop p=6 mu=39      T_RH 1e+10    N* 52.5  n_s 0.9641  r 0.0415  m_inflaton 2.2e+13 GeV  V_end^1/4 7.5e+15 GeV
+hilltop p=6 mu=39      T_RH 1e+12    N* 54.1  n_s 0.9651  r 0.0396  m_inflaton 2.2e+13 GeV  V_end^1/4 7.4e+15 GeV
+hilltop p=6 mu=39      T_RH 1e+14    N* 55.6  n_s 0.9660  r 0.0379  m_inflaton 2.1e+13 GeV  V_end^1/4 7.3e+15 GeV
+hilltop p=6 mu=39      T_RH instant  N* 56.7  n_s 0.9666  r 0.0367  m_inflaton 2.1e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=4 mu=23      T_RH 1e+10    N* 52.5  n_s 0.9615  r 0.0328  m_inflaton 2.1e+13 GeV  V_end^1/4 7.3e+15 GeV
+hilltop p=4 mu=23      T_RH 1e+12    N* 54.0  n_s 0.9625  r 0.0311  m_inflaton 2.0e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=4 mu=23      T_RH 1e+14    N* 55.5  n_s 0.9634  r 0.0296  m_inflaton 2.0e+13 GeV  V_end^1/4 7.1e+15 GeV
+hilltop p=4 mu=23      T_RH instant  N* 56.6  n_s 0.9640  r 0.0285  m_inflaton 1.9e+13 GeV  V_end^1/4 7.0e+15 GeV
+hilltop p=4 mu=30      T_RH 1e+10    N* 52.6  n_s 0.9634  r 0.0478  m_inflaton 2.1e+13 GeV  V_end^1/4 7.4e+15 GeV
+hilltop p=4 mu=30      T_RH 1e+12    N* 54.2  n_s 0.9643  r 0.0456  m_inflaton 2.0e+13 GeV  V_end^1/4 7.3e+15 GeV
+hilltop p=4 mu=30      T_RH 1e+14    N* 55.7  n_s 0.9652  r 0.0436  m_inflaton 2.0e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=4 mu=30      T_RH instant  N* 56.8  n_s 0.9659  r 0.0422  m_inflaton 1.9e+13 GeV  V_end^1/4 7.1e+15 GeV
+hilltop p=4 mu=39      T_RH 1e+10    N* 52.8  n_s 0.9644  r 0.0634  m_inflaton 2.0e+13 GeV  V_end^1/4 7.4e+15 GeV
+hilltop p=4 mu=39      T_RH 1e+12    N* 54.3  n_s 0.9654  r 0.0608  m_inflaton 2.0e+13 GeV  V_end^1/4 7.3e+15 GeV
+hilltop p=4 mu=39      T_RH 1e+14    N* 55.8  n_s 0.9663  r 0.0584  m_inflaton 1.9e+13 GeV  V_end^1/4 7.2e+15 GeV
+hilltop p=4 mu=39      T_RH instant  N* 57.0  n_s 0.9669  r 0.0567  m_inflaton 1.9e+13 GeV  V_end^1/4 7.1e+15 GeV

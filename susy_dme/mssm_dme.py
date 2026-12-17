@@ -19,6 +19,7 @@ import numpy as np, sys, os
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','check','dme_check'))
 from mydme import K1, K2, xi, MPL, MTAU, MMU
 from scipy.integrate import solve_ivp
+from scipy.special import kve
 V=174.0
 def fC(y): return np.sqrt(y)*(1+1/(1-y)-(1+y)*np.log((1+y)/y))
 def fS(y): return np.sqrt(y)*(2/(1-y)-np.log((1+y)/y))
@@ -32,7 +33,7 @@ def eps_matrix(h,M,i,susy):
         t2=(4/3 if susy else 2/3)/(x-1)
         E+=1j*(a-a.conj().T)*t1 + 1j*t2*(b-b.conj().T)
     return 3/(32*np.pi*hh[i,i].real)*E
-def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1e3,rtol=1e-9,atol=1e-14,flav=True):
+def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1e3,rtol=1e-9,atol=1e-14,flav=True,N0=None):
     """h_sm: 3x2 Yukawa in the SM normalisation (m_D/174 GeV), from a5_lepto.h_matrix; M: (M1,M2), M1 lighter."""
     h_sm=np.asarray(h_sm,complex)[:,:2]; M=np.asarray(M,float)[:2]
     if susy:
@@ -53,7 +54,7 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     gm=gfac*(MMU/V)**2*yfac*M[0]/H1 if flav else 0.0
     It=np.diag([0,0,1.]).astype(complex); Im_=np.diag([0,1.,0]).astype(complex)
     Neq=lambda i,z: 3/8*(r[i]*z)**2*K2(r[i]*z)
-    D=lambda K,i,z: K*r[i]**2*z*K1(r[i]*z)/K2(r[i]*z)
+    D=lambda K,i,z: K*r[i]**2*z*kve(1,r[i]*z)/kve(2,r[i]*z)     # scaled Bessel ratio: exact for all z (mydme cuts K1, K2 at z=600)
     W=lambda K,i,z: K*r[i]/4*(r[i]*z)**3*K1(r[i]*z)
     cm=lambda A,B: A@B-B@A
     def rhs(z,y):
@@ -65,5 +66,6 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
         return np.concatenate([dN,dn.real.ravel(),dn.imag.ravel()])
     y0=np.zeros(20)
     if init==1: y0[0]=Neq(0,zmin); y0[1]=Neq(1,zmin)
+    if N0 is not None: y0[0]=N0[0]; y0[1]=N0[1]     # per species, in units where relativistic equilibrium = 3/4
     s=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol)
     return conv*np.trace((s.y[2:11,-1]+1j*s.y[11:20,-1]).reshape(3,3)).real
