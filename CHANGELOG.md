@@ -10,6 +10,8 @@ Modulus-as-inflaton feasibility (note Section 8.3, code in `joshitron/`). A rebu
 
 Residual-symmetry selection rule (note Section 8.4, independently refereed). At exactly ω the modulus cannot decay linearly into any residual-neutral pair (N₁N₁, Higgs, gauge bosons, gravitinos). The trade-off with a vacuum displaced from ω has no overlap for case VIII: predictions need |u₀| ≲ 0.003, reheating needs |u₀| ≳ 0.1. So the modulus cannot be both VIII's fixed point and its matter-maker; only a separate field, such as the waterfall, remains.
 
+Protected modulus as dark matter (note Section 8.5): no testable version. It would need m < 106 MeV (otherwise φ → μe is too fast) and a tuned abundance (fixed points forbid misalignment), and it would decay only to invisible neutrino pairs.
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)

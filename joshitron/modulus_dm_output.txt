@@ -1,0 +1,17 @@
+1. LIFETIME (kappa = 1; scales as 1/kappa^2)
+  m_phi = 1e-06   GeV  channels: nu_i nu_j                lifetime 3.9e+40 s  stable on cosmic timescales
+  m_phi = 0.001   GeV  channels: nu_i nu_j                lifetime 3.9e+37 s  stable on cosmic timescales
+  m_phi = 0.05    GeV  channels: nu_i nu_j                lifetime 7.8e+35 s  stable on cosmic timescales
+  m_phi = 0.2     GeV  channels: nu_i nu_j, mu e          lifetime 4.4e+16 s  TOO SHORT
+  m_phi = 1       GeV  channels: nu_i nu_j, mu e          lifetime 8.8e+15 s  TOO SHORT
+  m_phi = 5       GeV  channels: nu_i nu_j, mu e, tau mu  lifetime 6.2e+12 s  TOO SHORT
+  -> viable only below the mu-e threshold, m_phi < m_mu + m_e = 106.2 MeV (decays then only to flavour-changing neutrino pairs)
+
+2. PRODUCTION (misalignment)
+  m = 1e-06  GeV: phi0 needed 6.9e+10 GeV (2.8e-08 M_Pl);  fluctuations give 4.3e+32 GeV if c = 0 (overcloses by 4e+43), 9.2e+13 (c=0.01), 2.9e+13 (c=0.1), 9.2e+12 (c=1)
+  m = 0.001  GeV: phi0 needed 1.2e+10 GeV (5.0e-09 M_Pl);  fluctuations give 4.3e+29 GeV if c = 0 (overcloses by 1e+39), 9.2e+13 (c=0.01), 2.9e+13 (c=0.1), 9.2e+12 (c=1)
+  m = 0.05   GeV: phi0 needed 4.6e+09 GeV (1.9e-09 M_Pl);  fluctuations give 8.6e+27 GeV if c = 0 (overcloses by 4e+36), 9.2e+13 (c=0.01), 2.9e+13 (c=0.1), 9.2e+12 (c=1)
+  m = 0.1    GeV: phi0 needed 3.9e+09 GeV (1.6e-09 M_Pl);  fluctuations give 4.3e+27 GeV if c = 0 (overcloses by 1e+36), 9.2e+13 (c=0.01), 2.9e+13 (c=0.1), 9.2e+12 (c=1)
+
+3. SIGNALS: below the mu-e threshold the only decays are phi -> nu_i nu_j (i != j), lifetime >> 1e30 s: no visible line.
+   Linear couplings to nucleons and electrons are forbidden, so there is no fifth force either.

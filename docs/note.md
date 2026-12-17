@@ -560,6 +560,20 @@ VIII keeps its ±1° δ prediction only for |u₀| ≲ 0.001–0.003. The modulu
 
 **Conclusion.** The flavour modulus cannot be both VIII's exact fixed point and the field whose decay makes VIII's matter. The same residual symmetry that makes the predictions sharp also locks the modulus against the decays it would need. One route remains open: a separate, residual-neutral field, such as the waterfall field that ends King–Wang inflation (their toy Appendix C), could do the reheating and feed the heavy neutrinos. That makes it a two-field picture again, and the modulus's own oscillation then still needs the decay analysis above. **Attribution.** The underlying principle is not new. Moduli stabilised at points of enhanced symmetry are charged under the residual symmetry, which has been discussed in string phenomenology as a possible solution to the cosmological moduli problem (arXiv:hep-th/9806124, hep-th/0003175). Moduli trapping at enhanced symmetry points has also been studied in modular flavour models (arXiv:2307.13230). Ding et al. (arXiv:2411.18603) note that the residual symmetry at ω complicates flavour and choose a minimum slightly away from it, but do not state the decay rule. What this section adds is narrower: the rule applied to modular-flavour inflation with inflaton-fed leptogenesis, and the quantitative trade-off for case VIII, whose two windows do not overlap. We have not found that application in the literature, but our search was limited.
 
+### 8.5 Could the protected modulus be the dark matter? (feasibility: no testable version)
+
+The selection rule of Section 8.4 makes a modulus at exactly ω long-lived, so we checked whether the flavour modulus could be the dark matter (`joshitron/modulus_dm_output.txt`).
+
+- **Lifetime.** Same-flavour pairs, γγ and e⁺e⁻ are forbidden at any order while the residual symmetry is exact. What remains are flavour-changing pairs with couplings g ≈ κ·max(m_i, m_j)/M_Pl:
+    - above the μe threshold (106 MeV), φ → μe gives lifetimes of 10¹²–10¹⁶ s for κ = 1, far too short for dark matter;
+    - below it, only flavour-changing neutrino pairs remain, with lifetimes of 10³⁵–10⁴⁰ s.
+    
+    So a viable candidate must weigh less than about 106 MeV, which needs an unusually light modulus.
+- **Production.** At a fixed point the classical displacement vanishes, because linear terms are forbidden, so misalignment can only come from inflationary fluctuations. The relic needs φ₀ ≈ 4×10⁹ to 7×10¹⁰ GeV. Without a Hubble-induced mass, fluctuations at H ≈ 4.7×10¹³ GeV overproduce by 10³⁶ or more. With a Hubble-induced mass of order H, the usual supergravity outcome, the field is pinned and the relic is negligible. The right abundance needs that mass tuned near the boundary between the two.
+- **Signals.** In the viable window the only decays are invisible neutrino pairs, and linear couplings to matter are forbidden, so there is no fifth force either.
+
+**Verdict.** A protected flavour modulus could be dark matter only if it is very light and its abundance is tuned, and it would then be undetectable. We do not pursue it. One by-product is a constraint rather than a model: a heavier fixed-point modulus, if produced, decays into flavour-changing lepton pairs on timescales of 10¹²–10¹⁶ s, which would inject energy after recombination.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver
