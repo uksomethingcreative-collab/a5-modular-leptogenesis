@@ -320,6 +320,31 @@ A separate AI session wrote its own two-heavy-neutrino density-matrix solver fro
 - **Line-by-line reading.** No error found in `etab2DME.py`.
 - **Case II window.** The zero-start sign flip lies at x ≈ 0.11, moving only to 0.10–0.12 when the decoherence rates are varied by 0.6–1.5×. From zero start, η_B reaches 6.1×10⁻¹⁰ at x ≈ 0.15, so II's lower edge is ≈ 1/7 in 2DME alone; the three-treatment window quoted in Table 2 (from 1/5) stands.
 
+### 9.8 Joint high-scale fit including the baryon asymmetry
+
+The fits above take the source paper's low-energy parameters and then ask what heavy-neutrino masses make enough matter. King, Molina Sedgwick and Rowley instead fit everything at once: parameters defined at the GUT scale, run down, and Y_B included in the fit. We now do the same for cases I–IX (code in `refit/`). Parameters (m_a, r, η) and the heavy masses are set at Λ = 2×10¹⁶ GeV and run to M_Z with the one-loop SM + two right-handed-neutrino equations of Section 9.3 (today's measured SM inputs, thresholds at each heavy mass). The low-energy χ² (sin²θ₁₂, sin²θ₁₃, Δm²₂₁, Δm²₃₁) is minimised, and the lighter heavy mass M₁ is solved so that ULYSSES 2DME, fed the Yukawas run down to M₂, gives η_B = 6.12×10⁻¹⁰. The two steps are iterated once. Because η_B scales with M₁ at fixed light masses, the baryon asymmetry fixes M₁ and leaves the low-energy fit essentially untouched.
+
+| Case | x = M_sol/M_atm | χ²_min | sin²θ₂₃ | δ (refit / paper) | M₁ for η_B = 6.12×10⁻¹⁰ (GeV) |
+|---|---|---|---|---|---|
+| V | 0.1 / 0.2 / 0.5 | 1.82 | 0.514 | −68.6° / −69.1° | 3.8×10¹⁰ / 7.8×10¹⁰ / 1.6×10¹¹ |
+| VI | 0.1 / 0.2 / 0.5 | 0.003 | 0.544 | −78.8° / −78.8° | 2.9×10¹⁰ / 5.9×10¹⁰ / 9.6×10¹⁰ |
+| VII | 0.1 / 0.2 / 0.5 | 0.017 | 0.487 | −28.2° / −28.1° | 2.0×10¹⁰ / 3.0×10¹⁰ / 5.8×10¹⁰ |
+| VIII | 0.1 / 0.2 / 0.5 | 0.10 | 0.577 | −144.1° / −144.5° | 2.1×10¹⁰ / 4.9×10¹⁰ / 5.3×10¹⁰ |
+| II | 1/4 / 1/3 / 1/2 | 0.039 | 0.487 | −176.5° / −176.6° | 7.0×10¹⁰ / 7.1×10¹⁰ / 9.4×10¹⁰ |
+| I | 3 / 10 | 1.79 | 0.486 | −111.1° / −111.4° | wrong sign / 4.3×10¹¹ |
+| III | 3 / 10 | 0.016 | 0.513 | −151.8° / −152.1° | wrong sign / 2.1×10¹¹ |
+| IV | 3 / 10 | 0.003 | 0.456 | −101.2° / −101.2° | 9.5×10¹¹ / 5.3×10¹¹ |
+| IX | 0.75 | 0.017 | 0.514 | −3.9° / −3.4° | 1.2×10¹¹ (thermal start) |
+
+What this shows:
+
+- **The predictions survive.** Including Y_B and GUT-scale running moves δ by at most 0.5° and sin²θ₂₃ by at most 0.002, and χ²_min is unchanged. The low-energy predictions of all nine cases are not affected by asking them to make the baryon asymmetry as well.
+- **The orderings are unchanged.** I and III give the wrong sign at x = 3 and need x ≈ 10; V–VIII and II need M_sol < M_atm. This is the same pattern as Section 3.
+- **The fitted M₁ is the 2DME-from-zero value.** It is lower than the headline-table values for I, III and IV, because the headline table asks for success in every treatment. At the refit points, 2BE2F gives about a third of the 2DME answer for I and III, and IV starting from a thermal abundance gives the wrong sign (`refit/check_tree_output.txt`). So those cases stay treatment-dependent, exactly as labelled. For V–VIII the treatments agree within a factor of about 1.6.
+- **Running alone changes η_B by −12% to +25%** at fixed parameters, compared with feeding ULYSSES the unrun Yukawas. This is within the uncertainty already quoted.
+
+In short, the fitted heavy mass is the only thing the baryon asymmetry adds; it does not pull the light-neutrino predictions. This is the answer to "what does a joint fit change?": almost nothing at low energy, and it pins M₁ to the values in the last column.
+
 ## 10. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 5), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.
