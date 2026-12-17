@@ -1,0 +1,7 @@
+cool T_RH 3e+06    best n_s 0.9638 (r 0.034, N* 49.7)  low by: CMB 1.4 sigma, CMB+DESI 3.1 sigma
+cool T_RH 1e+07    best n_s 0.9640 (r 0.033, N* 50.1)  low by: CMB 1.3 sigma, CMB+DESI 3.0 sigma
+cool T_RH 1e+08    best n_s 0.9646 (r 0.033, N* 50.8)  low by: CMB 1.1 sigma, CMB+DESI 2.8 sigma
+hot  T_RH 1e+10    best n_s 0.9657 (r 0.034, N* 52.4)  low by: CMB 0.8 sigma, CMB+DESI 2.4 sigma
+hot  T_RH 1e+13    best n_s 0.9672 (r 0.034, N* 54.7)  low by: CMB 0.3 sigma, CMB+DESI 1.9 sigma
+hot  T_RH instant  best n_s 0.9683 (r 0.034, N* 56.7)  low by: CMB -0.0 sigma, CMB+DESI 1.5 sigma
+separation between the forks' best n_s: 0.0037 = 1.9 sigma at sigma(n_s)=0.002

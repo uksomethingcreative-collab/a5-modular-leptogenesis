@@ -464,6 +464,15 @@ The required T_RH falls as 1/M₁, the analytic non-thermal scaling, down to the
 
    CMB experiments of the next decade, aiming at σ(n_s) ≈ 0.002, can tell these apart. In this framework a precise n_s measures how hot the universe got, and therefore how the matter was made.
 
+**Testing the fork against current data** (`inflaton/inflation/forks.py`). We take the highest n_s the family reaches with r < 0.034, for each reheating temperature, and compare it with n_s = 0.9682 ± 0.0032 (CMB) and 0.9728 ± 0.0029 (CMB+DESI DR2), both from arXiv:2512.10613:
+
+| Fork | T_RH (GeV) | best n_s | low by, CMB | low by, CMB+DESI |
+|---|---|---|---|---|
+| Cool (inflaton-fed) | 3×10⁶ – 10⁸ | 0.9638–0.9646 | 1.1–1.4σ | 2.8–3.1σ |
+| Hot (thermal) | 10¹⁰ – instant | 0.9657–0.9683 | 0.0–0.8σ | 1.5–2.4σ |
+
+Today's data mildly prefer the hot fork. The size of that preference depends on whether DESI BAO is included, and DESI BAO is itself in about 2–3σ tension with the CMB under ΛCDM. In both forks the highest-n_s members sit at r ≈ 0.033–0.034, so r does not separate them. The forks' best n_s differ by 0.0037, which is only about 1.9σ at a future σ(n_s) = 0.002. The fork is therefore a lean, not a decisive test. It is also sensitive to the equation of state during reheating, here assumed matter-like. What does separate the forks is supersymmetry: the cool fork is what supersymmetric versions need at about 10⁷ GeV, while the hot fork needs either no supersymmetry or a gravitino heavier than about a PeV. A measurement of r well below 0.03 would put the whole hilltop family, and both forks, under pressure.
+
 Caveats: instantaneous inflaton decay; production during reheating at temperatures above T_RH is not included; and BR(φ → N₁N₁) ≈ 1 is assumed, which needs an inflaton coupled mainly to the right-handed neutrinos.
 
 ## 9. Validation
