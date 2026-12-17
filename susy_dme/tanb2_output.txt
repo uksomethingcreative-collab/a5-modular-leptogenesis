@@ -1,0 +1,8 @@
+tanb=2 VIII x=0.1  M1min 8.33e+09 thermal +6.29e-10
+tanb=2 VII  x=0.1  M1min 1.04e+10 thermal +6.57e-10
+tanb=2 II   x=0.2  M1min 3.48e+10 thermal +7.57e-10
+tanb=2 III  x=10   M1min 1.51e+11 thermal +2.11e-10
+tanb=2 V    x=0.1  M1min 2.41e+10 thermal +4.05e-10
+tanb=2 VI   x=0.1  M1min 1.28e+10 thermal +6.09e-10
+tanb=2 I    x=10   M1min 3.99e+11 thermal +2.44e-09
+tanb=2 IV   x=10   M1min 3.94e+11 thermal -1.12e-12

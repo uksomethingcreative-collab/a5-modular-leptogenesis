@@ -223,6 +223,55 @@ So, within supersymmetry, the cases that survive gravitino bounds most comfortab
 
 **Limitations.** As in the SM runs, no scatterings and no spectator or superequilibrium-breaking effects are included. The high-temperature scattering issue of Section 9.9 applies here too, again mainly to I, III and IV.
 
+### 5.2 The gravitino: what survives, and how it is tested
+
+The gravitino cannot be observed directly: it couples with gravitational strength. But the bound it places on these models runs through the lightest superpartner (LSP), and the LHC does test that. Code and outputs are in `susy_dme/` (`trh.py`, `lsp_bound.py`, `tanb2.py`).
+
+**1. Minimum reheating temperature, computed directly.** We started the MSSM density-matrix evolution at z_RH = M₁/T_RH, with no heavy (s)neutrinos and no asymmetry. For each M₁ we found the T_RH giving η_B = 6.12×10⁻¹⁰, then minimised over M₁ (tan β = 10; `susy_dme/trh_output.txt`):
+
+| Case | lowest T_RH (GeV) | at M₁ (GeV) |
+|---|---|---|
+| VIII | 1.1×10¹⁰ | ≈ 5×10¹⁰ |
+| V | 1.15×10¹⁰ | ≈ 4×10¹⁰ |
+| VII | 1.5×10¹⁰ | ≈ 3×10¹⁰ |
+| VI | 2.0×10¹⁰ | ≈ 6–8×10¹⁰ |
+| II | 4.4×10¹⁰ | ≈ 4×10¹⁰ |
+
+I, III and IV need well above 10¹¹ GeV. These minima sit somewhat above M₁min of Table 3b, because a lower reheating temperature has to be paid for with a larger M₁.
+
+**2. LSPs from gravitino decay.** Each thermally produced gravitino decays to one LSP, with Y₃/₂ = n/s = c×10⁻¹²(T_RH/10¹⁰ GeV). We take c = 2.3 (QCD only, Bolz, Brandenburg and Buchmüller), 3.2 (including electroweak processes, as given by Ellis et al., arXiv:1512.05701) and 4.5 (about a factor of 2 higher, covering Rychkov and Strumia). Requiring Ω_LSP h² ≤ 0.12 gives the heaviest LSP each case allows:
+
+| Case | m_LSP,max (GeV), c = 2.3 / 3.2 / 4.5 |
+|---|---|
+| VIII | 174 / 125 / 89 |
+| V | 166 / 119 / 85 |
+| VII | 128 / 92 / 66 |
+| VI | 97 / 70 / 50 |
+| II | 44 / 31 / 22 |
+
+**3. Confronting the LHC.**
+
+- *Wino LSP* (the anomaly-mediation default). ATLAS disappearing-track searches exclude pure winos up to 660 GeV (arXiv:2201.02472), so all nine cases are excluded.
+- *Higgsino LSP.* The disappearing-track search excludes pure higgsinos up to 210 GeV only for chargino–neutralino splittings below 0.3 GeV. The radiative splitting of a pure higgsino, about 0.34 GeV, falls in the region where no search has had sensitivity since LEP. The practical floor is therefore LEP's chargino limit of about 100 GeV.
+  - VIII and V survive for a higgsino between about 100 GeV and 125 GeV (up to about 170 GeV with the lowest production coefficient).
+  - VII survives only with the lowest coefficient.
+  - VI and II would need an LSP below the LEP floor.
+- *Bino LSP.* This is not directly constrained in a split spectrum. But with heavy scalars a bino annihilates too weakly and is overproduced thermally, unless something else (co-annihilation) removes it.
+
+**4. The way out: a heavier gravitino.** If the gravitino decays early enough, the LSPs it produces annihilate with each other while there are still enough of them to meet, and their abundance stays below the dark-matter density whatever T_RH was. We took the decay width as (193/384π)m³/M̄²_P and calibrated the annihilation rate to the thermal relic masses (wino 2.9 TeV, higgsino 1.1 TeV) (`susy_dme/lsp_bound_output.txt`). On that basis, the bound disappears for:
+
+- **Higgsino LSP:** m₃/₂ ≳ 0.5–2 PeV (for a 100–210 GeV higgsino).
+- **Wino LSP:** m₃/₂ ≳ 5 PeV (660 GeV wino) to ≳ 40 PeV (2 TeV wino).
+
+The annihilation-cap estimate is good to a factor of about 2. With m₃/₂ in this range and scalars near m₃/₂, a 125 GeV Higgs needs small tan β. We therefore repeated the minimum-mass scan at tan β = 2 (`susy_dme/tanb2_output.txt`): VIII 8.3×10⁹, VII 1.0×10¹⁰, VI 1.3×10¹⁰, V 2.4×10¹⁰, II 3.5×10¹⁰ GeV. These are within about 30% of the tan β = 10 values, and the orderings are unchanged.
+
+**Summary.** Supersymmetric thermal leptogenesis in these models now has two possible homes.
+
+- **Mini-split, m₃/₂ ≈ 0.1–1 PeV.** Only VIII and V survive, and only with a higgsino LSP lighter than about 125–170 GeV. That is a sharp, falsifiable target. Better coverage of the 0.3–1 GeV higgsino splitting gap at the LHC, or a future lepton collider, would close it or find it.
+- **Split supersymmetry, m₃/₂ ≳ 1–40 PeV.** All the M_sol < M_atm cases survive, but there is little to see at colliders. The tests move to dark matter (a light higgsino LSP as a sub-dominant component, or a thermal 2.9 TeV wino) and to electron EDM searches, as in split-SUSY studies (e.g. arXiv:2206.11912).
+
+In both homes, the neutrino-sector predictions (δ, ordering, sin²θ₂₃) are exactly those of the non-supersymmetric analysis.
+
 ## 6. Renormalisation-group running of the predictions
 
 The paper compares its predictions directly with low-energy data. If the modular structure is imposed at a high scale Λ, the effective neutrino mass operator runs down to the electroweak scale. At one loop, in the charged-lepton-diagonal basis, only y_τ matters: κ_ij(low) = κ_ij(Λ) · exp[−C(y_i² + y_j²)Δt/16π²], with C = −3/2 in the SM and +1 in the MSSM (Antusch et al., hep-ph/0108005, hep-ph/0305273). We apply this to each case's mass matrix in the same basis used for the leptogenesis runs (`running/rg_running.py`, `running/tanb_limits.py`; outputs stored alongside).

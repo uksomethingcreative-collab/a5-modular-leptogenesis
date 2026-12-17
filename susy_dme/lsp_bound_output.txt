@@ -1,0 +1,17 @@
+Minimum reheating temperature (MSSM DME, tan b = 10) and largest LSP mass allowed by Omega_LSP h^2 <= 0.12
+case   T_RH,min      m_LSP,max for c = 2.3 / 3.2 / 4.5
+VIII   1.09e+10 GeV    174 /  125 /   89 GeV
+V      1.15e+10 GeV    166 /  119 /   85 GeV
+VII    1.48e+10 GeV    128 /   92 /   66 GeV
+VI     1.96e+10 GeV     97 /   70 /   50 GeV
+II     4.37e+10 GeV     44 /   31 /   22 GeV
+
+Gravitino mass above which LSP re-annihilation removes the bound (any T_RH):
+  higgsino m= 100 GeV: m3/2 > 5.3e+05 GeV (decay at T_d = 0.09 GeV, re-annihilation)
+  higgsino m= 150 GeV: m3/2 > 1.0e+06 GeV (decay at T_d = 0.19 GeV, re-annihilation)
+  higgsino m= 210 GeV: m3/2 > 1.7e+06 GeV (decay at T_d = 0.36 GeV, re-annihilation)
+  higgsino m= 300 GeV: m3/2 > 3.5e+06 GeV (decay at T_d = 0.99 GeV, re-annihilation)
+  wino     m= 660 GeV: m3/2 > 4.6e+06 GeV (decay at T_d = 1.48 GeV, re-annihilation)
+  wino     m=1000 GeV: m3/2 > 1.0e+07 GeV (decay at T_d = 4.83 GeV, re-annihilation)
+  wino     m=1500 GeV: m3/2 > 2.3e+07 GeV (decay at T_d = 15.83 GeV, re-annihilation)
+  wino     m=2000 GeV: m3/2 > 4.1e+07 GeV (decay at T_d = 36.79 GeV, re-annihilation)
