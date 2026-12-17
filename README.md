@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25309130.svg)](https://doi.org/10.5281/zenodo.25309130)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25330852.svg)](https://doi.org/10.5281/zenodo.25330852)
 
 Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), JHEP 06 (2026) 036) found A5 modular fixed-point models with two right-handed neutrinos. Nine of them (cases I–IX) agree with JUNO's preliminary 2026 measurement of sin²θ₁₂. That paper does not consider leptogenesis. This repository computes thermal leptogenesis for those nine cases with the public ULYSSES code.
 

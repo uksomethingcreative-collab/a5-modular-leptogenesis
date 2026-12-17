@@ -2,7 +2,7 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
-## 1.7
+## 1.7 (doi:10.5281/zenodo.25330852)
 
 Validation only, no change to results. All A5 alignment vectors and charged-lepton matrices were recomputed from modular symmetry (note Section 9.6). ULYSSES's density-matrix solver was checked against an independent implementation and found correct (Section 9.7). Benchmark (Section 9.3): our analytic check of the A1 CP asymmetries had floating-point round-off in the loop function; fixed with log1p, it now matches Eq. 24 of arXiv:1808.01005, and the A1 printed-recipe Y_B is 0.285 (was 0.297). ULYSSES results unchanged; the factor of about 3 against their Table 3 stands. Their RG running reproduced with our own one-loop code (every beta function checked against PyR@TE 3): all 24 Table 3 entries match to their rounding, and the running changes their recipe's Y_B by under 0.3%. Related work extended with four recent papers by King and collaborators (arXiv:2407.02701, 2412.14121, 2610.20729, 2611.28224).
 
