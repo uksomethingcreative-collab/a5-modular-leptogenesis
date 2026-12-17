@@ -6,7 +6,7 @@ and record the shifts in its predictions.
  Scenario B: theta_R = O(1) (maximal), the worst case: theta_L = m_i/m_j.
 Phases random. 2000 draws each."""
 import sys, numpy as np
-sys.path.insert(0,'../code'); from a5_cases import cases, mnu; from a5_lepto import basis, angles
+import os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','code')); from a5_cases import cases, mnu; from a5_lepto import basis, angles
 c=cases['VIII']; sc,perm,conj,B,_=basis(c); m,_,_=mnu(c,False); mm0=B@m@B.T; mm0=mm0.conj() if conj else mm0
 s0=angles(mm0); rng=np.random.default_rng(3)
 def R(t12,t23,t13,ph):

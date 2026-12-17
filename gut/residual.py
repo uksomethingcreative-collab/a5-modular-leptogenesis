@@ -1,7 +1,7 @@
 """SU(5) feasibility, step 1: confirm case VIII's charged-lepton fixed point and the residual-symmetry selection rules.
 A5 triplet bases of Novichkov, Penedo, Petcov, Titov (arXiv:1812.11289)."""
 import sys, numpy as np
-sys.path.insert(0,'../code'); from a5_cases import Ul
+import os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','code')); from a5_cases import Ul
 phi=(1+5**.5)/2; z=np.exp(2j*np.pi/5); r2=2**.5
 S3=np.array([[1,-r2,-r2],[-r2,-phi,1/phi],[-r2,1/phi,-phi]])/5**.5; T3=np.diag([1,z,z**4])
 S3p=np.array([[-1,r2,r2],[r2,-1/phi,phi],[r2,phi,-1/phi]])/5**.5; T3p=np.diag([1,z**2,z**3])

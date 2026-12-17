@@ -1,0 +1,4 @@
+assignments tested: 162 (x20 random couplings)
+rank of M_u (fraction with smallest singular value < 1e-12): 0.00
+median CKM mixing 1.49e-08
+largest CKM mixing |sin theta| found over all trials: 3.65e-08

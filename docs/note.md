@@ -393,6 +393,39 @@ The full analyses summarised here, each with an independent AI re-derivation, ar
   - MSSM: I, III, IV, V, VII and VIII produce matter within tan β windows that are compatible with JUNO and the running of Section 6 (IV marginally). VI produces antimatter. II and IX are disfavoured.
 - **Can these models supply the degeneracy?** (details C). In every assignment of the source paper, the two heavy neutrinos carry different modular weights (0 and 2). These are needed for the two alignments. Their masses are therefore independent parameters, and no symmetry within that framework can make them equal. Degeneracy would need structure beyond these models, for example equal-weight assignments or a sector-exchange symmetry in a multiple-modular-symmetry realisation. In Wang and Zhou's S4 model [arXiv:1910.09473], by contrast, the modular symmetry itself makes the right-handed neutrinos degenerate. Outside modular symmetry, King, Manna, Roshan and Sil obtain the degeneracy from a global U(1)_L × Z₂ that forces an off-diagonal (Dirac-like) right-handed mass, split by higher-dimensional operators, giving resonant leptogenesis at 10⁶–10¹³ GeV [[arXiv:2412.14121]](https://arxiv.org/abs/2412.14121) and, in a GeV-scale version, Higgs-decay leptogenesis [[arXiv:2610.20729]](https://arxiv.org/abs/2610.20729). This is a model-building question we leave to specialists.
 
+### 8.1 Towards SU(5): a no-go for the direct embedding, and the way around it
+
+Could these cases sit inside an SU(5) grand unified theory, which would bring proton decay into the same framework? A modular SU(5) version of the Littlest Seesaw exists with three S4 symmetries (de Medeiros Varzielas, King and Levy, arXiv:2309.15901). The A5 fixed-point cases have not been embedded. We checked feasibility (`gut/`).
+
+**Where the charged-lepton sector sits.** In all nine cases the charged-lepton mixing matrix is exactly the eigenbasis of ρ(ST) for the 3 or 3′ representation, in the basis of arXiv:1812.11289, to 4×10⁻⁴ (`gut/residual_output.txt`). So τ_ℓ = ω. At that point every weight-k multiplet obeys ρ(ST)Y(ω) = (−ω²)^(−k) Y(ω). As a result:
+- a triplet form is the ST eigenvector selected by k mod 6;
+- an A5-singlet form is a level-1 form, nonzero at ω only for k ≡ 0 (mod 6), since E₄(ω) = 0 and E₆(ω) ≠ 0.
+
+**No-go.** In SU(5), 5̄ = (d^c, L) and 10 = (Q, u^c, e^c). The e^c are A5 singlets of weights k_i, so the 10_i inherit them.
+
+- *Charged leptons.* Three independent rows need the e^c Yukawas to use all three ST eigenvectors, so k_i/2 must be distinct mod 3.
+- *Up quarks.* The 10_i 10_j couplings, with a 5 or a 45 Higgs, need singlet forms of weight k_i + k_j. These survive only where k_i/2 + k_j/2 ≡ 0 (mod 3). M_u then has the texture [[a,0,0],[0,0,b],[0,c,0]] in that basis:
+  - with only a 5 Higgs (b = c), two up-type quarks are degenerate;
+  - with a 45 Higgs the masses can be split, but only with fine tuning.
+- *Down quarks.* M_d = M_eᵀ, up to Clebsch factors, makes the left-handed down rotation trivial.
+- *Result.* The CKM matrix is the identity. An enumeration of all 162 weight assignments with distinct residues (k_i ≤ 16), with random 5 and 45 couplings and independent Clebsches, gives quark mixing below 4×10⁻⁸ in every trial (`gut/nogo_output.txt`).
+
+So **no SU(5) embedding in which the 10-plets are A5 singlets of the charged-lepton modulus, at exactly τ_ℓ = ω, can produce quark mixing.** This holds for all nine cases.
+
+**The way around it.** The quark sector needs flavour structure of its own: for example a further modulus, weighton fields, or fixed-point deviations in the quark sector only. SU(5) then ties the left-handed down-quark rotation to the right-handed charged-lepton rotation, because both live in the 10. That reaches the PMNS matrix only through θ_L ≈ θ_R m_i/m_j, so it is suppressed by charged-lepton mass ratios. Applied to case VIII (`gut/leakage_output.txt`):
+
+| Right-handed rotation size | max shift in sin²θ₁₂ | max shift in sin²θ₂₃ | max shift in δ |
+|---|---|---|---|
+| CKM-sized (natural in SU(5)) | 0.0007 | 0.0025 | 0.6° |
+| maximal (worst case) | 0.0033 | 0.059 | 8.4° |
+
+With CKM-sized right-handed rotations, which is natural because they then are the down-quark mixing, VIII's predictions stay inside their own Δχ² ≤ 9 window. A realistic SU(5) completion is therefore possible. It needs:
+- extra quark-sector structure;
+- the usual non-minimal Higgs content for the down-quark and charged-lepton mass ratios;
+- quark mixing that enters mainly through the 10.
+
+**What it would and would not give.** Gauge-mediated (dimension-6) proton decay in such a completion would have its overall rate set by the unification scale. Its channel pattern would be set mostly by the new quark-sector structure. The fixed-point charged-lepton rotation enters only through the 5̄ current (d^c with L), so how much of VIII's flavour fingerprint survives into the decay channels needs the full model. We do not claim it. Whatever the GUT, there is a model-independent link: the electroweak sphalerons that converted the lepton asymmetry into baryons are the same B+L-violating, B−L-conserving transitions that make nucleons unstable at zero temperature through instantons. That rate is suppressed by about e^(−4π/α_W) ~ 10⁻¹⁷⁰ ('t Hooft 1976). Because both those transitions and dimension-6 proton decay conserve B − L, the B − L asymmetry made by the heavy neutrinos is never removed by them.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

@@ -1,0 +1,4 @@
+case VIII unperturbed: s12 0.3055 s23 0.5750 delta 215.6
+A: CKM-sized right-handed rotations              max |shift|: s12 0.0007  s23 0.0025  delta 0.6 deg
+B: maximal right-handed rotations (worst case)   max |shift|: s12 0.0033  s23 0.0590  delta 8.4 deg
+for comparison, case VIII's own prediction window (Delta chi2<=9): s12 0.3044-0.3068, s23 0.569-0.585, delta 215-217 deg

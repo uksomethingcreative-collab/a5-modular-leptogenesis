@@ -9,7 +9,7 @@ Residual symmetry at omega:  rho(ST) Y = (omega+1)^(-k) Y = (-omega^2)^(-k) Y.
 We enumerate all weight assignments k_i in {0,2,...,16} with distinct residues, fill every allowed coupling with random
 complex numbers (5 and 45 Higgs, independent Clebsches), and compute up-quark mass ratios and the CKM matrix."""
 import sys, itertools, numpy as np
-sys.path.insert(0,'../code'); from a5_cases import Ul
+import os; sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','code')); from a5_cases import Ul
 U0=Ul["3'"]; W,_,Z=np.linalg.svd(U0); V=W@Z; rng=np.random.default_rng(1)
 res=[]
 for ks in itertools.product(range(0,18,2),repeat=3):
