@@ -1,0 +1,5 @@
+best fit chi2 0.108  ma 37.260 r 0.2311 eta/pi 0.3317
+{'s12': np.float64(0.3056), 's13': np.float64(0.0222), 's23': np.float64(0.5766), 'delta': np.float64(215.875), 'm2': np.float64(8.5972), 'm3': np.float64(50.1177), 'sum': np.float64(58.7149), 'mbb': np.float64(3.601)}
+Delta chi2 <= 1 (967 samples): s12 0.3052-0.306  s23 0.5739-0.5793  delta 215.6-216.1  sum 58.52-58.93  mbb 3.566-3.634
+Delta chi2 <= 4 (5177 samples): s12 0.3048-0.3065  s23 0.5712-0.582  delta 215.3-216.4  sum 58.31-59.14  mbb 3.53-3.668
+Delta chi2 <= 9 (9477 samples): s12 0.3044-0.3068  s23 0.5685-0.5845  delta 215-216.7  sum 58.11-59.34  mbb 3.495-3.703

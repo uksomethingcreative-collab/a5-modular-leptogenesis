@@ -1,0 +1,9 @@
+M1                         2.125e+10
+eta_2DME                   6.120e-10
+thermal start              4.280e-10   ratio 0.70
+2BE2F                      3.564e-10   ratio 0.58
+2BE3F                      1.209e-09   ratio 1.98
+decoherence x0.3           5.815e-10   ratio 0.95
+decoherence x3             7.330e-10   ratio 1.20
+scatterings (BDP, all T)   3.573e-10   ratio 0.58
+scatterings T<=M1          5.381e-10   ratio 0.88

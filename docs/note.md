@@ -335,6 +335,54 @@ The predictions are the paper's best fits (Table 5 of the source paper), shown w
 - **Σmν (cosmology).** All cases have m₁ = 0 and Σmν ≈ 58.9 meV, the minimum allowed for normal ordering. Current ΛCDM bounds are 56.5–59.2 meV (95%) depending on the data combination (Section 3). Forecasts reach σ(Σmν) ≈ 15 meV (Planck+DESI) down to about 7 meV (Stage-4 CMB with future galaxy surveys; arXiv:2412.04959). A cosmological detection near 59 meV would support these models. A robust bound below about 58 meV would exclude them, together with all normal-ordering spectra, and would point to a problem in the cosmological model instead.
 - **Neutrinoless double-beta decay.** m_ββ ≈ 2–4 meV is far below next-generation reach (LEGEND-1000, nEXO: ~10–20 meV), so these experiments do not test the models. A positive signal in the next generation would rule them all out.
 
+### 7.1 Case VIII in detail
+
+Case VIII is the most robust case for leptogenesis. It has the lowest required scale in both the SM and the MSSM, and it is the last case standing under the tightest gravitino constraint (Section 5.2). This section collects everything that tests it. Code and outputs are in `case8/`.
+
+**Predictions** (`case8/region_output.txt`; tempered Markov chain over (m_a, r, η) with the low-energy χ² of Section 9.4; ranges at Δχ² ≤ 9):
+
+| Quantity | Best fit | Δχ² ≤ 9 range |
+|---|---|---|
+| sin²θ₁₂ | 0.3056 | 0.3044–0.3068 |
+| sin²θ₂₃ | 0.577 | 0.569–0.585 (upper octant) |
+| δ | 216° | 215°–217° |
+| Ordering | normal, m₁ = 0 | |
+| Σm | 58.7 meV | 58.1–59.3 meV |
+| m_ββ | 3.60 meV | 3.50–3.70 meV |
+
+GUT-scale running moves δ by 0.4° and sin²θ₂₃ by 0.002 (Section 9.8). The predictions are therefore essentially a point: δ is fixed to ±1°, and sin²θ₂₃ to ±0.008.
+
+**Against current data.**
+
+- **δ.** The joint T2K+NOvA analysis (arXiv:2510.19888, normal ordering) gives δ = −0.87π with 1σ range [−1.08π, −0.52π]. VIII's −0.80π is inside it. NuFIT 6.0 (with Super-K atmospheric data) gives 212°(+26/−41); VIII's 216° is near the best fit.
+- **sin²θ₂₃.** This is the decisive quantity. Accelerator data favour the upper octant: T2K+NOvA give 0.561 (+0.021/−0.039), with VIII's 0.577 inside 1σ, and NuFIT 6.0 without Super-K atmospheric data gives 0.561 (+0.012/−0.015). With Super-K atmospheric data, NuFIT 6.0 moves to the lower octant, 0.470 (+0.017/−0.013), with a 3σ range of 0.435–0.585. VIII then sits at the edge of the allowed range. The octant is still open, and VIII needs it to come out upper, at about 0.57–0.58.
+- **sin²θ₁₂.** 0.3056 against JUNO's 0.3036 ± 0.0064: 0.3σ.
+- **Σm.** 58.7 meV, essentially the normal-ordering minimum because m₁ = 0 (true of every two-right-handed-neutrino model). It is consistent with DESI DR2's Σm < 64 meV (95%, ΛCDM). A robust cosmological bound below 58 meV would exclude the whole class, not VIII specifically.
+
+**Future tests, in order of decisiveness.**
+
+1. **Octant of θ₂₃** (DUNE, Hyper-K, and atmospheric data from IceCube and Super-K/Hyper-K). If θ₂₃ lies in the lower octant, VIII is excluded. If it lies in the upper octant, VIII predicts the value to within ±0.008.
+2. **δ** (DUNE, Hyper-K). VIII needs 216° ± 1°. The expected long-baseline resolution near this value is of order 10°, so a measurement away from about 200–230° would exclude VIII. This test also separates VIII from the other cases: V 291°, VI 281°, VII 332°, II 183°, I 249°, IV 259°, IX 357°. Only III (208°) is close, and III is in the opposite octant (sin²θ₂₃ = 0.512).
+3. **sin²θ₁₂** (JUNO full data, aiming at sub-percent precision). VIII's band is 0.3044–0.3068.
+4. **m_ββ = 3.6 meV and Σm = 58.7 meV.** These are below next-generation reach for m_ββ and at the edge of cosmological reach for Σm. They test the two-right-handed-neutrino class rather than VIII alone.
+
+**Leptogenesis robustness at the joint-fit point** (x = 0.1, M₁ = 2.1×10¹⁰ GeV; `case8/lepto_checks_output.txt`). Each entry is the ratio to the 2DME result:
+
+| Check | Ratio |
+|---|---|
+| Thermal start | 0.70 |
+| 2BE2F | 0.58 |
+| 2BE3F | 1.98 |
+| Decoherence rates × 0.3 | 0.95 |
+| Decoherence rates × 3 | 1.20 |
+| ΔL = 1 scatterings, full BDP prescription | 0.58 |
+| ΔL = 1 scatterings, T ≤ M₁ only | 0.88 |
+| MSSM sneutrino-washout systematic (Section 5.1) | 0.72–1.17 |
+
+The sign is the same in every treatment and the spread is a factor of 2–3. So VIII's required M₁ lies in roughly 1–4×10¹⁰ GeV in the SM and 0.8–2×10¹⁰ GeV in the MSSM, whatever the treatment.
+
+In short, VIII is the cleanest leptogenesis case. It predicts an upper-octant θ₂₃ ≈ 0.577 together with δ ≈ 216°, a combination that no other case shares. DUNE and Hyper-K will test both directly.
+
 ## 8. Outlook: low-scale leptogenesis and the degeneracy question
 
 The full analyses summarised here, each with an independent AI re-derivation, are in docs/low_scale_details.md.
