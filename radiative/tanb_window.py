@@ -7,7 +7,7 @@ juno={'I':(25,51),'II':(2,32),'III':(2,32),'IV':(2,41),'V':(31,56),'VI':(2,41),'
 print("case  eta(tanb=10, M0=1e6)  sign   min tanb   JUNO 1s window (GUT)   combined")
 for k in order:
     c=allc[k]; sc,perm,conj,B,_=basis(c); ca,cs=h_matrix(c,B,conj,1e6,1e6); h0=np.column_stack([ca,cs])
-    h,M=run(h0,1e6,'MSSM',10); m,V=takagi(M); i=np.argsort(m); m=m[i]; V=V[:,i]; e=eta_res(h@V,m[0],m[1])
+    h,dl=run(h0,1e6,'MSSM',10); w,V=np.linalg.eigh(dl); m=1e6+w; e=eta_res(h@V,m[0],m[1])
     if e>0:
         tmin=np.sqrt(max(obs/e*101-1,0)); lo,hi=juno[k]; L=max(tmin,lo)
         comb=("%.0f-%d"%(L,hi)) if L<=hi else "none"

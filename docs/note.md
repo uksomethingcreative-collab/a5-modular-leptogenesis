@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.4, 16 December 2026. See AI_USE.md for how AI tools were used.
+Josh Butler (independent researcher, Stafford, UK). Version 1.5, 17 December 2026. See AI_USE.md for how AI tools were used.
 
 ## 1. Motivation
 
@@ -248,48 +248,73 @@ The upper limit on d grows in proportion to M. In this treatment ε ∝ (Γ/M)/d
 - Non-supersymmetric. In the MSSM the sneutrinos would roughly double both source and washout, as in Section 4b.
 - At M ~ TeV, sphaleron decoupling near 130 GeV matters. ULYSSES integrates to z = 1000 and converts with a fixed factor of 28/79, ignoring sphaleron freeze-out. Stopping at z = M/131.7 GeV changes η_B at M = 10³ GeV by ×0.93 (II, IX) to ×1.28 (III, VII), without changing any sign. Effects that are also not included at TeV: the broken-phase conversion factor (12/37), ΔL = 1 scatterings, and thermal masses. The 10³ GeV limits on d should be read as accurate to a factor of about 2. The 2RESsp spectator factors assume all SM Yukawa interactions are in equilibrium, which is not true at the upper end of the scanned masses.
 
-## 4g. Radiative resonant leptogenesis: where the degeneracy could come from (draft, v1.5)
+## 4g. Radiative resonant leptogenesis: where the degeneracy could come from (v1.5)
 
-Section 4f needs the two heavy neutrinos degenerate to about 10⁻⁹–10⁻⁶ but does not say why. A standard possibility is "radiative resonant leptogenesis". A symmetry makes the masses exactly equal at a high scale, and one-loop running splits them on the way down (Branco, González Felipe, Joaquim, Nobre, hep-ph/0507092, and references therein). Here we test that scenario for each case. In this scenario the running, not us, decides which mass eigenstate is lighter, so the sign of η_B becomes a prediction.
+Section 4f needs the two heavy neutrinos degenerate to about 10⁻⁹–10⁻⁶ but does not say why. A standard possibility is "radiative resonant leptogenesis". A symmetry makes the masses exactly equal at a high scale, and one-loop running splits them on the way down (Branco, González Felipe, Joaquim, Nobre, hep-ph/0507092, and references therein). Here we test that scenario conditionally for each case. The running, not us, decides which mass eigenstate is lighter, so the sign of η_B becomes an output.
 
-**Setup** (`radiative/radiative_resonant.py`; cross-check `radiative/crosscheck_ode.py`; outputs stored).
+**Setup** (`radiative/radiative_resonant.py`, `radiative/tanb_window.py`; outputs stored).
 - M_atm = M_sol = M₀ exactly at Λ = 2×10¹⁶ GeV, with M₀ = 10⁴ or 10⁶ GeV.
 - One-loop running (Antusch et al., hep-ph/0203233):
   - 16π² dM/dt = c_M[(h†h)*M + M(h†h)], with c_M = 1 (SM) or 2 (MSSM);
-  - 16π² dh/dt = C y_τ² P_τ h, with C = −3/2 (SM) or +1 (MSSM), plus flavour-blind terms, which only rescale h. The O(|h|²) terms in dh/dt (≤ 10⁻⁹) are dropped.
-- Boundary value: h(Λ) is the low-scale h of each case at M₀. This keeps the light-neutrino fit to first order.
-- At M₀ the mass matrix is diagonalised, h is rotated into the mass basis, and η_B is computed with ULYSSES 2RESmix (as in Section 4f).
-- Cross-check: the leading-order solution agrees with a direct ODE integration of h and δM = M − M₀ to four digits.
+  - 16π² dh/dt = C y_τ² P_τ h, with C = −3/2 (SM) or +1 (MSSM), plus flavour-blind terms that only rescale h. The h h†h term was checked to change η_B by < 10⁻⁴.
+- Boundary value: h(Λ) equals the case's Yukawa matrix, so the A5 structure holds at Λ and the low-scale sin²θ₁₂ shifts as in Table 5. Imposing the fit at M₀ instead changes η_B by ≤ 2% at tan β ≤ 30 and ≤ 6% at tan β = 50, with no sign change.
+- At M₀ we diagonalise the splitting δ = M − M₀·1 directly (not M itself, to avoid round-off), rotate h into the mass basis, and compute η_B with ULYSSES 2RESmix (as in Section 4f).
+- Cross-check: a direct ODE integration of h and δ, and an independent referee implementation with full coupled one-loop running (docs/independent_check_radiative.md), agree in sign for every case. The leading-order result is accurate to −22% / −15% / +8% at tan β = 10 / 30 / 50.
 
 **Results.**
-- **Splitting.** The running gives d ≈ 6–15 Γ/M. That lies inside the resonant window and is essentially independent of M₀, as expected, since both the splitting and the width scale as |h|². The degeneracy needed in Section 4f is therefore what running produces automatically.
-- **Which state is lighter.** The running always makes the state that is mostly "atm" (81–99%) the lighter one.
-- **Size of the CP effect.** It comes from y_τ: η_B scales as 1 + tan²β (ratio 8.8 between tan β = 30 and 10), and is the same at M₀ = 10⁴ and 10⁶ GeV.
-- **SM.** |η_B| ≤ 1.6×10⁻¹⁰ in every case, so this scenario fails in the SM.
-- **MSSM.** The sign is fixed for each case, independent of tan β and M₀:
+- **Splitting.** The running gives d ≈ 6–7 Γ/M in the SM, and 11–15 Γ/M in the MSSM when measured in SM-width units. In units of the MSSM width, which includes the sneutrino and Higgsino channels, that is ≈ 6–7.5. This lies inside the resonant window and depends on M₀ only logarithmically, because both the splitting and the width scale as |h|².
+- **Which state is lighter.** The running makes the state that is mostly "atm" (81–99%) the lighter one.
+- **Where the CP effect comes from.** It comes entirely from y_τ. With y_τ = 0, η_B ≈ 10⁻¹⁶, and both the flavour-summed and the per-flavour asymmetries vanish. η_B ∝ y_τ².
+- **SM.** η_B has the opposite sign to the MSSM in every case (C < 0), and |η_B| ≤ 7.4×10⁻¹¹ (VIII), independent of M₀ and Λ. That is 8× below the observed value (4× with ε_osc), so this scenario fails in the SM.
+- **MSSM.** The sign is fixed for each case, independent of tan β and M₀. Minimum tan β values use the referee's coupled one-loop running of the gauge, top, bottom and τ Yukawas, which lowers η_B by 22% at tan β = 10 compared with constant y_τ:
 
-| Case | Sign | Minimum tan β for η_B ≥ 6.1×10⁻¹⁰ | JUNO + running window (Table 5, Λ = GUT, 1σ) | Combined |
+| Case | Sign | Minimum tan β | JUNO + running window (Table 5, Λ = GUT, 1σ) | Combined |
 |---|---|---|---|---|
-| VIII | + | ≈ 5 | ≤ 29 | 5–29 |
-| VII | + | ≈ 8 | ≤ 50 | 8–50 |
-| V | + | ≈ 8 | 31–56 | 31–56 |
-| III | + | ≈ 9 | ≤ 32 | 9–32 |
-| I | + | ≈ 11 | 25–51 | 25–51 |
-| IV | + | ≈ 24 | ≤ 41 | 24–41 |
-| II, VI, IX | − | wrong sign at every tan β | — | excluded in this scenario |
+| VIII | + | ≈ 6 | ≤ 29 | 6–29 |
+| VII | + | ≈ 9 | ≤ 50 | 9–50 |
+| V | + | ≈ 9 | 31–56 | 31–56 |
+| III | + | ≈ 10 | ≤ 32 | 10–32 |
+| I | + | ≈ 13 | 25–51 | 25–51 |
+| IV | + (fragile: flips in 20% of ±2% input perturbations) | ≈ 26 | ≤ 41 | 26–41 |
+| VI | − | wrong sign at every tan β | — | excluded in this scenario |
+| II, IX | − (electron-flavour driven; + in a one-flavour treatment or with 4× weaker washout) | wrong sign in the three-flavour treatment | — | disfavoured, not robustly excluded |
 
-**Interpretation.** If the supersymmetric versions get their degeneracy from a symmetry at the GUT scale, the scenario is self-contained. It needs no tuned splitting, works at M₀ ~ 10⁴–10⁶ GeV (below the gravitino bounds), and makes a sharp prediction:
-- six cases (I, III, IV, V, VII and VIII) produce matter, each within a tan β window that is also compatible with JUNO;
-- three cases (II, VI and IX) produce antimatter and are excluded.
+**Interpretation.** Suppose the supersymmetric versions get their degeneracy from a symmetry at the GUT scale that is broken only by the Yukawas. Then:
+- the splitting needs no tuning;
+- the mechanism works at M₀ ~ 10⁴–10⁶ GeV, below the gravitino bounds;
+- it gives a sign for each case.
 
-Cases I and V, which JUNO plus running already pushed to large tan β (Section 4d), fall naturally in this scenario's preferred range.
+Six cases (I, III, IV, V, VII, VIII) produce matter within tan β windows compatible with JUNO; IV only marginally. VI produces antimatter. II and IX produce antimatter only through the same electron-flavour effect as in Section 4f, so their exclusion is no firmer than that. Whether such a symmetry can coexist with the A5 modular alignments is examined in Section 4h. Until it is built, this is a conditional scenario, not a self-contained prediction.
 
-**Limitations (exploratory).**
-- The degeneracy at Λ is assumed, not derived: we do not construct the symmetry within the modular models.
-- Leading order in the running, and h(Λ) is approximated by the low-scale h (an O(1%) effect on the inputs).
-- Boltzmann equations are non-supersymmetric. Sneutrino effects (Section 4b) would shift η_B by O(1), and the tan β edges by roughly ±15%; signs are unaffected.
-- The MSSM is run all the way down to M₀, with no SUSY threshold; with M₀ = 10⁴ GeV and M_SUSY ~ 1 TeV, the missing range is short.
-- The classical resonant treatment and its caveats from Section 4f apply.
+**Limitations.**
+- The degeneracy at Λ is assumed (see Section 4h).
+- Thermal mass corrections, ~(h†h)T²/16M, are about 20% of the running splitting at T ~ M and aligned with Re(h†h)(M₀). They change the CP-odd misalignment at the O(20–50%) level and are not included.
+- At M₀ ~ 10⁴ GeV, soft-SUSY-breaking ("soft") leptogenesis could compete.
+- The Boltzmann equations are non-supersymmetric (Section 4b), which matters at O(1) for η_B but not for the signs.
+- The MSSM is run all the way down to M₀, with no SUSY threshold.
+- The classical resonant treatment carries the caveats of Section 4f.
+
+## 4h. Can the modular framework itself make the two masses degenerate? (v1.5)
+
+We checked whether any lepton assignment used by the source paper allows a symmetry to force M_atm = M_sol.
+
+**What the framework fixes.**
+- It uses one modular group with three moduli (τ_ℓ, τ_atm, τ_sol).
+- The heavy-neutrino masses enter as ½M_atm N_atm N_atm + ½M_sol N_sol N_sol. The N_atm–N_sol cross term is excluded by the weight and representation assignments, so the heavy mass matrix is diagonal.
+- In every A5 assignment (the paper's Eqs. 5.11a–d), both heavy neutrinos are trivial singlets but have different modular weights, 0 and 2.
+- The S4′ assignments (1′, 4)/(1, 0) and (1, 2)/(1̂′, 3), and their listed alternatives, also all have unequal weights.
+- The weights must differ: with a common L, the atmospheric and solar alignments are modular forms of different weight (2 and 4), and that difference is what makes them different vectors.
+
+**Consequences.**
+1. **The two masses are independent parameters.** The weight-0 neutrino has a constant mass term. The weight-2 neutrino's mass term has weight 4, so it needs the weight-4 singlet modular form of level 5 (that space contains one singlet) evaluated at a modulus. So M_atm is a free constant, and M_sol is a free constant times a modular-form value.
+2. **No symmetry can relate them.** The two fields transform differently under the modular group (different weights), so no additional symmetry that commutes with it can exchange them.
+3. **The cross term is forbidden.** It would need a weight-2 singlet modular form, and level-5 weight-2 forms decompose as 3 ⊕ 3′ ⊕ 5, with no singlet. This is consistent with the diagonal mass matrix.
+
+**Conclusion.** Within the source paper's framework, exact degeneracy cannot be enforced by symmetry; it would be a coincidence between two unrelated parameters. So Sections 4f–4g need physics beyond these models. Two directions look possible, but we have not constructed either:
+- (a) assignments in which both heavy neutrinos have equal weight and representation. Both alignments would then be forms of the same weight. None of the paper's viable cases has this, and whether such assignments fit the data is open.
+- (b) the multiple-modular-symmetry realisation, which the paper mentions as an alternative. A symmetry exchanging the atmospheric and solar sectors could then tie weight-0 masses together, broken only through the moduli values in the Yukawas. That is exactly the boundary condition assumed in Section 4g.
+
+This is a model-building question for specialists. (Section 4h is a structural argument from the assignments the source paper states and from the known decomposition of level-5 modular forms; unlike Sections 4–4g, it has no separate referee report.)
 
 ## 5. Caveats
 

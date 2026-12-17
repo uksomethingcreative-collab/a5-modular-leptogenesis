@@ -27,8 +27,8 @@ def run(h0,M0,model,tanb):
         D=np.diag([1,1,np.exp(C*yt**2*(t-tL)/(16*np.pi**2))]); return D@h0
     ts=np.linspace(t0,tL,401); vals=np.array([2*np.real(np.conj(hof(t).T)@hof(t)) for t in ts])
     I=np.trapezoid(vals,ts,axis=0)
-    M=M0*np.eye(2)-cM*M0*I/(16*np.pi**2)
-    return hof(t0),M.astype(complex)
+    delta=-cM*M0*I/(16*np.pi**2)          # M = M0*1 + delta; diagonalise delta directly (avoids round-off, referee fix)
+    return hof(t0),delta
 def takagi(M):
     # M complex symmetric 2x2 (here essentially real): M = W^* diag(m) W^dagger, with W unitary
     w,V=np.linalg.eigh(M.real) if np.allclose(M.imag,0,atol=1e-30*abs(M).max()) else (None,None)
@@ -52,9 +52,8 @@ if __name__=="__main__":
             h0=np.column_stack([ca,cs])        # column 0 = 'atm', column 1 = 'sol'
             row=[]
             for model,tb in scen:
-                h,M=run(h0,M0,model,tb)
-                m,V=takagi(M)
-                idx=np.argsort(m); m=m[idx]; V=V[:,idx]
+                h,dl=run(h0,M0,model,tb)
+                w,V=np.linalg.eigh(dl); m=M0+w                 # delta is real symmetric; eigh sorts ascending
                 hm=h@V                              # Yukawas in the mass basis
                 d=(m[1]-m[0])/m[0]
                 G=(np.conj(hm.T)@hm)[0,0].real/(8*np.pi)

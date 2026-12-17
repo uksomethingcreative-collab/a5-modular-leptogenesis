@@ -1,8 +1,8 @@
 case  eta(tanb=10, M0=1e6)  sign   min tanb   JUNO 1s window (GUT)   combined
 I     +4.89e-10              +       11.2      25-51                  25-51
-II    -9.14e-10              -      (wrong sign at every tan b)                  excluded in this scenario
+II    -9.15e-10              -      (wrong sign at every tan b)                  excluded in this scenario
 III   +7.88e-10              +        8.8      2-32                  9-32
-IV    +1.07e-10              +       24.0      2-41                  24-41
+IV    +1.07e-10              +       23.9      2-41                  24-41
 V     +8.91e-10              +        8.3      31-56                  31-56
 VI    -5.25e-10              -      (wrong sign at every tan b)                  excluded in this scenario
 VII   +9.52e-10              +        8.0      2-50                  8-50
