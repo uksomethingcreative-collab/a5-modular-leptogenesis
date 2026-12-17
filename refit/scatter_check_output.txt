@@ -1,0 +1,7 @@
+I    x=10    M1=4.35e+11  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct -1.86e-10  3DMEsct thermal 7.31e-10  sct/noscat -0.30
+III  x=10    M1=2.07e+11  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 1.22e-10  3DMEsct thermal 2.33e-10  sct/noscat 0.20
+IV   x=10    M1=5.29e+11  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 3.17e-10  3DMEsct thermal 9.18e-11  sct/noscat 0.52
+IV   x=3     M1=9.49e+11  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 5.34e-10  3DMEsct thermal -1.57e-10  sct/noscat 0.87
+V    x=0.1   M1=3.77e+10  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 3.40e-10  3DMEsct thermal 2.73e-10  sct/noscat 0.56
+VII  x=0.1   M1=2.04e+10  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 4.18e-10  3DMEsct thermal 4.08e-10  sct/noscat 0.68
+II   x=0.25  M1=6.99e+10  2DME 6.12e-10  3DME(N3 off) 6.12e-10  3DMEsct 5.07e-10  3DMEsct thermal 6.21e-10  sct/noscat 0.83

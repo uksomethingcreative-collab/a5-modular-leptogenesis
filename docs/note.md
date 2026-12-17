@@ -345,6 +345,38 @@ What this shows:
 
 In short, the fitted heavy mass is the only thing the baryon asymmetry adds; it does not pull the light-neutrino predictions. This is the answer to "what does a joint fit change?": almost nothing at low energy, and it pins M₁ to the values in the last column.
 
+### 9.9 Flavour decoherence and scatterings at the refit points
+
+ULYSSES 2DME is already the full three-flavour density-matrix equation of Blanchet, Di Bari, Jones and Marzola (arXiv:1112.4528), with τ and μ decoherence switched on by their thermal widths. So the disagreement with the two-flavour Boltzmann solver (2BE2F) for I, III and IV is not caused by a missing flavour. We tested the refit points of Section 9.8 in three ways (`refit/flavour_check.py`, `refit/scatter_check.py`, `refit/scatter_split.py`). All cases are in strong washout (K₁ ≈ 17–70; `refit/kvals_output.txt`).
+
+**Decoherence rates.** Scaling the τ and μ widths by 0.3 and by 3 (a generous range for their coefficients) changes η_B as follows:
+
+| Case | widths × 0.3 | widths × 3 |
+|---|---|---|
+| III | 1.08 | 0.94 |
+| IV (x = 10) | 1.29 | 0.94 |
+| V | 0.96 | 0.98 |
+| VII | 0.95 | 1.09 |
+| I | 1.6 | 0.77 |
+| IV (x = 3) | 0.24 | 1.19 |
+
+The limits behave as they should. With instant decoherence the answer moves towards the flavoured Boltzmann results, and with none it moves away from the unflavoured one. The second effect is real: with two heavy neutrinos coupling to different lepton directions, part of the asymmetry made by N₂ escapes N₁'s washout, and 2BE1F cannot see this. For I, III and IV, 2BE2F fails because it assumes complete τ decoherence at M₁ ≈ 2–9×10¹¹ GeV, which is the transition region. It also mishandles the asymmetry made by N₂ at M₂ ≈ 2–5×10¹² GeV, above the transition. The density matrix is the right tool here, and the decoherence uncertainty is modest. The exception is IV at x = 3, which is fragile: with no decoherence it gives the wrong sign, and it also gives the wrong sign from a thermal start.
+
+**ΔL = 1 scatterings.** 2DME leaves these out. ULYSSES 3DMEsct includes them using the Buchmüller–Di Bari–Plümacher fits (hep-ph/0401240), applied to the lighter heavy neutrino only. We ran it with the third heavy neutrino decoupled; 3DME then reproduces 2DME exactly. The factors are relative to 2DME:
+
+| Case | with scatterings | scatterings at T ≤ M₁ only |
+|---|---|---|
+| II | 0.83 | |
+| VII | 0.68 | 0.84 |
+| V | 0.56 | 0.91 |
+| IV (x = 10) | 0.52 | 0.96 |
+| III | 0.20 | 0.97 |
+| I | −0.30 (sign flip) | 0.96 |
+
+Splitting the prescription shows that almost all of the change comes from the region T > M₁, through the scattering production term (`refit/scatter_split_output.txt`). Restricted to T ≤ M₁, the effect is between −3% and −16% for every case tested (last column). The BDP fits are zero-temperature fits with a logarithmic infrared cut-off. They were derived for one flavour and are least reliable at T ≫ M₁, where thermal masses matter (Giudice et al., hep-ph/0310123). Yet that is exactly where cases I, III and IV make their asymmetry, through N₂ decays at T ≈ M₂ = 10 M₁.
+
+**Conclusion.** For II and V–VIII the result is robust. The required M₁ rises by at most a factor of about 1.8 even with the full high-temperature scattering prescription. For I, III and IV the density-matrix result is stable against decoherence rates and late-time scatterings, but depends on how ΔL = 1 scatterings of the lighter neutrino act while the heavier one is still decaying. Current standard tools do not settle that, so "treatment-dependent" in the headline table now has a specific meaning. The same treatment without scatterings is standard in the literature, including the King group's own ULYSSES 2DME analyses (arXiv:2407.02701).
+
 ## 10. Caveats
 
 - **Supersymmetry.** It is treated approximately (Section 5), with a washout-normalisation systematic of ×0.45–1.6 on η_B. A full MSSM treatment with scatterings, spectators and a smooth flavour transition has not been done, and the gravitino constraint on reheating is not resolved.

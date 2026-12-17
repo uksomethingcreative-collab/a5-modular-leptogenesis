@@ -1,0 +1,10 @@
+I    x=10    K1   60.8  K2   17.1  K1 split e/mu/tau 0.05/0.39/0.56
+III  x=10    K1   56.1  K2   21.2  K1 split e/mu/tau 0.06/0.33/0.61
+IV   x=10    K1   70.2  K2   17.7  K1 split e/mu/tau 0.02/0.54/0.44
+IV   x=3     K1   70.4  K2   17.6  K1 split e/mu/tau 0.02/0.54/0.44
+V    x=0.1   K1   16.8  K2   60.8  K1 split e/mu/tau 0.11/0.44/0.44
+VI   x=0.1   K1   17.3  K2   70.2  K1 split e/mu/tau 0.22/0.02/0.76
+VII  x=0.1   K1   20.8  K2   56.2  K1 split e/mu/tau 0.06/0.06/0.87
+VIII x=0.1   K1   22.8  K2   67.8  K1 split e/mu/tau 0.22/0.02/0.76
+II   x=0.25  K1   21.5  K2   54.6  K1 split e/mu/tau 0.06/0.87/0.06
+IX   x=0.75  K1   21.6  K2   54.5  K1 split e/mu/tau 0.06/0.06/0.87
