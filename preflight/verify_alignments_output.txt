@@ -1,0 +1,22 @@
+I    Y_atm (rep 3, wt 2, tau=(0.7+0.1j)): max |diff| vs paper = 1.0e-15 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+I    Y_sol (rep 3, wt 4, tau=(2.5+0.866j)): max |diff| vs paper = 4.2e-04 (as printed) [symmetry (1-dim eigenspace)]
+II   Y_atm (rep 3, wt 2, tau=(-0.3824+0.0294j)): max |diff| vs paper = 1.4e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+II   Y_sol (rep 3, wt 4, tau=(-0.5+0.5j)): max |diff| vs paper = 1.2e-04 (as printed) [symmetry (1-dim eigenspace)]
+III  Y_atm (rep 3, wt 2, tau=(0.6154+0.0769j)): max |diff| vs paper = 4.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+III  Y_sol (rep 3, wt 4, tau=1j): max |diff| vs paper = 1.6e-05 (as printed) [symmetry (1-dim eigenspace)]
+IV   Y_atm (rep 3', wt 2, tau=1j): max |diff| vs paper = 2.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+IV   Y_sol (rep 3', wt 4, tau=(3.5+0.866j)): max |diff| vs paper = 1.6e-04 (as printed) [symmetry (1-dim eigenspace)]
+V    Y_atm (rep 3, wt 2, tau=(-0.5862+0.0345j)): max |diff| vs paper = 1.4e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+V    Y_sol (rep 3, wt 4, tau=(3.5+0.2887j)): max |diff| vs paper = 1.6e-04 (as printed) [symmetry (1-dim eigenspace)]
+VI   Y_atm (rep 3', wt 2, tau=(4+1j)): max |diff| vs paper = 2.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+VI   Y_sol (rep 3', wt 4, tau=(0.5+0.866j)): max |diff| vs paper = 1.6e-04 (as printed) [symmetry (1-dim eigenspace)]
+VII  Y_atm (rep 3, wt 2, tau=(3.5+0.5j)): max |diff| vs paper = 4.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+VII  Y_sol (rep 3, wt 4, tau=1j): max |diff| vs paper = 1.6e-05 (as printed) [symmetry (1-dim eigenspace)]
+VIII Y_atm (rep 3', wt 2, tau=1j): max |diff| vs paper = 2.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+VIII Y_sol (rep 3', wt 4, tau=(2.4231+0.0222j)): max |diff| vs paper = 1.6e-04 (as printed) [symmetry (1-dim eigenspace)]
+IX   Y_atm (rep 3, wt 2, tau=(0.6154+0.0769j)): max |diff| vs paper = 4.9e-04 (as printed) [explicit weight-2 forms (eigenspace dim 2)]
+IX   Y_sol (rep 3, wt 4, tau=1j): max |diff| vs paper = 1.6e-05 (as printed) [symmetry (1-dim eigenspace)]
+
+WORST deviation from the paper's printed vectors (3-digit precision expected ~1e-3): 4.9e-04
+U_l(3): off-diagonal of U^+ rho(ST) U = 3.7e-04 ; unitarity defect 7.4e-04
+U_l(3'): off-diagonal of U^+ rho(ST) U = 3.5e-04 ; unitarity defect 1.4e-03
