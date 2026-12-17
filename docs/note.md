@@ -702,6 +702,51 @@ Section 8.8 found that the minimal Pati–Salam embedding of mapping A predicts 
 
 **Verdict.** The fixed-point idea does not predict quark mixing. Down quarks exactly at a fixed point are ruled out (all 96 options). The working version needs three extra ingredients: a tuned bidoublet mixture to split d from e, a bottom column held aligned with the top but tilted by about 2.4°, and a strange-column direction chosen from 63. That *accommodates* the CKM matrix, much as King's Pati–Salam models do with extra down-sector operators, but predicts nothing. Quark mixing is the "small departures from alignment" story, not the "symmetry fixes the shapes" story. This fits the "shapes, not sizes" picture of Section 8.6: residual symmetries fix the lepton shapes, while the small quark angles look like sizes (deviations), and the symmetry does not set them. We stop here and record the quark sector as an open problem for any unified version of these models.
 
+### 8.10 Dark energy: can a modulus at a fixed point be the DESI dark energy?
+
+DESI DR2 BAO combined with the CMB and supernovae prefers evolving dark energy. The w0waCDM fits (2503.14738, Table 5; Δχ² vs ΛCDM in brackets):
+
+| Combination | w0 | wa | Preference |
+|---|---|---|---|
+| + Pantheon+ | −0.838 ± 0.055 | −0.62 (+0.22/−0.19) | 2.8σ |
+| + Union3 | −0.667 ± 0.088 | −1.09 (+0.31/−0.27) | 3.8σ |
+| + DES-Y5 | −0.752 ± 0.057 | −0.86 (+0.23/−0.20) | 4.2σ |
+
+After the DES supernova recalibration, DESI+CMB+DES gives −0.803 ± 0.054 and −0.72 ± 0.21 at 3.2σ (2511.07517). The full DES multi-probe analysis gives −0.82 ± 0.05 and −0.63 (+0.21/−0.18) at 3.0σ (2605.27221). The fits prefer crossing into the phantom regime (w < −1), which single-field quintessence cannot do (2503.14743). Hilltop and thawing models improve the fit only modestly (2505.18937, 2506.21542).
+
+The question here: modular-invariant potentials always have critical points at the fixed points (2510.19927), so a modulus sitting there is a natural dark-energy candidate. Could one of *our flavour* moduli be it, or must it be a separate field? We did not find any earlier work that ties the dark-energy modulus to the flavour modulus and works out the resulting drift of fermion masses or mixing (the closest is 2509.22781, which leaves this open). Code is in `dark_energy/`.
+
+**Tools.** A thawing-quintessence solver (`thaw.py`) for any potential V = V₀U(φ) with Planck-like background. V₀ is tuned to Ω_DE = 0.6889, and (w0, wa) is fitted over z < 2. In the Λ limit it returns w0 = −1 to 10⁻¹⁵. The flavour moduli use K = −3 log(2 Im τ), so a displacement u from a fixed point (disc coordinate) is φ = √6 |u| M_Pl canonically.
+
+**(1) A flavour modulus cannot be the DESI dark energy.** Case VIII's predictions need |u| ≲ 10⁻³ today (Section 8.6), so φ_today ≲ 2.4×10⁻³ M_Pl. The table gives the largest effect for each hilltop curvature, with the field ending exactly at that cap (`flavour_as_de.py`):
+
+| η_V | 1 + w0 | wa |
+|---|---|---|
+| −0.3 | 7×10⁻⁸ | −1×10⁻⁷ |
+| −1 | 7×10⁻⁷ | −1×10⁻⁶ |
+| −3 | 4×10⁻⁶ | −7×10⁻⁶ |
+| −10 | 1.8×10⁻⁵ | −3×10⁻⁵ |
+| −30 | no thawing solution | |
+
+A flavour-modulus dark energy is therefore indistinguishable from Λ: 1 + w0 ≲ 2×10⁻⁵, against DESI's σ(w0) ≈ 0.05. It runs the other way too. A displacement large enough for DESI (Δφ ~ 0.3 M_Pl, |u| ~ 0.1) would wreck VIII's predictions by orders of magnitude.
+
+**Drift of lepton masses (charged-lepton modulus τ_ℓ).** μ = m_p/m_e is constant to about 10⁻⁷ back to z = 0.89 (methanol in PKS1830−211: 1311.3438, 1412.7757, 2105.08015). Atomic clocks give μ̇/μ = −8(36)×10⁻¹⁸ yr⁻¹ (2010.06620). The residual-symmetry selection rule (Section 8.4) removes linear couplings at ω, so Δ ln m_e ≈ κ·2|u₀||Δu| at second order, with κ = O(1) (unknown, since we have no charged-lepton forms). With |u₀| = 10⁻³ and the field motion since z = 2 from the table, Δ ln m_e ~ 4×10⁻⁷ (η_V = −1) to 2×10⁻⁶ (η_V = −10). This is at or above the quasar bound, so a light τ_ℓ is excluded even at the tiny 1 + w0 values in the table. The neutrino-sector moduli (τ_atm, τ_sol) don't affect m_e and are limited only by today's predictions. The equivalence-principle bound (MICROSCOPE, η = (−1.5 ± 2.7)×10⁻¹⁵, 2209.15487) is weakened by the same selection rule: with no linear coupling at ω, a light modulus has no direct fifth force at first order. The selection rule helps, but not enough: for a DESI-sized displacement (|u| ~ 0.1), the quadratic drift ~ |u|² ~ 10⁻² still exceeds the μ bound by about 10⁵. **The flavour moduli must be heavy (m ≫ H₀), which is also what keeps the predictions stable.**
+
+**(2) A separate modulus at ω in the King–Wang potential class is a de Sitter minimum, not a hilltop.** For V = Λ⁴[(2y)²/3 |H′ − (3i/2π)Ĝ₂H|² + (A−3)|H|²]/[(2y)³|η|¹²] with H = 1 + α(j/1728 − 1)², the point ω gives de Sitter only for A > 3. There we find (`modular_eta.py`, standard canonical normalisation; the curvature is isotropic, as Z3 requires) **η_V = 1 + 1/(A − 3) > 1 for α = 0**. For example: η_V = 6 at A = 3.2, 2 at A = 4, and 1.33 at A = 6. The α dependence is weak except near A = 3 or α ≈ −1. So ω is always a minimum in this class. Because η_V = O(1), the modulus mass is m ~ (1.2–2.5)H₀, tied to the dark-energy density with no extra tuning beyond the usual one for V₀. So a modulus displaced from ω starts moving around now.
+
+**(3) Its dark energy has the wrong shape for DESI.** Thawing toward ω from a displacement φ_i, with the real modular profile in two directions (`modular_thaw.py`):
+- along the arc toward i: 1 + w0 ≤ 0.02 and |wa| ≤ 0.03 (the potential is flat near i);
+- vertically: w0 down to −0.87 to −0.94, but wa ≥ 0 (e.g. A = 6, φ_i = 0.6: w0 = −0.885, wa ≈ 0; A = 4, φ_i = 0.6: w0 = −0.93, wa = +0.29). The field has already passed the minimum's turning point and is slowing, so w is falling toward today.
+
+DESI wants w0 ≈ −0.8 *with* wa ≈ −0.6 to −0.9, with w rising toward today. A modulus at a minimum gives the right sign of 1 + w0 but not the right trend. Hilltop modular potentials do exist: the dilaton at its self-dual point has η ≈ −7.2 and w0 = −0.79 (2506.02731). But in the class used here, ω is never one, and no single-field version can produce DESI's phantom crossing.
+
+**Verdict.**
+- *Clear negative, and a clean prediction:* our flavour moduli are not the dark energy. If DESI's evolving dark energy is confirmed, it must come from a different sector, and our framework predicts **no correlated drift** of lepton mixing or masses over cosmic time. A future detection of μ variation, or of a redshift dependence of lepton mixing tied to dark energy, would contradict it.
+- *Neutral for the dark-energy modulus idea:* a separate modulus at ω gives quintessence with η_V = O(1), and its thawing epoch matches the dark-energy era without extra tuning. In the King–Wang class it produces w0 ≳ −0.9 with wa ≥ 0, which does not reproduce the DESI trend.
+- *A link worth noting:* case VIII has m₁ = 0, so Σm_ν = 58.1–59.3 meV, at the normal-ordering minimum. DESI's ΛCDM bound Σm_ν < 64 meV (95%) leaves little room, and it loosens to 160 meV in w0wa (2503.14738). If the ΛCDM bound drops below about 58 meV, the tension is with normal ordering itself, not just VIII. Evolving dark energy would relieve it.
+
+*Convention note.* The King–Wang rebuild in `joshitron/` used their arc parametrisation τ = exp(2i arctan(e^{x/√3})), matched to their published n_s. With K = −3 log(2 Im τ) and the standard ½(∂φ)² normalisation, that x equals √2 φ. Here we use the standard normalisation, checked against the vertical direction where φ = √(3/2) ln Im τ. If King and Wang use the standard normalisation, the inflaton mass quoted in Section 8.3 would rise by √2. That does not change the qualitative conclusions of Sections 8.3–8.4. To verify against 2405.08924.
+
 ## 9. Validation
 
 ### 9.1 A bug in ULYSSES 3.0.2's two-flavour solver

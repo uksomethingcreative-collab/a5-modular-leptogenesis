@@ -1,0 +1,20 @@
+LCDM limit: {'w0': np.float64(-0.9999999999999987), 'wa': np.float64(1.0824445132160296e-15), 'w_today': np.float64(-1.0), 'phi_today': np.float64(1.3147942108271377e-08), 'dphi_since_z2': np.float64(2.9706892828346598e-09), 'V0': 2.0673065822857257}
+eta_V  -0.5 phi_i 0.01 -> w0 -1.000 wa -0.000 | phi_today 0.012, moved 0.001 since z=2
+eta_V  -0.5 phi_i 0.05 -> w0 -1.000 wa -0.000 | phi_today 0.058, moved 0.007 since z=2
+eta_V  -0.5 phi_i 0.10 -> w0 -1.000 wa -0.001 | phi_today 0.115, moved 0.014 since z=2
+eta_V  -0.5 phi_i 0.20 -> w0 -0.998 wa -0.003 | phi_today 0.230, moved 0.029 since z=2
+eta_V  -0.5 phi_i 0.30 -> w0 -0.996 wa -0.006 | phi_today 0.346, moved 0.044 since z=2
+eta_V  -0.5 phi_i 0.50 -> w0 -0.988 wa -0.019 | phi_today 0.582, moved 0.077 since z=2
+eta_V  -1.0 phi_i 0.01 -> w0 -1.000 wa -0.000 | phi_today 0.013, moved 0.003 since z=2
+eta_V  -1.0 phi_i 0.05 -> w0 -1.000 wa -0.001 | phi_today 0.066, moved 0.015 since z=2
+eta_V  -1.0 phi_i 0.10 -> w0 -0.998 wa -0.003 | phi_today 0.132, moved 0.030 since z=2
+eta_V  -1.0 phi_i 0.20 -> w0 -0.992 wa -0.013 | phi_today 0.265, moved 0.061 since z=2
+eta_V  -1.0 phi_i 0.30 -> w0 -0.980 wa -0.032 | phi_today 0.402, moved 0.096 since z=2
+Traceback (most recent call last):
+  File "/home/claude/a5-modular-leptogenesis/dark_energy/thawing.py", line 37, in <module>
+    r=solve(etaV,phi_i)
+  File "/home/claude/a5-modular-leptogenesis/dark_energy/thawing.py", line 25, in solve
+    V0=brentq(lambda v: Ode_today(etaV,phi_i,v)-0.6889,0.2*3*0.6889,20*3*0.6889)
+  File "/usr/local/lib/python3.13/site-packages/scipy/optimize/_zeros_py.py", line 858, in brentq
+    r = _zeros._brentq(f, a, b, xtol, rtol, maxiter, args, full_output, disp)
+ValueError: f(a) and f(b) must have different signs

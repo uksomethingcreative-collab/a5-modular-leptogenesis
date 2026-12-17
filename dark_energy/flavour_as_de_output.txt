@@ -1,0 +1,6 @@
+phi_today cap = 2.45e-03 M_Pl (|u| = 1e-3)
+eta_V   -0.3: phi_i 2.25e-03 -> phi_today 2.45e-03 | 1+w0 = 7.3e-08, wa = -1.1e-07, field moved 1.9e-04 since z=2
+eta_V   -1.0: phi_i 1.86e-03 -> phi_today 2.45e-03 | 1+w0 = 6.7e-07, wa = -1.1e-06, field moved 5.5e-04 since z=2
+eta_V   -3.0: phi_i 1.15e-03 -> phi_today 2.45e-03 | 1+w0 = 4.0e-06, wa = -6.9e-06, field moved 1.2e-03 since z=2
+eta_V  -10.0: phi_i 3.07e-04 -> phi_today 2.45e-03 | 1+w0 = 1.8e-05, wa = -3.4e-05, field moved 2.1e-03 since z=2
+eta_V -30 failed 'NoneType' object is not subscriptable

@@ -34,6 +34,14 @@ Quark-mixing round (note Section 8.9, code in `quarks/`):
 - **Cabibbo-angle hits from fixed-point s directions are at chance level** (2–3 of 63 against about 1.2 expected).
 - **Conclusion:** quark mixing can be accommodated but not predicted; it is recorded as an open problem.
 
+Dark energy (note Section 8.10, code in `dark_energy/`):
+- **Flavour moduli cannot be the DESI dark energy:** keeping VIII's predictions caps 1+w0 at ≲ 2×10⁻⁵.
+- **A light τ_ℓ is excluded by the quasar μ bound** even at that level. The residual-symmetry selection rule removes linear couplings, but the quadratic drift is still ~10⁵ over the bound for a DESI-sized displacement.
+- **Prediction:** no correlated cosmic drift of lepton masses or mixing.
+- **A separate modulus at ω in the King–Wang class is a de Sitter minimum** with η_V = 1 + 1/(A−3) > 1. It thaws now naturally but gives w0 ≳ −0.9 with wa ≥ 0, not DESI's trend.
+- **VIII's Σm_ν = 58–59 meV sits at the normal-ordering minimum,** against DESI's ΛCDM bound of 64 meV.
+- **Convention flag:** the King–Wang arc parametrisation differs from the standard canonical normalisation by √2 (to verify).
+
 ## 1.8 (2026-12-17)
 
 DOI: [10.5281/zenodo.25344120](https://doi.org/10.5281/zenodo.25344120)
