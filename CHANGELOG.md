@@ -4,6 +4,8 @@ Versions are archived on Zenodo (concept DOI: see the README). Section numbers b
 
 ## Unreleased
 
+ULYSSES issue #16 (the 2BE2F bug, note Section 9.1) acknowledged by the ULYSSES team on 18 December 2026; they will implement the fix after Christmas. Our runs already use the corrected solver; the 2BE2F cross-checks will be rerun against their fixed release.
+
 Narrowing the hot fork (note Section 8.2): SM lower edge T_RH = 1.4×10¹⁰ GeV (VIII) and 2.1×10¹⁰ GeV (V); n_s and r cannot separate the hill shape from the reheating temperature; the decisive discriminator is the reheating knee in the 0.1–10 Hz gravitational-wave background (DECIGO/BBO), present in the cool fork and absent in the hot one. Main-line coupling window: the wide-hill inflaton reheats above 1.4×10¹⁰ GeV through a trilinear Higgs coupling (open window for every hill); the direct φ → NN channel closes for the steepest hills; flatness caps T_RH at about 10¹³–10¹⁴ GeV, so the hot-fork n_s ceiling is about 0.967.
 
 Modulus-as-inflaton feasibility (note Section 8.3, code in `joshitron/`). A rebuild of King and Wang's modular hilltop inflation, validated against their n_s. The vacuum at exactly ω keeps case VIII intact. Inflaton mass ≈ 2.4×10¹² GeV; modulus reheating 10⁸–10⁹ GeV; inflaton-fed leptogenesis works if BR(φ → N₁N₁) ≳ 0.1–0.7, natural if the heavy-neutrino masses depend on τ_ℓ. Predicts r ~ 10⁻⁵ (no detectable B-modes). n_s is tunable.

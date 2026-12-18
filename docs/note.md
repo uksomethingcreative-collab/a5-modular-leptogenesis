@@ -17,7 +17,7 @@ Shang, Lu, Ding and King [arXiv:2601.09598] found 14 viable A5 modular fixed-poi
 
 **Supersymmetry.** The source models are supersymmetric, so these scales are in tension with gravitino bounds. We estimate supersymmetric effects and renormalisation-group running. At large tan β, the running links JUNO's sin²θ₁₂ to tan β case by case. We also outline low-scale resonant options, and show that the source paper's modular assignments cannot themselves supply the heavy-neutrino degeneracy those options need.
 
-**Validation.** All results are reproducible from the accompanying code. A bug found in ULYSSES 3.0.2 is documented, has been reported upstream, and is corrected in all runs here.
+**Validation.** All results are reproducible from the accompanying code. A bug found in ULYSSES 3.0.2 is documented, has been reported upstream (acknowledged by the ULYSSES team, fix planned), and is corrected in all runs here.
 
 **Headline table.** x = M_sol/M_atm; M₁ is the lighter heavy neutrino.
 
@@ -764,7 +764,7 @@ An independent AI re-derivation (docs/independent_check_susy.md) found that ULYS
 - **Case IX** loses its 2BE2F window, and a 2DME re-check shows it works only from a thermal initial abundance (Table 2 corrected).
 - **Cases II, III, VII and VIII:** the fix moves individual values by up to about 30%.
 
-An earlier independent check used the same ULYSSES version, so it could not catch this. The bug has been reported to the ULYSSES authors as a GitHub issue, with a minimal reproduction (`check/ulysses_2BE2F_bug_repro.py`).
+An earlier independent check used the same ULYSSES version, so it could not catch this. The bug has been reported to the ULYSSES authors as a GitHub issue, with a minimal reproduction (`check/ulysses_2BE2F_bug_repro.py`). On 18 December 2026 the ULYSSES team acknowledged the report (issue #16) and said they will implement the fix after Christmas. Once a fixed release is out, the 2BE2F cross-checks here will be rerun against it.
 
 ### 9.2 Rephasing invariance
 
