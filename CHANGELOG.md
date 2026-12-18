@@ -43,7 +43,7 @@ Dark energy (note Section 8.10, code in `dark_energy/`):
 - **Convention flag:** the King–Wang arc parametrisation differs from the standard canonical normalisation by √2 (to verify).
 
 King–Wang normalisation check (note Section 8.3):
-- **The check:** from K = −3 log(2 Im τ) and the standard kinetic term, the fields of 2405.08924 are √2 times canonical. Their Eq. 9 and the stated ½(∂x)² are inconsistent with their Kähler potential.
+- **The check:** from K = −3 log(2 Im τ) and the standard kinetic term, the fields of 2405.08924 are √2 times canonical. Confirmed on the v3 PDF: Eq. 9 with their substitutions gives (∂ρ)² + (∂x)², but they state ½[…], an internal factor-2 inconsistency (the standard result is ¼[…]).
 - **Their benchmark:** in the standard normalisation it gives n_s ≈ 0.930 (excluded). Retuning A by 0.5% (3.6055 or 3.6174) restores n_s = 0.968, with r = 3–9×10⁻⁶ and m_φ(ω) = 1.2–2.0×10¹² GeV (was 2.4×10¹²).
 - **Section 8.3 corrected:** T_RH = 4×10⁷–8×10⁸ GeV; inflaton-fed leptogenesis needs c ≳ 1–3.
 - **Section 8.4 conclusion strengthened.**
