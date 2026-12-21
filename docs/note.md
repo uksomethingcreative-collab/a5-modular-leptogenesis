@@ -15,7 +15,7 @@ Shang, Lu, Ding and King [arXiv:2601.09598] found 14 viable A5 modular fixed-poi
 - The two cases that fit the oscillation data best (I and IV) are among the hardest to make work.
 - Because CP conjugation flips both δ and the baryon asymmetry, each ordering statement is tied to the sign of sin δ predicted by the case.
 
-**Supersymmetry.** The source models are supersymmetric, so these scales are in tension with gravitino bounds. We estimate supersymmetric effects and renormalisation-group running. At large tan β, the running links JUNO's sin²θ₁₂ to tan β case by case. We also outline low-scale resonant options, and show that the source paper's modular assignments cannot themselves supply the heavy-neutrino degeneracy those options need.
+**Supersymmetry.** The source models are supersymmetric, so these scales are in tension with gravitino bounds. We estimate supersymmetric effects and renormalisation-group running. At large tan β, the running links JUNO's sin²θ₁₂ to tan β case by case. Low-scale resonant options, and the finding that the source paper's modular assignments cannot themselves supply the heavy-neutrino degeneracy those options need, are in the companion outlook document (docs/outlook.md).
 
 **Validation.** All results are reproducible from the accompanying code. A bug found in ULYSSES 3.0.2 is documented, has been reported upstream (acknowledged by the ULYSSES team, fix planned), and is corrected in all runs here.
 
@@ -430,7 +430,7 @@ The fitted inputs correspond to a heavier Higgs (about 165 GeV) and top than mea
 
 ### 9.4 Fit-region robustness
 
- (`preflight/fit_region.py`). Each case's three parameters (m_a, r, η) were sampled around the best fit, keeping points with Δχ² ≤ 9 (≈ 97% for three parameters) against JUNO sin²θ₁₂, sin²θ₁₃, Δm²₂₁ (JUNO), Δm²₃₁ (NuFIT 6.0) and with sin²θ₂₃ in its 3σ range (19–24 points per case). At each case's benchmark (an ordering and mass where its conclusion holds), all nine cases keep their sign and η_B ≥ 6.1×10⁻¹⁰ at every sampled point. With about 20 points per case, this bounds the failure rate to roughly ≲ 14% (95%) near the best fit; it says nothing about other χ² minima, such as the CP-conjugate point discussed in Section 2. The radiative-resonant MSSM sign (Section 8, tan β = 30) is kept at every point except for IV (95%).
+ (`preflight/fit_region.py`). Each case's three parameters (m_a, r, η) were sampled around the best fit, keeping points with Δχ² ≤ 9 (≈ 97% for three parameters) against JUNO sin²θ₁₂, sin²θ₁₃, Δm²₂₁ (JUNO), Δm²₃₁ (NuFIT 6.0) and with sin²θ₂₃ in its 3σ range (19–24 points per case). At each case's benchmark (an ordering and mass where its conclusion holds), all nine cases keep their sign and η_B ≥ 6.1×10⁻¹⁰ at every sampled point. With about 20 points per case, this bounds the failure rate to roughly ≲ 14% (95%) near the best fit; it says nothing about other χ² minima, such as the CP-conjugate point discussed in Section 2. The radiative-resonant MSSM sign (outlook document, docs/outlook.md, Section 8, tan β = 30) is kept at every point except for IV (95%).
 
 ### 9.5 Robust windows re-derived
 
