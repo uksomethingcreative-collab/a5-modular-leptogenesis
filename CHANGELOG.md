@@ -4,11 +4,14 @@ Versions are archived on Zenodo (concept DOI: see the README). Section numbers b
 
 ## Unreleased
 
+Restructure (21 December 2026): the note is split into a core note (`docs/note.md`, Sections 1–7, 9, 10) and an outlook document (`docs/outlook.md`, Section 8, numbering kept). `joshitron/` renamed to `modulus_inflation/`. The King–Wang normalisation remark in Section 8.3 is reworded as a question.
+
+
 ULYSSES issue #16 (the 2BE2F bug, note Section 9.1) acknowledged by the ULYSSES team on 18 December 2026; they will implement the fix after Christmas. Our runs already use the corrected solver; the 2BE2F cross-checks will be rerun against their fixed release.
 
 Narrowing the hot fork (note Section 8.2): SM lower edge T_RH = 1.4×10¹⁰ GeV (VIII) and 2.1×10¹⁰ GeV (V); n_s and r cannot separate the hill shape from the reheating temperature; the decisive discriminator is the reheating knee in the 0.1–10 Hz gravitational-wave background (DECIGO/BBO), present in the cool fork and absent in the hot one. Main-line coupling window: the wide-hill inflaton reheats above 1.4×10¹⁰ GeV through a trilinear Higgs coupling (open window for every hill); the direct φ → NN channel closes for the steepest hills; flatness caps T_RH at about 10¹³–10¹⁴ GeV, so the hot-fork n_s ceiling is about 0.967.
 
-Modulus-as-inflaton feasibility (note Section 8.3, code in `joshitron/`). A rebuild of King and Wang's modular hilltop inflation, validated against their n_s. The vacuum at exactly ω keeps case VIII intact. Inflaton mass ≈ 2.4×10¹² GeV; modulus reheating 10⁸–10⁹ GeV; inflaton-fed leptogenesis works if BR(φ → N₁N₁) ≳ 0.1–0.7, natural if the heavy-neutrino masses depend on τ_ℓ. Predicts r ~ 10⁻⁵ (no detectable B-modes). n_s is tunable.
+Modulus-as-inflaton feasibility (note Section 8.3, code in `modulus_inflation/`). A rebuild of King and Wang's modular hilltop inflation, validated against their n_s. The vacuum at exactly ω keeps case VIII intact. Inflaton mass ≈ 2.4×10¹² GeV; modulus reheating 10⁸–10⁹ GeV; inflaton-fed leptogenesis works if BR(φ → N₁N₁) ≳ 0.1–0.7, natural if the heavy-neutrino masses depend on τ_ℓ. Predicts r ~ 10⁻⁵ (no detectable B-modes). n_s is tunable.
 
 Residual-symmetry selection rule (note Section 8.4, independently refereed). At exactly ω the modulus cannot decay linearly into any residual-neutral pair (N₁N₁, Higgs, gauge bosons, gravitinos). The trade-off with a vacuum displaced from ω has no overlap for case VIII: predictions need |u₀| ≲ 0.003, reheating needs |u₀| ≳ 0.1. So the modulus cannot be both VIII's fixed point and its matter-maker; only a separate field, such as the waterfall, remains.
 
@@ -45,7 +48,7 @@ Dark energy (note Section 8.10, code in `dark_energy/`):
 - **Convention flag:** the King–Wang arc parametrisation differs from the standard canonical normalisation by √2 (to verify).
 
 King–Wang normalisation check (note Section 8.3):
-- **The check:** from K = −3 log(2 Im τ) and the standard kinetic term, the fields of 2405.08924 are √2 times canonical. Confirmed on the v3 PDF: Eq. 9 with their substitutions gives (∂ρ)² + (∂x)², but they state ½[…], an internal factor-2 inconsistency (the standard result is ¼[…]).
+- **The check:** from K = −3 log(2 Im τ) and the standard kinetic term, the fields of 2405.08924 are √2 times canonical. Checked on the v3 PDF: Eq. 9 with their substitutions gives (∂ρ)² + (∂x)², and we get ¼[…] (the standard result) where the text states ½[…]. Framed as a question (possible convention we have missed), pending an independent check.
 - **Their benchmark:** in the standard normalisation it gives n_s ≈ 0.930 (excluded). Retuning A by 0.5% (3.6055 or 3.6174) restores n_s = 0.968, with r = 3–9×10⁻⁶ and m_φ(ω) = 1.2–2.0×10¹² GeV (was 2.4×10¹²).
 - **Section 8.3 corrected:** T_RH = 4×10⁷–8×10⁸ GeV; inflaton-fed leptogenesis needs c ≳ 1–3.
 - **Section 8.4 conclusion strengthened.**

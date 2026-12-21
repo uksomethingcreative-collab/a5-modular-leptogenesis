@@ -4,7 +4,7 @@
     We draw a1, a2 log-uniform in [0.3, 3] and random phases, apply the rotation to case VIII and record the shift in delta, s23.
 (b) Reheating: every neutral-pair coupling of the canonical modulus is proportional to the offset (canonical displacement
     ~ sqrt(3/2)|delta tau|/Im tau = sqrt(3/2)*sqrt(3)|u0|/(sqrt(3)/2) = sqrt(6)|u0| in Planck units), so T_RH scales as sqrt(6)|u0|
-    times the unsuppressed estimate (3.5e8 GeV at c = 1, joshitron/feasibility_output.txt). Case VIII inflaton-fed needs
+    times the unsuppressed estimate (3.5e8 GeV at c = 1, modulus_inflation/feasibility_output.txt). Case VIII inflaton-fed needs
     T_RH >= 3.7e7/BR (MSSM, M1 = 1e12 GeV) or 7.2e7/BR (SM)."""
 import sys, os, numpy as np
 sys.path.insert(0,'../code'); sys.path.insert(0,'../gut')

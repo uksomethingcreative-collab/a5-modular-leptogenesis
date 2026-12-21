@@ -2,7 +2,7 @@
 normalisation phi = x_arc/sqrt2 along the arc, phi = sqrt(3/2) ln(Im tau / Im omega) vertically). Thawing toward omega.
 Reports (w0, wa) for a grid of A (eta_V = 1 + 1/(A-3) at omega) and initial displacement phi_i, for both directions."""
 import sys, os, numpy as np
-sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','joshitron'))
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','modulus_inflation'))
 from kw_inflation import V, tau_x
 from thaw import solve
 w=np.exp(2j*np.pi/3); xw=np.sqrt(3)*np.log(np.sqrt(3))

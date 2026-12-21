@@ -19,8 +19,7 @@ Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), 
 - a joint GUT-scale fit with the baryon asymmetry included, which leaves every low-energy prediction unchanged to ≤ 0.5°;
 - flavour-decoherence and scattering checks, which show exactly where I, III and IV are treatment-dependent;
 - a detailed workup of case VIII: δ = 215–217°, sin²θ₂₃ = 0.569–0.585, testable at DUNE and Hyper-K;
-- an SU(5) feasibility study, which finds a no-go for the direct embedding and a way around it;
-- a link to inflation. The reheating temperature fixes n_s; inflaton-fed leptogenesis works down to T_RH ≈ 10⁷ GeV, rescuing supersymmetry at the cost of a lower n_s.
+- and, in a separate outlook document ([`docs/outlook.md`](docs/outlook.md)), exploratory work: SU(5) feasibility, a link to inflation, the flavour modulus as inflaton or dark matter, and dark energy.
 
 | Case | sin²θ₁₂ | δ | Ordering needed | M₁ (GeV) | Status |
 |---|---|---|---|---|---|
@@ -36,14 +35,8 @@ Shang, Lu, Ding and King ([arXiv:2601.09598](https://arxiv.org/abs/2601.09598), 
 
 Each ordering is tied to the sign of sin δ that the case predicts: CP conjugation flips both δ and the asymmetry.
 
-The full write-up is in [`docs/note.md`](docs/note.md). Its sections cover:
-- the supersymmetric version and the gravitino;
-- renormalisation-group running and the joint high-scale fit;
-- case VIII in detail;
-- SU(5) feasibility and the link to inflation;
-- which experiment tests which case;
-- low-scale outlook;
-- validation, including a benchmark against King, Molina Sedgwick and Rowley (2018) and a bug found in ULYSSES 3.0.2, which has been reported upstream.
+The core write-up is [`docs/note.md`](docs/note.md): method, results for the nine cases, the supersymmetric version and the gravitino, renormalisation-group running, which experiment tests which case (with case VIII in detail), and validation, including a benchmark against King, Molina Sedgwick and Rowley (2018) and a bug found in ULYSSES 3.0.2, which has been reported upstream.
+Exploratory follow-ups (low-scale leptogenesis, SU(5), inflation, dark matter, dark energy) are in [`docs/outlook.md`](docs/outlook.md).
 
 Version history is in [`CHANGELOG.md`](CHANGELOG.md).
 
@@ -65,7 +58,7 @@ cd ../preflight && python king2018.py && python rephasing.py && python robust_wi
 - `preflight/`: validation (rephasing, 2018 benchmark, fit region, robust windows)
 - `check/`: independent re-derivations' scripts, and the ULYSSES bug reproduction
 - `data/`: stored scan grids
-- `docs/note.md`: the technical note; `docs/independent_check*.md`: independent AI re-derivations; `docs/redteam_review.md`: red-team review
+- `docs/note.md`: the core technical note; `docs/outlook.md`: exploratory follow-ups; `docs/independent_check*.md`: independent AI re-derivations; `docs/redteam_review.md`: red-team review
 - `AI_USE.md`: how AI tools were used
 
 ## Author, citation and licence

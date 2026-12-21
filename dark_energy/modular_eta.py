@@ -3,7 +3,7 @@ V = Lambda^4 [ (2y)^2/3 |H' - (3i/2pi) G2hat H|^2 + (A-3)|H|^2 ] / [(2y)^3 |eta|
 At omega: G2hat = 0, j = j' = 0, so V(omega) = Lambda^4 (A-3)|1+alpha|^2/[...] -> de Sitter for A > 3.
 eta_V = V''/V in canonical units (K = -3 log 2Im tau). Z3 at omega makes the Hessian isotropic: checked with a second direction."""
 import sys, os, numpy as np
-sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','joshitron'))
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','modulus_inflation'))
 from kw_inflation import V, derivs
 w=np.exp(2j*np.pi/3); xw=np.sqrt(3)*np.log(np.sqrt(3))
 def eta_arc(A,al): v,_,v2=derivs(xw,A,al,h=1e-3); return v2/v, v
