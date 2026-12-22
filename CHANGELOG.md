@@ -2,7 +2,9 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
-## Unreleased
+## 1.9 (2026-12-22)
+
+DOI: to be added once Zenodo mints it.
 
 Restructure (21 December 2026): the note is split into a core note (`docs/note.md`, Sections 1–7, 9, 10) and an outlook document (`docs/outlook.md`, Section 8, numbering kept). `joshitron/` renamed to `modulus_inflation/`. The King–Wang normalisation remark in Section 8.3 is reworded as a question.
 

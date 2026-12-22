@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.9 (draft), 21 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
+Josh Butler (independent researcher, Stafford, UK). Version 1.9, 22 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
 
 ## Abstract
 
