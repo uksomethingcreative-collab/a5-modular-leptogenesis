@@ -7,14 +7,15 @@ Equations (Blanchet, Di Bari, Jones, Marzola 1112.4528; Moffat, Pascoli, Turner 
  Yukawa convention: lbar h Phi~ N, m_nu = -v^2 h M^-1 h^T (v=174 GeV).
  eps convention: diagonal = Di Bari form = -(Covi-Roulet-Vissani with h)."""
 import numpy as np
-from scipy.special import kn
+from scipy.special import kve
 from scipy.integrate import solve_ivp
 
 V=174.0; MSTAR=1.0e-12; GSTAR=106.75; MPL=1.22e19
 MTAU=1.77686; MMU=0.1056584
 
-def K1(x): return kn(1,x) if x<600 else 0.0
-def K2(x): return kn(2,x) if x<600 else 1e-300
+# K_n(x) = kve(n,x) e^-x: smooth for all x (the old form cut K1, K2 at x = 600, which is never reached for M2/M1 <~ 10)
+def K1(x): return kve(1,x)*np.exp(-x)
+def K2(x): return kve(2,x)*np.exp(-x)
 
 def xi(x):
     # series in u=1/x for large x: the direct form cancels catastrophically once x>~1e6
@@ -57,7 +58,7 @@ def solve(h,M,init=0,gfac_tau=8e-3,gfac_mu=8e-3,zmin=1e-3,zmax=1e3,flav=True,rto
     gm=gfac_mu*ym**2*M[0]/H1 if flav else 0.0
     It=np.diag([0,0,1.]).astype(complex); Im_=np.diag([0,1.,0]).astype(complex)
     def Neq(i,z): zz=r[i]*z; return 3/8*zz**2*K2(zz)
-    def D(i,z): zz=r[i]*z; return Kp[i]*r[i]**2*z*K1(zz)/K2(zz)
+    def D(i,z): zz=r[i]*z; return Kp[i]*r[i]**2*z*kve(1,zz)/kve(2,zz)
     def W(i,z): zz=r[i]*z; return Kp[i]*r[i]/4*zz**3*K1(zz)
     def comm(A,B): return A@B-B@A
     def unpack(y): return y[0:2], (y[2:11]+1j*y[11:20]).reshape(3,3)
@@ -68,9 +69,14 @@ def solve(h,M,init=0,gfac_tau=8e-3,gfac_mu=8e-3,zmin=1e-3,zmax=1e3,flav=True,rto
             dn+=eps[i]*D(i,z)*(N[i]-Neq(i,z)) - 0.5*W(i,z)*(P[i]@n+n@P[i])
         dn-= gt*comm(It,comm(It,n)) + gm*comm(Im_,comm(Im_,n))
         return np.concatenate([dN,dn.real.ravel(),dn.imag.ravel()])
+    # The system is affine in y, so the exact Jacobian is J[:,k] = rhs(z,e_k) - rhs(z,0). Passing it avoids the
+    # finite-difference Jacobian, which overflows for M2/M1 >~ 300 (found by the atlas gate-2 audit, 22 Dec 2026).
+    E20=np.eye(20)
+    def jac(z,y):
+        r0=rhs(z,np.zeros(20)); return np.column_stack([rhs(z,E20[k])-r0 for k in range(20)])
     y0=np.zeros(20)
     if init==1: y0[0]=Neq(0,zmin); y0[1]=Neq(1,zmin)
-    sol=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol,dense_output=ret_sol)
+    sol=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol,dense_output=ret_sol,jac=jac)
     N,n=unpack(sol.y[:,-1])
     eta=0.013*np.trace(n).real
     return (eta,sol) if ret_sol else eta

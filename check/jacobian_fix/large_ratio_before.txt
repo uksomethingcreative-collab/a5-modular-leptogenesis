@@ -1,0 +1,8 @@
+VIII x=0.01    M2/M1=100     SM +1.6108e-09  MSSM +1.4515e-09 (3.1s)
+VIII x=0.003   M2/M1=333     SM FAIL ValueError  MSSM +1.4215e-09 (2.9s)
+VIII x=0.001   M2/M1=1000    SM FAIL ValueError  MSSM +1.4206e-09 (2.8s)
+VIII x=0.0003  M2/M1=3333    SM FAIL ValueError  MSSM +1.4205e-09 (2.8s)
+I    x=100     M2/M1=100     SM +5.8292e-11  MSSM +1.7669e-10 (3.2s)
+I    x=300     M2/M1=300     SM +6.1450e-11  MSSM +1.5165e-10 (3.0s)
+I    x=1000    M2/M1=1000    SM FAIL ValueError  MSSM +1.1449e-10 (2.9s)
+I    x=3000    M2/M1=3000    SM FAIL ValueError  MSSM +9.6559e-11 (2.8s)
