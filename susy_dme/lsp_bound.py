@@ -24,7 +24,7 @@ def m32_min(kind,m):
 TRH={}
 for f in ('trh_0.json','trh_1.json'):
     for k,v in json.load(open(f)).items(): TRH[k]=v['best'][2]
-TRH['VIII']=min(TRH['VIII'],1.09e10)  # refined grid (trh_refine.txt)
+TRH['VIII']=min(TRH['VIII'],1.10e10)  # refined grid (trh_refine.txt; 1.09e10 before the v1.9.1 sin^2(beta) erratum)
 TRH['VII']=min(TRH['VII'],1.48e10); TRH['VI']=min(TRH['VI'],1.96e10)
 print("Minimum reheating temperature (MSSM DME, tan b = 10) and largest LSP mass allowed by Omega_LSP h^2 <= 0.12")
 print("case   T_RH,min      m_LSP,max for c = 2.3 / 3.2 / 4.5")

@@ -10,7 +10,7 @@ MSSM changes, each switchable for the systematics study:
    Gamma_N = 2 Gamma_SM(v_u); D is computed with K_dec = 2 m~/m*.  Washout: lepton+slepton asymmetry with
    mu_l = mu_l~ (superequilibrium) and equal MB dof, so per species the doubled rate meets a halved chemical
    potential; each of N, N~ washes out with W(K), m~/m*, total 2 W(K). Source: two species x eps x D (N-Neq).
- * m* uses H with g* = 228.75: m*_MSSM = 1.08e-3 eV * sqrt(228.75/106.75) = 1.58e-3 eV (in m~ with v_u).
+ * m* uses H with g* = 228.75: m*_MSSM = 1.08e-3 eV * sqrt(228.75/106.75) * sin^2(beta) = 1.58e-3 eV * sin^2(beta) (corrected 22 Dec 2026; earlier versions omitted sin^2 beta).
  * Decoherence: Gamma_tau,mu proportional to y^2 T with y_l = m_l/(v cos b): x (1+tan^2 b); H with g* = 228.75.
  * eta_B = n_species * 0.013 * ((8/23)/(28/79)) * (106.75/228.75) * Tr n   (a_sph and photon dilution, MSSM).
  Not included (as in the SM 2DME runs): scatterings, spectator/A-matrix effects, thermal masses, superequilibrium
@@ -45,7 +45,7 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
     h_sm=np.asarray(h_sm,complex)[:,:2]; M=np.asarray(M,float)[:2]
     if susy:
         sb=np.sin(np.arctan(tanb)); h=h_sm/sb; gstar=228.75; ns=2
-        mstar=1.0e-12*np.sqrt(gstar/106.75)        # GeV; m~ below is defined with v_u, i.e. with h_sm and V
+        mstar=1.0e-12*np.sqrt(gstar/106.75)*sb**2  # GeV; m* = 8 pi v_u^2 H/M^2 carries sin^2(beta) (erratum, 22 Dec 2026, found by the atlas gate-2 audit)
         conv=0.013*((8/23)/(28/79))*(106.75/228.75); yfac=1+tanb**2
     else:
         h=h_sm; gstar=106.75; ns=1; mstar=1.0e-12; conv=0.013; yfac=1.0

@@ -2,6 +2,19 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
+## 1.9.1 (2026-12-22)
+
+DOI: to be added when the release is archived.
+
+**Erratum: sin²β missing from m\* in the MSSM density-matrix solver.** In `susy_dme/mssm_dme.py` the equilibrium neutrino mass was set to m\*_MSSM = 1.46×10⁻³ eV without the factor sin²β, although the note (Section 5.1) states m\* = 1.46×10⁻³ sin²β eV, as it must be: Γ uses h = m_D/v_u, so m\* = 8πv_u²H/M². The washout parameters K were therefore too small by sin²β: about 1% at tan β = 10, 4% at tan β = 5 and 20% at tan β = 2. Found by the gate-2 audit of the modular-fixed-point-leptogenesis atlas (uksomethingcreative-collab/modular-fixed-point-leptogenesis-atlas, `referee/gate2_B2_audit.md`) and checked independently here. The SM runs are not affected.
+
+All MSSM outputs were rerun with the fix (`scan.py`, `trh.py`, `trh_refine.py`, `tanb2.py`, `lsp_bound.py`); the old outputs are kept in `susy_dme/pre_erratum/`. What changed:
+
+- Table 3b: every solvable point moves by less than 0.06 in log₁₀ M₁ (most by less than 0.02); the last printed digit changes in ten cells, mostly at tan β = 5. Two fragile points flip at tan β = 5: III at x = 3 (previously 1.15×10¹² GeV) and IX at x = 3 (previously wrong sign from a thermal start) now have no solution. III at x = 3, tan β = 5 is added to the list of fragile points in Section 5.1.
+- Section 5.2, tan β = 2 check (most affected): VIII 1.0×10¹⁰ (was 8.3×10⁹), VII 1.2×10¹⁰ (1.0×10¹⁰), VI 1.5×10¹⁰ (1.3×10¹⁰), V 3.1×10¹⁰ (2.4×10¹⁰), II 3.8×10¹⁰ (3.5×10¹⁰) GeV. Still within about 30% of the tan β = 10 values, and the ordering is unchanged.
+- Section 5.2, T_RH and LSP tables: T_RH,min for V 1.16×10¹⁰ GeV (was 1.15×10¹⁰); m_LSP,max changes by 1–3 GeV (VIII 173/124/88, V 163/117/84, II 43/31/22 GeV). `trh_refine.txt`, which the LSP bound uses for VIII, was not previously in the repository and is now included.
+- No conclusion changes: the orderings, the minimum masses at the quoted precision for tan β = 10, the gravitino discussion and the surviving cases (VIII and V with a light higgsino) are as before.
+
 ## 1.9 (2026-12-22)
 
 DOI: [10.5281/zenodo.25508328](https://doi.org/10.5281/zenodo.25508328)

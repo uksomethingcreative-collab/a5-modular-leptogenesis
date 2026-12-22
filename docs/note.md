@@ -1,6 +1,6 @@
 # Leptogenesis in the A5 modular fixed-point Littlest Seesaw models
 
-Josh Butler (independent researcher, Stafford, UK). Version 1.9, 22 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
+Josh Butler (independent researcher, Stafford, UK). Version 1.9.1, 22 December 2026. See AI_USE.md for how AI tools were used; the version history is in CHANGELOG.md.
 
 ## Abstract
 
@@ -195,22 +195,22 @@ The Boltzmann treatment above covers only five cases and switches flavour regime
 
 | Case, x | tan β = 5 | tan β = 10 | tan β = 30 | SM (same solver) | Thermal start |
 |---|---|---|---|---|---|
-| VIII, 0.1 | 7.8×10⁹ | 7.7×10⁹ | 7.8×10⁹ | 2.1×10¹⁰ | yes |
+| VIII, 0.1 | 7.9×10⁹ | 7.7×10⁹ | 7.8×10⁹ | 2.1×10¹⁰ | yes |
 | VII, 0.1 | 1.1×10¹⁰ | 1.1×10¹⁰ | 1.1×10¹⁰ | 2.2×10¹⁰ | yes |
 | VI, 0.1 | 1.3×10¹⁰ | 1.2×10¹⁰ | 1.2×10¹⁰ | 3.0×10¹⁰ | yes |
-| II, 0.2 | 3.5×10¹⁰ | 3.1×10¹⁰ | 3.0×10¹⁰ | 1.0×10¹¹ | yes |
-| V, 0.1 | 3.3×10¹⁰ | 3.6×10¹⁰ | 3.7×10¹⁰ | 3.8×10¹⁰ | yes |
-| I, 10 | 1.8×10¹¹ | 2.5×10¹¹ | 5.7×10¹¹ | 3.6×10¹¹ | yes |
-| IV, 10 | 4.7×10¹¹ | 3.3×10¹¹ | 1.4×10¹¹ | 4.7×10¹¹ | only at tan β = 30 |
-| III, 10 | 2.2×10¹¹ | 3.1×10¹¹ | 7.2×10¹¹ | 1.8×10¹¹ | no (2–4×10⁻¹⁰) |
-| IX, 0.75 | 1.6×10¹¹ | fragile | wrong sign | none | yes at tan β = 5 |
+| II, 0.2 | 3.6×10¹⁰ | 3.2×10¹⁰ | 3.0×10¹⁰ | 1.0×10¹¹ | yes |
+| V, 0.1 | 3.5×10¹⁰ | 3.7×10¹⁰ | 3.7×10¹⁰ | 3.8×10¹⁰ | yes |
+| I, 10 | 1.9×10¹¹ | 2.5×10¹¹ | 5.7×10¹¹ | 3.6×10¹¹ | yes |
+| IV, 10 | 5.0×10¹¹ | 3.4×10¹¹ | 1.4×10¹¹ | 4.7×10¹¹ | only at tan β = 30 |
+| III, 10 | 2.3×10¹¹ | 3.1×10¹¹ | 7.2×10¹¹ | 1.8×10¹¹ | no (2–4×10⁻¹⁰) |
+| IX, 0.75 | 1.7×10¹¹ | fragile | wrong sign | none | yes at tan β = 5 |
 
 **Results.**
 
 - **Orderings.** Every ordering statement of the SM analysis survives.
   - II and V–VIII need M_sol < M_atm. At x = 3, VI, VII, VIII and II give the wrong sign.
   - I, III and IV need M_atm < M_sol. At x = 0.3 they give the wrong sign by large margins.
-  - The exceptions are fragile points, where η_B changes sign as M₁ varies: IV at x = 3 for tan β = 5 and 10, V at x = 3 for tan β = 5, and IX at x = 0.75 for tan β = 10. V at x = 3 also works at tan β = 10 and 30, from about 4–7×10¹¹ GeV.
+  - The exceptions are fragile points, where η_B changes sign as M₁ varies: IV at x = 3 for tan β = 5 and 10, V and III at x = 3 for tan β = 5, and IX at x = 0.75 for tan β = 10. V at x = 3 also works at tan β = 10 and 30, from about 4–7×10¹¹ GeV.
 - **Size of the SUSY effect.** Compared like for like, supersymmetry, including its shift of the flavour transitions, lowers the required M₁ by a factor of about 2–3 for II, VI, VII and VIII. It barely changes V and changes I and IV by up to a factor of 2–3 depending on tan β. It raises III's required mass by up to ×4 at large tan β. The lowest values (VIII, 7.7×10⁹ GeV; VII, 1.1×10¹⁰ GeV) agree with the three-flavour Boltzmann entries of Table 3, so those were not artefacts of the sharp switch.
 - **Washout systematic.** Replacing the factor-2 sneutrino-era washout by 4/3 or 4 changes η_B by ×1.14–1.75 and ×0.37–0.76 respectively, with no sign change (`susy_dme/wfac_output.txt`). The required M₁ moves in inverse proportion, up to about ×2.7.
 
@@ -232,7 +232,7 @@ The gravitino cannot be observed directly: it couples with gravitational strengt
 | Case | lowest T_RH (GeV) | at M₁ (GeV) |
 |---|---|---|
 | VIII | 1.1×10¹⁰ | ≈ 5×10¹⁰ |
-| V | 1.15×10¹⁰ | ≈ 4×10¹⁰ |
+| V | 1.16×10¹⁰ | ≈ 4×10¹⁰ |
 | VII | 1.5×10¹⁰ | ≈ 3×10¹⁰ |
 | VI | 2.0×10¹⁰ | ≈ 6–8×10¹⁰ |
 | II | 4.4×10¹⁰ | ≈ 4×10¹⁰ |
@@ -243,11 +243,11 @@ I, III and IV need well above 10¹¹ GeV. These minima sit somewhat above M₁mi
 
 | Case | m_LSP,max (GeV), c = 2.3 / 3.2 / 4.5 |
 |---|---|
-| VIII | 174 / 125 / 89 |
-| V | 166 / 119 / 85 |
+| VIII | 173 / 124 / 88 |
+| V | 163 / 117 / 84 |
 | VII | 128 / 92 / 66 |
 | VI | 97 / 70 / 50 |
-| II | 44 / 31 / 22 |
+| II | 43 / 31 / 22 |
 
 **3. Confronting the LHC.**
 
@@ -263,7 +263,7 @@ I, III and IV need well above 10¹¹ GeV. These minima sit somewhat above M₁mi
 - **Higgsino LSP:** m₃/₂ ≳ 0.5–2 PeV (for a 100–210 GeV higgsino).
 - **Wino LSP:** m₃/₂ ≳ 5 PeV (660 GeV wino) to ≳ 40 PeV (2 TeV wino).
 
-The annihilation-cap estimate is good to a factor of about 2. With m₃/₂ in this range and scalars near m₃/₂, a 125 GeV Higgs needs small tan β. We therefore repeated the minimum-mass scan at tan β = 2 (`susy_dme/tanb2_output.txt`): VIII 8.3×10⁹, VII 1.0×10¹⁰, VI 1.3×10¹⁰, V 2.4×10¹⁰, II 3.5×10¹⁰ GeV. These are within about 30% of the tan β = 10 values, and the orderings are unchanged.
+The annihilation-cap estimate is good to a factor of about 2. With m₃/₂ in this range and scalars near m₃/₂, a 125 GeV Higgs needs small tan β. We therefore repeated the minimum-mass scan at tan β = 2 (`susy_dme/tanb2_output.txt`): VIII 1.0×10¹⁰, VII 1.2×10¹⁰, VI 1.5×10¹⁰, V 3.1×10¹⁰, II 3.8×10¹⁰ GeV (corrected in v1.9.1; see the changelog). These are within about 30% of the tan β = 10 values, and the orderings are unchanged.
 
 **Summary.** Supersymmetric thermal leptogenesis in these models now has two possible homes.
 
