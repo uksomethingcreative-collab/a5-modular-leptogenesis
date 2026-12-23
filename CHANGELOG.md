@@ -2,6 +2,10 @@
 
 Versions are archived on Zenodo (concept DOI: see the README). Section numbers below refer to the note as it was at that version; the note was renumbered in v1.6.
 
+## Unreleased
+
+Exact Jacobian in the density-matrix solvers (`check/dme_check/mydme.py`, `susy_dme/mssm_dme.py`), and smooth K1, K2 in `mydme.py`. The SM solver failed for M2/M1 ≳ 300 (finite-difference Jacobian; reported by the atlas gate-2 audit); A5 never goes above M2/M1 = 10, and seven A5 test points are unchanged to all printed digits. See `check/jacobian_fix/README.md`.
+
 ## 1.9.1 (2026-12-22)
 
 DOI: 10.5281/zenodo.25572055

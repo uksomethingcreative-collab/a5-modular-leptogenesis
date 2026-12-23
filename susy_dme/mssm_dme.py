@@ -71,8 +71,13 @@ def solve(h_sm,M,init=0,susy=False,tanb=10.0,wfac=1.0,gfac=8e-3,zmin=1e-3,zmax=1
             dn+=ns*eps[i]*D(Kd[i],i,z)*(N[i]-Neq(i,z)) - wfac*ns*0.5*W(Kw[i],i,z)*(P[i]@n+n@P[i])
         dn-=gt*cm(It,cm(It,n))+gm*cm(Im_,cm(Im_,n))
         return np.concatenate([dN,dn.real.ravel(),dn.imag.ravel()])
+    # Exact Jacobian (the system is affine in y): avoids the finite-difference Jacobian overflow for M2/M1 >~ 300
+    # (atlas gate-2 audit, 22 Dec 2026).
+    E20=np.eye(20)
+    def jac(z,y):
+        r0=rhs(z,np.zeros(20)); return np.column_stack([rhs(z,E20[k])-r0 for k in range(20)])
     y0=np.zeros(20)
     if init==1: y0[0]=Neq(0,zmin); y0[1]=Neq(1,zmin)
     if N0 is not None: y0[0]=N0[0]; y0[1]=N0[1]     # per species, in units where relativistic equilibrium = 3/4
-    s=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol)
+    s=solve_ivp(rhs,(zmin,zmax),y0,method='Radau',rtol=rtol,atol=atol,jac=jac)
     return conv*np.trace((s.y[2:11,-1]+1j*s.y[11:20,-1]).reshape(3,3)).real
