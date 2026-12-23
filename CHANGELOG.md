@@ -4,7 +4,7 @@ Versions are archived on Zenodo (concept DOI: see the README). Section numbers b
 
 ## 1.9.1 (2026-12-22)
 
-DOI: to be added when the release is archived.
+DOI: 10.5281/zenodo.25572055
 
 **Erratum: sin²β missing from m\* in the MSSM density-matrix solver.** In `susy_dme/mssm_dme.py` the equilibrium neutrino mass was set to m\*_MSSM = 1.46×10⁻³ eV without the factor sin²β, although the note (Section 5.1) states m\* = 1.46×10⁻³ sin²β eV, as it must be: Γ uses h = m_D/v_u, so m\* = 8πv_u²H/M². The washout parameters K were therefore too small by sin²β: about 1% at tan β = 10, 4% at tan β = 5 and 20% at tan β = 2. Found by the gate-2 audit of the modular-fixed-point-leptogenesis atlas (uksomethingcreative-collab/modular-fixed-point-leptogenesis-atlas, `referee/gate2_B2_audit.md`) and checked independently here. The SM runs are not affected.
 
