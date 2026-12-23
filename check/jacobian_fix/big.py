@@ -1,7 +1,7 @@
 import sys, time, numpy as np, warnings; warnings.filterwarnings("ignore")
 root=sys.argv[1]
 sys.path.insert(0,root+'/check/dme_check'); sys.path.insert(0,root+'/susy_dme')
-sys.path.append('/home/claude/a5-modular-leptogenesis/check/dme_check')
+sys.path.append(root+'/check/dme_check')
 import mydme, mssm_dme as S
 from pts import hM
 for K,x in [('VIII',0.01),('VIII',0.003),('VIII',0.001),('VIII',0.0003),('I',100),('I',300),('I',1000),('I',3000)]:
