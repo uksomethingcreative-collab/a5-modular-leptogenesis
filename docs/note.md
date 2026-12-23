@@ -519,5 +519,5 @@ Splitting the prescription shows that almost all of the change comes from the re
 - The leptogenesis scans count η_B ≥ 6.1×10⁻¹⁰ as viable, assuming M₁ can be lowered to avoid overproduction.
 - ULYSSES's non-resonant equations are unreliable where the two heavy neutrinos are nearly degenerate (|x − 1| ≲ 0.1).
 - No spectator or thermal corrections beyond ULYSSES's defaults are included. Renormalisation-group running of the light-neutrino parameters is estimated in Section 6 (one loop, τ-Yukawa only).
-- The equilibrium neutrino mass m* is 1.0×10⁻³ eV in ULYSSES and in our supersymmetric patch, and 1.08×10⁻³ eV in the analytic recipe of Section 9.3.
+- The equilibrium neutrino mass m* is 1.0×10⁻³ eV in ULYSSES and in our supersymmetric patch, and 1.08×10⁻³ eV in the analytic recipe of Section 9.3. ULYSSES's 1.0×10⁻³ eV is the standard code default; the physical value is about 1.07–1.08×10⁻³ eV. Using it shifts η_B by roughly 6% in strong washout (estimate from the modular-fixed-point-leptogenesis atlas), small compared with the other uncertainties here but not zero.
 - We did not run leptogenesis for the S4′ cases. JUNO already disfavours them: cases A and B predict sin²θ₁₂ = 0.318 (2.2σ), and C and D predict 0.333 (4.6σ). The A5 cases X–XIV are excluded or strongly disfavoured by JUNO (Section 3.1) and were not run.

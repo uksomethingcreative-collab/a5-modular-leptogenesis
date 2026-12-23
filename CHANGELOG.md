@@ -13,6 +13,7 @@ All MSSM outputs were rerun with the fix (`scan.py`, `trh.py`, `trh_refine.py`, 
 - Table 3b: every solvable point moves by less than 0.06 in log₁₀ M₁ (most by less than 0.02); the last printed digit changes in ten cells, mostly at tan β = 5. Two fragile points flip at tan β = 5: III at x = 3 (previously 1.15×10¹² GeV) and IX at x = 3 (previously wrong sign from a thermal start) now have no solution. III at x = 3, tan β = 5 is added to the list of fragile points in Section 5.1.
 - Section 5.2, tan β = 2 check (most affected): VIII 1.0×10¹⁰ (was 8.3×10⁹), VII 1.2×10¹⁰ (1.0×10¹⁰), VI 1.5×10¹⁰ (1.3×10¹⁰), V 3.1×10¹⁰ (2.4×10¹⁰), II 3.8×10¹⁰ (3.5×10¹⁰) GeV. Still within about 30% of the tan β = 10 values, and the ordering is unchanged.
 - Section 5.2, T_RH and LSP tables: T_RH,min for V 1.16×10¹⁰ GeV (was 1.15×10¹⁰); m_LSP,max changes by 1–3 GeV (VIII 173/124/88, V 163/117/84, II 43/31/22 GeV). `trh_refine.txt`, which the LSP bound uses for VIII, was not previously in the repository and is now included.
+- Also fixed: the header comment in `mssm_dme.py` quoted 1.08×10⁻³ eV and 1.58×10⁻³ sin²β eV; the code uses 1.0×10⁻³ eV, giving 1.46×10⁻³ sin²β eV as the note states. Section 10 now notes that ULYSSES's m* = 1.0×10⁻³ eV default is about 7% below the physical value, a roughly 6% effect on η_B in strong washout.
 - No conclusion changes: the orderings, the minimum masses at the quoted precision for tan β = 10, the gravitino discussion and the surviving cases (VIII and V with a light higgsino) are as before.
 
 ## 1.9 (2026-12-22)
